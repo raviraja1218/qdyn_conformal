@@ -1,31 +1,39 @@
 {
   "phase": 2,
-  "note": "Values marked PROPOSED must be checked against preregistration docs 01-06 before step 2.1 is committed. Amendment 1 governs.",
+  "design_status": "Frozen at tag step2.3-design-frozen. Later changes only by a documented amendment before full data generation.",
   "seed": {"master": 20261126},
   "J": 1.0,
   "tolerances": {
     "norm": 1e-10,
     "energy_drift": 1e-8,
+    "energy_floor": 0.01,
     "sim_agreement": 1e-8,
     "dense_agreement": 1e-8,
     "conserved": 1e-10
   },
-  "time": {"t_max": 10.0, "n_points": 201, "model_window_max": 5.0},
-  "sizes": {"in_dist": [8, 10, 12], "shift": [14, 16]},
+  "time": {
+    "t_max": 10.0, "n_points": 201, "model_window_max": 5.0,
+    "window_points": {"train": 101, "val": 101, "ccal": 101, "tcal": 101}
+  },
+  "sizes": {"in_dist": [8, 10, 12], "shift": [14, 16], "extra_shift": [18]},
   "observables": ["m_z", "m_x", "c_zz", "e"],
   "families": {
-    "tfim": {"params": {"h": [0.2, 1.4]}},
-    "lfim": {"params": {"h": [0.2, 1.4], "g": [0.1, 1.0]}},
-    "xxz":  {"params": {"delta": [0.0, 1.2]}}
+    "tfim": {"params": {"hx": [0.5, 1.25]},
+             "s3": [{"hx": [1.25, 1.5]}]},
+    "lfim": {"params": {"hx": [0.2, 0.65], "hz": [-0.4, 0.4]},
+             "s3": [{"hx": [0.65, 0.8]}, {"hz_abs": [0.4, 0.5]}]},
+    "xxz":  {"params": {"delta": [0.5, 1.25], "hz": [-0.4, 0.4]},
+             "s3": [{"delta": [1.25, 1.5]}, {"hz_abs": [0.4, 0.5]}]}
   },
-  "s3": {
-    "tfim": {"h": [1.6, 2.4]},
-    "lfim": {"h": [1.6, 2.4]},
-    "xxz":  {"delta": [1.5, 2.5]}
+  "init": {
+    "id_mix": {"zbits": 0.70, "plus": 0.15, "neel": 0.15},
+    "exclude_single_domain_wall_from_zbits": true
   },
-  "init": {"cap_polar_max_deg": 60},
-  "counts_per_family": {
-    "train": 2000, "calibration": 500, "iid_test": 500,
-    "S2_N14": 300, "S2_N16": 200, "S3": 700, "S4a": 650, "S4b": 650
+  "cell_bins": {"tfim": {"hx": 40}, "lfim": {"hx": 10, "hz": 10}, "xxz": {"delta": 10, "hz": 10}},
+  "counts": {
+    "n_id_per_family": 4800,
+    "id_fractions": {"train": 0.60, "val": 0.15, "ccal": 0.05, "tcal": 0.05, "test": 0.15},
+    "shift_counts": {"S2_N14": 300, "S2_N16": 200, "S2_N18": 100, "S3": 700, "S4a": 650, "S4b": 650},
+    "include_N18": true
   }
 }
