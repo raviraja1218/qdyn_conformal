@@ -185,7 +185,6 @@ https://conda.anaconda.org/conda-forge/linux-64/scipy-1.15.2-py310h1d65ade_0.con
 https://conda.anaconda.org/conda-forge/linux-64/h5py-3.16.0-nompi_py310h9313953_104.conda
 https://conda.anaconda.org/conda-forge/linux-64/matplotlib-base-3.10.9-py310hfde16b3_0.conda
 https://conda.anaconda.org/conda-forge/linux-64/qt6-main-6.11.2-pl5321hcf69127_1.conda
-https://conda.anaconda.org/conda-forge/linux-64/qutip-5.2.3-py310hc563356_0.conda
 https://conda.anaconda.org/conda-forge/linux-64/scikit-learn-1.7.2-py310h228f341_0.conda
 https://conda.anaconda.org/conda-forge/linux-64/pyside6-6.11.2-py310ha8dd31c_0.conda
 https://conda.anaconda.org/conda-forge/linux-64/matplotlib-3.10.9-py310hff52083_0.conda

@@ -1,0 +1,6 @@
+[PASS] Ubuntu detected: Ubuntu 24.04.4 LTS
+[PASS] NVIDIA GPU detected: NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB
+[PASS] Conda available: conda 26.1.1
+[INFO] Launching VS Code with code .
+[PASS] VS Code Remote-WSL: WSL: Ubuntu confirmed
+[PASS] Git available: git version 2.43.0
