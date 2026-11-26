@@ -1,0 +1,13 @@
+# External dataset — stored outside the repository
+/data
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments and secrets
+.env
+.venv/
+venv/
