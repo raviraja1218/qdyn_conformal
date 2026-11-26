@@ -50,7 +50,9 @@ mem_total = next(int(l.split()[1]) for l in open("/proc/meminfo") if l.startswit
 L = [f"# Step 2.2 timing and projection ({a.tag})", f"CPUs: {ncpu}; RAM: {mem_total:.0f} MB; "
      f"best workers: {best_W}; measured speedup over 1 worker: {speedup:.1f}x", "",
      "```", df.pivot(index="N", columns="family", values="sec").round(2).to_string(), "```", ""]
-cnt = cfg["counts_per_family"]
+from simulation.datagen import full_counts
+_fc = full_counts(cfg)
+cnt = dict(train=_fc["train"] + _fc["val"] + _fc["ccal"] + _fc["tcal"], calibration=0, iid_test=_fc["test"], S3=_fc["S3"], S4a=_fc["S4a"], S4b=_fc["S4b"], S2_N14=cfg["counts"]["shift_counts"]["S2_N14"], S2_N16=cfg["counts"]["shift_counts"]["S2_N16"])
 if all(n in t.index for n in (8, 10, 12, 14, 16)):
     serial = 0.0
     for fam in t.columns:
