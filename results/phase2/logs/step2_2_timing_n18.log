@@ -1,0 +1,22 @@
+tfim  N=16      6.45 s  peak RAM      298 MB
+tfim  N=18     33.45 s  peak RAM     1077 MB
+lfim  N=16     17.64 s  peak RAM      316 MB
+lfim  N=18     38.86 s  peak RAM     1062 MB
+xxz   N=16      5.39 s  peak RAM      299 MB
+xxz   N=18     50.72 s  peak RAM     1025 MB
+workers=1: 3.42 trajectories/s
+workers=2: 5.60 trajectories/s
+workers=4: 9.30 trajectories/s
+workers=8: 14.49 trajectories/s
+# Step 2.2 timing and projection (n18)
+CPUs: 16; RAM: 9946 MB; best workers: 8; measured speedup over 1 worker: 4.2x
+
+```
+family   lfim   tfim    xxz
+N                          
+16      17.64   6.45   5.39
+18      38.86  33.45  50.72
+```
+
+N=18: 100 per family would take about 0.8 h (limit 6 h = 25% of budget); peak 1077 MB per worker x 8 workers; memory safe: False
+N=18 verdict: SKIP (cut order)
