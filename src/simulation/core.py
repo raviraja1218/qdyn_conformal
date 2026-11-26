@@ -41,18 +41,22 @@ def build_model(family, N, p):
     Z = [site_op(SZ, i, N) for i in range(N)]
     dim = 2 ** N
     H = sp.csr_matrix((dim, dim), dtype=_C)
-    if family in ("tfim", "lfim"):
+    if family == "tfim":        # H = -J sum XX - hx sum Z   (doc 02, 2.1)
+        for i in range(N - 1):
+            H = H - J * (X[i] @ X[i + 1])
+        for i in range(N):
+            H = H - p["hx"] * Z[i]
+    elif family == "lfim":      # H = -J sum ZZ - hx sum X - hz sum Z   (doc 02, 2.2)
         for i in range(N - 1):
             H = H - J * (Z[i] @ Z[i + 1])
         for i in range(N):
-            H = H - p["h"] * X[i]
-        if family == "lfim":
-            for i in range(N):
-                H = H - p["g"] * Z[i]
-    elif family == "xxz":
+            H = H - p["hx"] * X[i] - p["hz"] * Z[i]
+    elif family == "xxz":       # H = J sum (XX + YY + Delta ZZ) + hz sum Z   (doc 02, 2.3)
         Y = [site_op(SY, i, N) for i in range(N)]
         for i in range(N - 1):
             H = H + J * (X[i] @ X[i + 1] + Y[i] @ Y[i + 1] + p["delta"] * (Z[i] @ Z[i + 1]))
+        for i in range(N):
+            H = H + p["hz"] * Z[i]
     else:
         raise ValueError(family)
     H = H.tocsr()

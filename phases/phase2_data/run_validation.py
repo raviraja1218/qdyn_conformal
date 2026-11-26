@@ -59,6 +59,6 @@ fig, ax = plt.subplots(figsize=(6, 4))
 for fam, d in drift.items():
     ax.semilogy(TIMES, np.maximum(d, 1e-18), label=fam)
 ax.axhline(TOL["energy_drift"], color="k", ls="--", label="tolerance 1e-8")
-ax.set_xlabel(r"$\tau$"); ax.set_ylabel(r"max over configs of $|e(\tau)-e(0)|$"); ax.legend(fontsize=7)
+ax.set_xlabel(r"$\tau$"); ax.set_ylabel("max relative energy drift over configs"); ax.legend(fontsize=7)
 fig.tight_layout(); fig.savefig(FIG / "energy_conservation.png", dpi=200); fig.savefig(FIG / "energy_conservation.pdf")
 sys.exit(0 if ok_all else 1)

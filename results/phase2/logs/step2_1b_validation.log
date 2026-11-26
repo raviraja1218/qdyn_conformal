@@ -1,0 +1,121 @@
+tfim 8 zbits qutip=3.69e-11 dense=5.97e-16
+tfim 8 plus qutip=2.52e-10 dense=1.04e-14
+tfim 8 neel qutip=2.92e-11 dense=3.22e-15
+tfim 8 sphere qutip=4.08e-11 dense=2.23e-15
+tfim 8 domainwall qutip=2.34e-11 dense=1.04e-15
+tfim 8 zbits qutip=2.26e-11 dense=6.80e-16
+tfim 8 plus qutip=5.63e-11 dense=3.70e-14
+tfim 8 neel qutip=2.50e-11 dense=1.28e-15
+tfim 8 sphere qutip=5.32e-11 dense=7.77e-15
+tfim 8 domainwall qutip=1.29e-10 dense=6.22e-15
+tfim 8 zbits qutip=3.11e-11 dense=7.77e-16
+tfim 8 plus qutip=1.66e-10 dense=6.55e-14
+tfim 8 neel qutip=3.49e-11 dense=1.55e-15
+tfim 8 sphere qutip=1.43e-11 dense=1.50e-15
+tfim 8 domainwall qutip=8.18e-11 dense=7.88e-15
+tfim 8 zbits qutip=1.75e-11 dense=5.51e-16
+tfim 8 plus qutip=2.51e-10 dense=1.93e-14
+tfim 8 neel qutip=2.65e-11 dense=9.99e-16
+tfim 8 sphere qutip=1.76e-11 dense=7.88e-16
+tfim 8 domainwall qutip=1.87e-11 dense=3.50e-15
+tfim 8 zbits qutip=2.29e-11 dense=5.33e-15
+tfim 8 plus qutip=2.27e-10 dense=1.42e-14
+tfim 8 neel qutip=2.52e-11 dense=2.11e-15
+tfim 8 sphere qutip=1.04e-11 dense=1.25e-15
+tfim 8 domainwall qutip=2.19e-11 dense=1.55e-15
+tfim 8 zbits qutip=4.31e-11 dense=8.60e-16
+tfim 8 plus qutip=5.64e-11 dense=4.51e-14
+tfim 8 neel qutip=4.63e-11 dense=1.89e-15
+tfim 8 sphere qutip=7.45e-11 dense=1.45e-14
+tfim 8 domainwall qutip=5.87e-11 dense=1.58e-15
+tfim 10 zbits qutip=1.26e-11 dense=5.83e-16
+tfim 10 plus qutip=2.28e-10 dense=6.04e-14
+tfim 10 neel qutip=2.17e-11 dense=2.22e-15
+tfim 10 sphere qutip=2.01e-11 dense=4.58e-16
+tfim 10 domainwall qutip=1.28e-10 dense=1.71e-14
+lfim 8 zbits qutip=2.09e-13 dense=2.78e-15
+lfim 8 plus qutip=1.24e-10 dense=2.72e-15
+lfim 8 neel qutip=7.08e-11 dense=2.93e-14
+lfim 8 sphere qutip=1.22e-11 dense=5.62e-16
+lfim 8 domainwall qutip=5.19e-11 dense=4.97e-15
+lfim 8 zbits qutip=1.31e-12 dense=1.39e-15
+lfim 8 plus qutip=9.39e-11 dense=3.39e-15
+lfim 8 neel qutip=4.52e-11 dense=2.08e-14
+lfim 8 sphere qutip=2.16e-11 dense=1.28e-15
+lfim 8 domainwall qutip=1.01e-11 dense=3.22e-15
+lfim 8 zbits qutip=4.61e-12 dense=1.36e-15
+lfim 8 plus qutip=1.13e-10 dense=1.17e-14
+lfim 8 neel qutip=4.71e-11 dense=3.65e-14
+lfim 8 sphere qutip=2.90e-11 dense=1.05e-15
+lfim 8 domainwall qutip=6.99e-12 dense=1.15e-14
+lfim 8 zbits qutip=9.96e-12 dense=7.22e-15
+lfim 8 plus qutip=1.54e-10 dense=1.94e-15
+lfim 8 neel qutip=6.84e-11 dense=4.80e-14
+lfim 8 sphere qutip=1.10e-11 dense=5.58e-16
+lfim 8 domainwall qutip=1.72e-11 dense=2.66e-15
+lfim 8 zbits qutip=2.31e-12 dense=8.47e-16
+lfim 8 plus qutip=7.50e-11 dense=2.22e-15
+lfim 8 neel qutip=6.36e-11 dense=4.15e-14
+lfim 8 sphere qutip=9.97e-12 dense=1.08e-15
+lfim 8 domainwall qutip=4.43e-12 dense=5.41e-15
+lfim 8 zbits qutip=9.88e-13 dense=6.38e-15
+lfim 8 plus qutip=8.86e-11 dense=2.72e-15
+lfim 8 neel qutip=7.05e-11 dense=3.91e-14
+lfim 8 sphere qutip=1.93e-11 dense=1.20e-15
+lfim 8 domainwall qutip=3.93e-11 dense=7.44e-15
+lfim 10 zbits qutip=3.69e-13 dense=3.72e-15
+lfim 10 plus qutip=2.24e-10 dense=4.00e-15
+lfim 10 neel qutip=1.42e-10 dense=2.20e-14
+lfim 10 sphere qutip=4.21e-11 dense=5.00e-16
+lfim 10 domainwall qutip=8.69e-11 dense=1.55e-14
+xxz 8 zbits qutip=4.83e-11 dense=9.99e-16
+xxz 8 plus qutip=1.74e-10 dense=4.44e-15
+xxz 8 neel qutip=2.39e-10 dense=8.99e-14
+xxz 8 sphere qutip=2.41e-11 dense=3.66e-15
+xxz 8 domainwall qutip=1.24e-10 dense=2.55e-15
+xxz 8 zbits qutip=6.53e-11 dense=1.36e-15
+xxz 8 plus qutip=2.38e-11 dense=8.22e-15
+xxz 8 neel qutip=1.25e-10 dense=3.54e-14
+xxz 8 sphere qutip=1.62e-11 dense=1.25e-15
+xxz 8 domainwall qutip=3.10e-11 dense=3.89e-15
+xxz 8 zbits qutip=2.35e-11 dense=2.11e-15
+xxz 8 plus qutip=9.10e-11 dense=5.00e-15
+xxz 8 neel qutip=1.57e-10 dense=3.46e-14
+xxz 8 sphere qutip=2.00e-11 dense=2.43e-15
+xxz 8 domainwall qutip=7.18e-12 dense=2.55e-15
+xxz 8 zbits qutip=4.07e-11 dense=6.66e-16
+xxz 8 plus qutip=1.61e-11 dense=6.88e-15
+xxz 8 neel qutip=1.93e-10 dense=6.00e-14
+xxz 8 sphere qutip=1.44e-11 dense=2.22e-15
+xxz 8 domainwall qutip=4.97e-11 dense=1.78e-15
+xxz 8 zbits qutip=3.00e-11 dense=1.01e-15
+xxz 8 plus qutip=2.07e-11 dense=8.22e-15
+xxz 8 neel qutip=2.32e-10 dense=8.13e-14
+xxz 8 sphere qutip=2.28e-11 dense=1.61e-15
+xxz 8 domainwall qutip=1.55e-11 dense=2.00e-15
+xxz 8 zbits qutip=6.42e-11 dense=2.61e-15
+xxz 8 plus qutip=1.97e-11 dense=7.66e-15
+xxz 8 neel qutip=1.29e-10 dense=1.13e-14
+xxz 8 sphere qutip=2.25e-11 dense=5.60e-15
+xxz 8 domainwall qutip=7.40e-11 dense=3.33e-15
+xxz 10 zbits qutip=4.26e-11 dense=1.60e-15
+xxz 10 plus qutip=1.29e-10 dense=1.03e-14
+xxz 10 neel qutip=2.45e-10 dense=9.33e-14
+xxz 10 sphere qutip=5.35e-11 dense=2.15e-15
+xxz 10 domainwall qutip=9.39e-11 dense=1.83e-15
+# Step 2.1 validation summary
+simulator commit: a384431  config sha256: 859792fa3d339e4ccaa4ea9a1ae2018a70942353f50884d12e317ad98e1e1db2
+
+| family | n cfg | max norm err | max energy drift | max dense diff | max qutip diff | XXZ m_z range | PASS |
+|---|---|---|---|---|---|---|---|
+| lfim | 35 | 4.36e-14 | 4.76e-14 | 4.80e-14 | 2.24e-10 | 9.90e-01 | PASS |
+| tfim | 35 | 5.32e-14 | 7.00e-14 | 6.55e-14 | 2.52e-10 | 6.54e-01 | PASS |
+| xxz | 35 | 5.64e-14 | 1.13e-13 | 9.33e-14 | 2.45e-10 | 6.99e-15 | PASS |
+
+| family | N=12 seconds per trajectory (201 times) |
+|---|---|
+| tfim | 0.28 |
+| lfim | 0.28 |
+| xxz | 0.29 |
+
+OVERALL: PASS
