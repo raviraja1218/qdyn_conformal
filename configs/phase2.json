@@ -1,0 +1,31 @@
+{
+  "phase": 2,
+  "note": "Values marked PROPOSED must be checked against preregistration docs 01-06 before step 2.1 is committed. Amendment 1 governs.",
+  "seed": {"master": 20261126},
+  "J": 1.0,
+  "tolerances": {
+    "norm": 1e-10,
+    "energy_drift": 1e-8,
+    "sim_agreement": 1e-8,
+    "dense_agreement": 1e-8,
+    "conserved": 1e-10
+  },
+  "time": {"t_max": 10.0, "n_points": 201, "model_window_max": 5.0},
+  "sizes": {"in_dist": [8, 10, 12], "shift": [14, 16]},
+  "observables": ["m_z", "m_x", "c_zz", "e"],
+  "families": {
+    "tfim": {"params": {"h": [0.2, 1.4]}},
+    "lfim": {"params": {"h": [0.2, 1.4], "g": [0.1, 1.0]}},
+    "xxz":  {"params": {"delta": [0.0, 1.2]}}
+  },
+  "s3": {
+    "tfim": {"h": [1.6, 2.4]},
+    "lfim": {"h": [1.6, 2.4]},
+    "xxz":  {"delta": [1.5, 2.5]}
+  },
+  "init": {"cap_polar_max_deg": 60},
+  "counts_per_family": {
+    "train": 2000, "calibration": 500, "iid_test": 500,
+    "S2_N14": 300, "S2_N16": 200, "S3": 700, "S4a": 650, "S4b": 650
+  }
+}
