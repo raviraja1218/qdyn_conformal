@@ -19,8 +19,9 @@
   },
   "inputs": {
     "param_features": 2,
-    "init_encoding": "motif",
-    "use_N_over_18": true
+    "init_encoding": "chain_encoder",
+    "use_N_over_18": true,
+    "gp_init_encoding": "motif39"
   },
   "time_scheme": "B",
   "targets": {
@@ -88,9 +89,9 @@
     ]
   },
   "tuning": {
-    "trials_per_class_family": 10,
+    "trials_per_class_family": 6,
     "epochs_per_trial": 200,
-    "final_epochs": 300,
+    "final_epochs": 600,
     "schedule": "cosine",
     "optimizer": "AdamW",
     "batch": 64
@@ -122,5 +123,25 @@
     "tag": "step3.3-models-frozen",
     "unseal_script": "phases/phase3_models/predict_all.py",
     "unseal_once_per_set": true
-  }
+  },
+  "chain_encoder": {
+    "input_channels": 4,
+    "channels": 32,
+    "kernel": 3,
+    "dilations": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "pooling": "masked_mean_max",
+    "embedding": 64,
+    "params_fno_w32_m12": 119204
+  },
+  "parallel": "one independent process per family; no multiprocessing pool",
+  "projected_hours": 13.6,
+  "amendments": [
+    "4",
+    "4a"
+  ]
 }

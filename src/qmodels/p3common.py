@@ -136,6 +136,7 @@ def fit(model, cond, Y, tgrid, label_len, epochs, seed, bs=64, lr=2e-3, wd=1e-4)
             opt.zero_grad(set_to_none=True); loss.backward()
             nn.utils.clip_grad_norm_(model.parameters(), 1.0); opt.step(); sch.step(); tot += loss.item() * len(idx)
         hist.append(tot / n)
+        if LOG_EVERY and (ep + 1) % LOG_EVERY == 0: print(f'    epoch {ep+1}/{epochs}  loss {hist[-1]:.3e}  {time.time()-t0:.0f}s', flush=True)
     if DEV.type == "cuda": torch.cuda.synchronize()
     return dict(hist=hist, seconds=time.time() - t0,
                 peak_mb=torch.cuda.max_memory_allocated() / 1e6 if DEV.type == "cuda" else 0.0)
@@ -182,3 +183,37 @@ def make_stats(tr, use_N, enc="x6"):
 
 def cond_std(d, st):
     return ((cond_raw(d, st["use_N"], st["enc"]) - st["mu"]) / st["sd"]).astype(np.float32)
+
+# ---- 3.1b: chain-encoder variant ----
+def chain_block(d):
+    th, ph, N = d["th"], d["ph"], d["N"]; n = len(N)
+    b = np.stack([np.sin(th) * np.cos(ph), np.sin(th) * np.sin(ph), np.cos(th)], -1)
+    m = (np.arange(18)[None, :] < N[:, None]).astype(np.float64)
+    return np.concatenate([b * m[..., None], m[..., None]], -1).reshape(n, -1)       # (n,72)
+
+_cond_raw_prev = cond_raw
+def cond_raw(d, use_N, enc="x6"):
+    if enc != "chain": return _cond_raw_prev(d, use_N, enc)
+    return np.concatenate([d["pf"], (d["N"] / 18.0)[:, None], chain_block(d)], 1)
+
+def make_stats(tr, use_N, enc="x6"):
+    c = cond_raw(tr, use_N, enc); mu, sd = c.mean(0), c.std(0) + 1e-6
+    if enc == "chain": mu[3:] = 0.0; sd[3:] = 1.0
+    scale = np.maximum(np.sqrt((tr["Y"][:, :101] ** 2).mean((0, 1))), 1e-3)
+    return dict(mu=mu, sd=sd, scale=scale, use_N=use_N, enc=enc)
+
+class ChainFNO(nn.Module):
+    def __init__(s, cin=None, w=32, m=12, layers=4, pad=0.1, p=0.0, ch=32):
+        super().__init__()
+        s.enc = nn.Sequential(nn.Conv1d(4, ch, 3, padding=1), nn.GELU(), nn.Conv1d(ch, ch, 3, padding=2, dilation=2), nn.GELU(),
+                              nn.Conv1d(ch, ch, 3, padding=4, dilation=4), nn.GELU(), nn.Conv1d(ch, ch, 3, padding=8, dilation=8), nn.GELU())
+        s.fno = FNO(3 + 2 * ch + 1, w, m, layers, pad, p)
+    def forward(s, x):
+        c = x[:, 0, :-1]; B, L, _ = x.shape
+        base = c[:, :3]; chn = c[:, 3:].reshape(B, 18, 4); mask = chn[..., 3:4]
+        h = s.enc(chn.transpose(1, 2)).transpose(1, 2)
+        mean = (h * mask).sum(1) / mask.sum(1).clamp(min=1); mx = (h - 1e4 * (1 - mask)).max(1).values
+        z = torch.cat([base, mean, mx], -1)
+        return s.fno(torch.cat([z[:, None, :].expand(B, L, -1), x[:, :, -1:]], -1))
+
+LOG_EVERY = int(os.environ.get("LOG_EVERY", "0"))
