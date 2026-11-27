@@ -1,0 +1,37 @@
+model              deeponet      gp  persistence
+family observable                               
+lfim   c_zz          0.0260  0.0463       0.3308
+       e             0.0173  0.0005       0.0000
+       m_x           0.0648  0.2110       1.5836
+       m_z           0.0783  0.2695       0.8562
+tfim   c_zz          0.0576  0.2212       2.8914
+       e             0.0065  0.0001       0.0000
+       m_x           0.0054  0.0009       1.6038
+       m_z           0.0277  0.1267       0.9796
+xxz    c_zz          0.0716  0.1691       1.2215
+       e             0.0098  0.0003       0.0000
+       m_x           0.0104  0.0119       1.2288
+       m_z           0.0098  0.0000       0.0000
+  family    cls  trials     minutes                             best_cfg  best_val
+0   tfim    don       6   13.870364  {"depth": 4, "width": 256, "K": 64}  0.034211
+1   tfim  fno_p       6   18.047217                   {"w": 64, "m": 12}  0.033839
+2   tfim     gp       6    2.176435   {'kernel': 'matern52', 'M': 12000}  0.087896
+3   lfim    don       6   13.759289  {"depth": 3, "width": 256, "K": 32}  0.048759
+4   lfim  fno_p       6   17.802607                   {"w": 64, "m": 12}  0.053256
+5   lfim     gp       6  180.306682        {'kernel': 'rbf', 'M': 12000}  0.130082
+6    xxz    don       6   13.618555  {"depth": 3, "width": 384, "K": 32}  0.032735
+7    xxz  fno_p       6   18.071353                   {"w": 64, "m": 16}  0.033708
+8    xxz     gp       6    1.195452   {'kernel': 'matern52', 'M': 12000}  0.045296
+PASS deeponet tfim: 10 seeds, finite
+PASS gp tfim: 10 seeds, finite
+PASS tfim: DeepONet params within 25% of FNO
+PASS tfim: equal trials per class (FNO 6, DeepONet 6)
+PASS deeponet lfim: 10 seeds, finite
+PASS gp lfim: 10 seeds, finite
+PASS lfim: DeepONet params within 25% of FNO
+PASS lfim: equal trials per class (FNO 6, DeepONet 6)
+PASS deeponet xxz: 10 seeds, finite
+PASS gp xxz: 10 seeds, finite
+PASS xxz: DeepONet params within 25% of FNO
+PASS xxz: equal trials per class (FNO 6, DeepONet 6)
+STEP 3.2 TARGETS: PASS

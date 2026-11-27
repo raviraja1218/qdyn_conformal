@@ -1,0 +1,61 @@
+/home/raviraja/projects/qdyn_conformal/src/qmodels/p3baselines.py:73: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  return dict(ls=ll.exp().detach(), sf2=float(lsf.exp()), sn2=float(lsn.exp()), nll=float(nll) / n)
+tfim rbf ML-II done; nll/n [-1.337, -4.824, -0.646, -5.594]
+tfim matern52 ML-II done; nll/n [-1.366, -4.639, -0.696, -5.518]
+{'family': 'tfim', 'kernel': 'rbf', 'M': 4000, 'val_mean': 0.09931906755460199, 'val_m_z': 0.13993821777067175, 'val_m_x': 0.004062949563232269, 'val_c_zz': 0.25311934220499693, 'val_e': 0.00015576067950695652, 'minutes': 0.06795380512873332, 'status': 'ok'}
+{'family': 'tfim', 'kernel': 'rbf', 'M': 8000, 'val_mean': 0.09394820824856488, 'val_m_z': 0.13286621832109485, 'val_m_x': 0.0025286474171239506, 'val_c_zz': 0.24028970228742658, 'val_e': 0.00010826496861414708, 'minutes': 0.287055774529775, 'status': 'ok'}
+{'family': 'tfim', 'kernel': 'rbf', 'M': 12000, 'val_mean': 0.09150935362208497, 'val_m_z': 0.13086672943523098, 'val_m_x': 0.0023804222411718877, 'val_c_zz': 0.23270170587179412, 'val_e': 8.855694014293432e-05, 'minutes': 0.6359431266784668, 'status': 'ok'}
+{'family': 'tfim', 'kernel': 'matern52', 'M': 4000, 'val_mean': 0.09597752165918394, 'val_m_z': 0.1364309186552261, 'val_m_x': 0.0036496279131466923, 'val_c_zz': 0.243696771228557, 'val_e': 0.0001327688398059277, 'minutes': 0.09731508493423462, 'status': 'ok'}
+{'family': 'tfim', 'kernel': 'matern52', 'M': 8000, 'val_mean': 0.0904779691448981, 'val_m_z': 0.1276609439144937, 'val_m_x': 0.001522024822251299, 'val_c_zz': 0.23263768993991402, 'val_e': 9.121790293336351e-05, 'minutes': 0.3498642047246297, 'status': 'ok'}
+{'family': 'tfim', 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.08789599494253571, 'val_m_z': 0.12551987494639255, 'val_m_x': 0.0008895739224093044, 'val_c_zz': 0.22509313429098624, 'val_e': 8.139661035472819e-05, 'minutes': 0.7383025129636128, 'status': 'ok'}
+GP best tfim matern52 12000
+{'family': 'tfim', 'seed': 0, 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.0879, 'val_m_z': 0.1255, 'val_m_x': 0.0009, 'val_c_zz': 0.2251, 'val_e': 0.0001, 'minutes': 0.7432}
+{'family': 'tfim', 'seed': 1, 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.0869, 'val_m_z': 0.126, 'val_m_x': 0.001, 'val_c_zz': 0.2204, 'val_e': 0.0001, 'minutes': 0.788}
+{'family': 'tfim', 'seed': 2, 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.0878, 'val_m_z': 0.1278, 'val_m_x': 0.0009, 'val_c_zz': 0.2223, 'val_e': 0.0001, 'minutes': 0.7425}
+{'family': 'tfim', 'seed': 3, 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.0889, 'val_m_z': 0.1285, 'val_m_x': 0.0008, 'val_c_zz': 0.2262, 'val_e': 0.0001, 'minutes': 0.7427}
+{'family': 'tfim', 'seed': 4, 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.0876, 'val_m_z': 0.1279, 'val_m_x': 0.0007, 'val_c_zz': 0.2217, 'val_e': 0.0001, 'minutes': 0.7433}
+{'family': 'tfim', 'seed': 5, 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.0871, 'val_m_z': 0.1254, 'val_m_x': 0.0012, 'val_c_zz': 0.2217, 'val_e': 0.0001, 'minutes': 0.7453}
+{'family': 'tfim', 'seed': 6, 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.0865, 'val_m_z': 0.1263, 'val_m_x': 0.0009, 'val_c_zz': 0.2188, 'val_e': 0.0001, 'minutes': 0.8128}
+{'family': 'tfim', 'seed': 7, 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.0857, 'val_m_z': 0.1253, 'val_m_x': 0.0008, 'val_c_zz': 0.2167, 'val_e': 0.0001, 'minutes': 0.7439}
+{'family': 'tfim', 'seed': 8, 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.0873, 'val_m_z': 0.1282, 'val_m_x': 0.0012, 'val_c_zz': 0.2197, 'val_e': 0.0001, 'minutes': 0.7443}
+{'family': 'tfim', 'seed': 9, 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.0867, 'val_m_z': 0.126, 'val_m_x': 0.0009, 'val_c_zz': 0.2196, 'val_e': 0.0001, 'minutes': 0.7454}
+lfim rbf ML-II done; nll/n [-0.66, -0.751, -2.256, -5.528]
+lfim matern52 ML-II done; nll/n [-0.698, -0.766, -2.293, -5.389]
+{'family': 'lfim', 'kernel': 'rbf', 'M': 4000, 'val_mean': 0.1431593936077137, 'val_m_z': 0.2987147365699256, 'val_m_x': 0.22464148976088244, 'val_c_zz': 0.04854303091241151, 'val_e': 0.0007383171876352388, 'minutes': 0.0683904767036438, 'status': 'ok'}
+{'family': 'lfim', 'kernel': 'rbf', 'M': 8000, 'val_mean': 0.13204931990193486, 'val_m_z': 0.26625169527828946, 'val_m_x': 0.21432847034982386, 'val_c_zz': 0.0470565234999181, 'val_e': 0.0005605904797080292, 'minutes': 0.27911101977030434, 'status': 'ok'}
+{'family': 'lfim', 'kernel': 'rbf', 'M': 12000, 'val_mean': 0.13008226851428314, 'val_m_z': 0.2643729416739068, 'val_m_x': 0.20941734743656928, 'val_c_zz': 0.046052057105202694, 'val_e': 0.0004867278414538551, 'minutes': 0.6370230078697204, 'status': 'ok'}
+{'family': 'lfim', 'kernel': 'matern52', 'M': 4000, 'val_mean': 0.15221336350064488, 'val_m_z': 0.3381282304756682, 'val_m_x': 0.22083588201329987, 'val_c_zz': 0.047409007122016136, 'val_e': 0.002480334391595368, 'minutes': 0.10122892061869303, 'status': 'ok'}
+{'family': 'lfim', 'kernel': 'matern52', 'M': 8000, 'val_mean': 0.13999255223469315, 'val_m_z': 0.30476546667012805, 'val_m_x': 0.2082900904893055, 'val_c_zz': 0.045211839864119814, 'val_e': 0.001702811915219263, 'minutes': 0.34889766772588093, 'status': 'ok'}
+{'family': 'lfim', 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.13790611828282592, 'val_m_z': 0.30255933454202705, 'val_m_x': 0.20349053296625072, 'val_c_zz': 0.04396955426535834, 'val_e': 0.0016050513576676014, 'minutes': 178.87203087011974, 'status': 'ok'}
+GP best lfim rbf 12000
+{'family': 'lfim', 'seed': 0, 'kernel': 'rbf', 'M': 12000, 'val_mean': 0.1301, 'val_m_z': 0.2644, 'val_m_x': 0.2094, 'val_c_zz': 0.0461, 'val_e': 0.0005, 'minutes': 0.4834}
+{'family': 'lfim', 'seed': 1, 'kernel': 'rbf', 'M': 12000, 'val_mean': 0.1327, 'val_m_z': 0.2692, 'val_m_x': 0.2147, 'val_c_zz': 0.0466, 'val_e': 0.0005, 'minutes': 0.4801}
+{'family': 'lfim', 'seed': 2, 'kernel': 'rbf', 'M': 12000, 'val_mean': 0.132, 'val_m_z': 0.2704, 'val_m_x': 0.2106, 'val_c_zz': 0.0464, 'val_e': 0.0005, 'minutes': 0.4422}
+{'family': 'lfim', 'seed': 3, 'kernel': 'rbf', 'M': 12000, 'val_mean': 0.1317, 'val_m_z': 0.2687, 'val_m_x': 0.2115, 'val_c_zz': 0.0461, 'val_e': 0.0005, 'minutes': 0.4829}
+{'family': 'lfim', 'seed': 4, 'kernel': 'rbf', 'M': 12000, 'val_mean': 0.1319, 'val_m_z': 0.2667, 'val_m_x': 0.2137, 'val_c_zz': 0.0469, 'val_e': 0.0005, 'minutes': 0.4835}
+{'family': 'lfim', 'seed': 5, 'kernel': 'rbf', 'M': 12000, 'val_mean': 0.1326, 'val_m_z': 0.2734, 'val_m_x': 0.2103, 'val_c_zz': 0.0461, 'val_e': 0.0005, 'minutes': 0.4818}
+{'family': 'lfim', 'seed': 6, 'kernel': 'rbf', 'M': 12000, 'val_mean': 0.1314, 'val_m_z': 0.2681, 'val_m_x': 0.2106, 'val_c_zz': 0.0466, 'val_e': 0.0005, 'minutes': 0.4821}
+{'family': 'lfim', 'seed': 7, 'kernel': 'rbf', 'M': 12000, 'val_mean': 0.132, 'val_m_z': 0.2708, 'val_m_x': 0.2107, 'val_c_zz': 0.0461, 'val_e': 0.0005, 'minutes': 0.4385}
+{'family': 'lfim', 'seed': 8, 'kernel': 'rbf', 'M': 12000, 'val_mean': 0.1335, 'val_m_z': 0.2773, 'val_m_x': 0.2099, 'val_c_zz': 0.0463, 'val_e': 0.0005, 'minutes': 0.4833}
+{'family': 'lfim', 'seed': 9, 'kernel': 'rbf', 'M': 12000, 'val_mean': 0.1301, 'val_m_z': 0.2655, 'val_m_x': 0.2083, 'val_c_zz': 0.0461, 'val_e': 0.0005, 'minutes': 0.3572}
+xxz rbf ML-II done; nll/n [-5.638, -3.419, -1.164, -5.502]
+xxz matern52 ML-II done; nll/n [-5.588, -3.461, -1.185, -5.302]
+{'family': 'xxz', 'kernel': 'rbf', 'M': 4000, 'val_mean': 0.05145511648648931, 'val_m_z': 0.00018194688810703938, 'val_m_x': 0.02259635927114171, 'val_c_zz': 0.18251390341333412, 'val_e': 0.0005282563733743548, 'minutes': 0.04064363241195679, 'status': 'ok'}
+{'family': 'xxz', 'kernel': 'rbf', 'M': 8000, 'val_mean': 0.04790397668983369, 'val_m_z': 0.00013091606225505936, 'val_m_x': 0.014080220775975191, 'val_c_zz': 0.1769916590768338, 'val_e': 0.0004131108442706895, 'minutes': 0.17074498732884724, 'status': 'ok'}
+{'family': 'xxz', 'kernel': 'rbf', 'M': 12000, 'val_mean': 0.04675028261453012, 'val_m_z': 0.00011400621264777632, 'val_m_x': 0.011439642790034545, 'val_c_zz': 0.17509622584271392, 'val_e': 0.00035125561272422663, 'minutes': 0.3155706524848938, 'status': 'ok'}
+{'family': 'xxz', 'kernel': 'matern52', 'M': 4000, 'val_mean': 0.05018012176279561, 'val_m_z': 7.536719901163645e-05, 'val_m_x': 0.021405912222170913, 'val_c_zz': 0.1787938074081274, 'val_e': 0.00044540022187250034, 'minutes': 0.06144642432530721, 'status': 'ok'}
+{'family': 'xxz', 'kernel': 'matern52', 'M': 8000, 'val_mean': 0.046511618163839384, 'val_m_z': 5.767397878843479e-05, 'val_m_x': 0.013943356253959196, 'val_c_zz': 0.17171283663813747, 'val_e': 0.0003326057844724412, 'minutes': 0.2163948933283488, 'status': 'ok'}
+{'family': 'xxz', 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.045296199938370994, 'val_m_z': 4.270239970793152e-05, 'val_m_x': 0.012165666468186452, 'val_c_zz': 0.16868750876340627, 'val_e': 0.0002889221221833137, 'minutes': 0.3906514644622803, 'status': 'ok'}
+GP best xxz matern52 12000
+{'family': 'xxz', 'seed': 0, 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.0453, 'val_m_z': 0.0, 'val_m_x': 0.0122, 'val_c_zz': 0.1687, 'val_e': 0.0003, 'minutes': 0.4273}
+{'family': 'xxz', 'seed': 1, 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.0463, 'val_m_z': 0.0, 'val_m_x': 0.015, 'val_c_zz': 0.1699, 'val_e': 0.0003, 'minutes': 0.4266}
+{'family': 'xxz', 'seed': 2, 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.0452, 'val_m_z': 0.0, 'val_m_x': 0.0108, 'val_c_zz': 0.1697, 'val_e': 0.0003, 'minutes': 0.4222}
+{'family': 'xxz', 'seed': 3, 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.0452, 'val_m_z': 0.0, 'val_m_x': 0.0118, 'val_c_zz': 0.1686, 'val_e': 0.0003, 'minutes': 0.3832}
+{'family': 'xxz', 'seed': 4, 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.045, 'val_m_z': 0.0, 'val_m_x': 0.0114, 'val_c_zz': 0.1684, 'val_e': 0.0003, 'minutes': 0.4262}
+{'family': 'xxz', 'seed': 5, 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.0449, 'val_m_z': 0.0, 'val_m_x': 0.0116, 'val_c_zz': 0.1677, 'val_e': 0.0003, 'minutes': 0.4242}
+{'family': 'xxz', 'seed': 6, 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.0449, 'val_m_z': 0.0, 'val_m_x': 0.0099, 'val_c_zz': 0.1695, 'val_e': 0.0003, 'minutes': 0.383}
+{'family': 'xxz', 'seed': 7, 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.0452, 'val_m_z': 0.0, 'val_m_x': 0.0111, 'val_c_zz': 0.1695, 'val_e': 0.0003, 'minutes': 0.4258}
+{'family': 'xxz', 'seed': 8, 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.0457, 'val_m_z': 0.0, 'val_m_x': 0.0115, 'val_c_zz': 0.1709, 'val_e': 0.0003, 'minutes': 0.4243}
+{'family': 'xxz', 'seed': 9, 'kernel': 'matern52', 'M': 12000, 'val_mean': 0.0454, 'val_m_z': 0.0, 'val_m_x': 0.0135, 'val_c_zz': 0.1677, 'val_e': 0.0003, 'minutes': 0.4253}
+GP DONE ['tfim', 'lfim', 'xxz']

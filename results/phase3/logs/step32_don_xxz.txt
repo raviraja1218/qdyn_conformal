@@ -1,0 +1,41 @@
+    epoch 200/600  loss 2.161e-03  229s
+    epoch 400/600  loss 4.281e-04  454s
+    epoch 600/600  loss 1.676e-04  682s
+{'family': 'xxz', 'seed': 0, 'params': 694180, 'minutes': 11.3716, 'peak_mb': 91.6838, 'final_loss': 0.0002, 'val_mean': 0.0248, 'val_m_z': 0.0094, 'val_m_x': 0.0104, 'val_c_zz': 0.0702, 'val_e': 0.009}
+    epoch 200/600  loss 4.498e-03  226s
+    epoch 400/600  loss 3.908e-04  462s
+    epoch 600/600  loss 1.773e-04  696s
+{'family': 'xxz', 'seed': 1, 'params': 694180, 'minutes': 11.5942, 'peak_mb': 97.2421, 'final_loss': 0.0002, 'val_mean': 0.0252, 'val_m_z': 0.0107, 'val_m_x': 0.01, 'val_c_zz': 0.0707, 'val_e': 0.0095}
+    epoch 200/600  loss 3.774e-03  228s
+    epoch 400/600  loss 3.469e-04  458s
+    epoch 600/600  loss 1.500e-04  686s
+{'family': 'xxz', 'seed': 2, 'params': 694180, 'minutes': 11.4338, 'peak_mb': 97.2421, 'final_loss': 0.0001, 'val_mean': 0.026, 'val_m_z': 0.0108, 'val_m_x': 0.0105, 'val_c_zz': 0.0722, 'val_e': 0.0103}
+    epoch 200/600  loss 2.869e-03  232s
+    epoch 400/600  loss 3.527e-04  656s
+    epoch 600/600  loss 1.554e-04  1137s
+{'family': 'xxz', 'seed': 3, 'params': 694180, 'minutes': 18.9418, 'peak_mb': 97.2421, 'final_loss': 0.0002, 'val_mean': 0.0242, 'val_m_z': 0.0077, 'val_m_x': 0.0092, 'val_c_zz': 0.0699, 'val_e': 0.0098}
+    epoch 200/600  loss 1.712e-03  486s
+    epoch 400/600  loss 3.676e-04  955s
+    epoch 600/600  loss 1.626e-04  1442s
+{'family': 'xxz', 'seed': 4, 'params': 694180, 'minutes': 24.0318, 'peak_mb': 97.2421, 'final_loss': 0.0002, 'val_mean': 0.0256, 'val_m_z': 0.0098, 'val_m_x': 0.0113, 'val_c_zz': 0.0722, 'val_e': 0.009}
+    epoch 200/600  loss 1.741e-03  489s
+    epoch 400/600  loss 3.797e-04  978s
+    epoch 600/600  loss 1.477e-04  1471s
+{'family': 'xxz', 'seed': 5, 'params': 694180, 'minutes': 24.5181, 'peak_mb': 97.2421, 'final_loss': 0.0001, 'val_mean': 0.0253, 'val_m_z': 0.0082, 'val_m_x': 0.0102, 'val_c_zz': 0.0734, 'val_e': 0.0093}
+    epoch 200/600  loss 1.685e-03  498s
+    epoch 400/600  loss 4.870e-04  991s
+    epoch 600/600  loss 1.900e-04  1467s
+{'family': 'xxz', 'seed': 6, 'params': 694180, 'minutes': 24.4581, 'peak_mb': 97.2421, 'final_loss': 0.0002, 'val_mean': 0.025, 'val_m_z': 0.0101, 'val_m_x': 0.0109, 'val_c_zz': 0.0699, 'val_e': 0.0092}
+    epoch 200/600  loss 1.921e-03  562s
+    epoch 400/600  loss 4.219e-04  1169s
+    epoch 600/600  loss 1.661e-04  1774s
+{'family': 'xxz', 'seed': 7, 'params': 694180, 'minutes': 29.5605, 'peak_mb': 97.2421, 'final_loss': 0.0002, 'val_mean': 0.0244, 'val_m_z': 0.0089, 'val_m_x': 0.0107, 'val_c_zz': 0.0697, 'val_e': 0.0082}
+    epoch 200/600  loss 1.617e-03  583s
+    epoch 400/600  loss 3.402e-04  1175s
+    epoch 600/600  loss 1.255e-04  1776s
+{'family': 'xxz', 'seed': 8, 'params': 694180, 'minutes': 29.6016, 'peak_mb': 97.2421, 'final_loss': 0.0001, 'val_mean': 0.026, 'val_m_z': 0.0113, 'val_m_x': 0.0101, 'val_c_zz': 0.0721, 'val_e': 0.0106}
+    epoch 200/600  loss 2.070e-03  595s
+    epoch 400/600  loss 5.085e-04  1182s
+    epoch 600/600  loss 2.132e-04  1778s
+{'family': 'xxz', 'seed': 9, 'params': 694180, 'minutes': 29.6355, 'peak_mb': 97.2421, 'final_loss': 0.0002, 'val_mean': 0.0275, 'val_m_z': 0.0109, 'val_m_x': 0.0105, 'val_c_zz': 0.0757, 'val_e': 0.0129}
+DON FINAL DONE xxz 10
