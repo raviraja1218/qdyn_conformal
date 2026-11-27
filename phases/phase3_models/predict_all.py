@@ -27,17 +27,21 @@ def interp_t(arr, ts, T):
 def save(fam, v, k, s, ids, tg, ck_sha, extra, **arrs):
     nf = int(sum((~np.isfinite(x)).sum() for x in arrs.values()))
     if nf: print(f"  WARNING non-finite values: {nf} in {fam}/{v}/seed{k}/{s}", flush=True)
-    np.savez(outp(fam, v, k, s), ids=ids, tau=tg.astype(np.float32), family=fam, variant=v, seed=k, set=s, commit=commit, code_tag=TAG,
+    np.savez(outp(fam, v, k, s)[:-4] + "_tmp.npz", ids=ids, tau=tg.astype(np.float32), family=fam, variant=v, seed=k, set=s, commit=commit, code_tag=TAG,
              config_sha256=cfgsha, ckpt_sha256=ck_sha, n_nonfinite=nf, **{n_: np.asarray(x, dtype=np.float32) for n_, x in arrs.items()}, **extra)
+    os.replace(outp(fam, v, k, s)[:-4] + "_tmp.npz", outp(fam, v, k, s))
 
 for fam in a.fams:
     for v in VARS: os.makedirs(f"data/predictions/{fam}/{v}", exist_ok=True)
     todo = [(v, k, s) for v in VARS for k in a.seeds for s in SETS if not os.path.exists(outp(fam, v, k, s))]
     if a.pilot_only: todo = [t for t in todo if t[2] == "pilot"]
-    todoset = set(todo); need = {s for _, _, s in todo}
-    if not todo: print(fam, "already complete", flush=True); continue
+    todoset = set(todo); labp = lambda s: f"data/predictions/{fam}/labels_{s}.npz"
+    need = {s for _, _, s in todo} | {s for s in SETS if not os.path.exists(labp(s)) and (s == "pilot" or not a.pilot_only)}
+    if not need: print(fam, "already complete", flush=True); continue
     S = {}; PL = None; G = np.linspace(0, 10, 201)
-    def put(name, ts): S[name] = (ts.ids.astype(str), adapt(ts))
+    def put(name, ts):
+        S[name] = (ts.ids.astype(str), adapt(ts)); lp = f"data/predictions/{fam}/labels_{name}.npz"
+        if not os.path.exists(lp): np.savez(lp, ids=ts.ids.astype(str), obs=ts.obs, times=ts.times, N=ts.N, kind=ts.kind, cell=ts.cell, s3_region=ts.s3_region, params=ts.params)
     for s in OPEN:
         if s in need or s == "train": put(s, load_set(fam, s))
     for s in SEAL:
@@ -48,6 +52,9 @@ for fam in a.fams:
         parts = [load_pilot(fam, s) for s in PILOT_SETS]; assert np.allclose(parts[4].times, G)
         ids = np.concatenate([p.ids.astype(str) for p in parts]); PL = np.concatenate([[s] * len(p.ids) for s, p in zip(PILOT_SETS, parts)])
         ds = [adapt(p) for p in parts]; S["pilot"] = (ids, {k: np.concatenate([x[k] for x in ds]) for k in ("pf", "inf", "N", "th", "ph", "kind")})
+        pobs = np.full((len(ids), 201, 4), np.nan); r0 = 0
+        for p_ in parts: pobs[r0:r0 + len(p_.ids), :p_.obs.shape[1]] = p_.obs; r0 += len(p_.ids)
+        if not os.path.exists(labp("pilot")): np.savez(labp("pilot"), ids=ids, obs=pobs, times=G, pilot_set=PL, N=np.concatenate([p_.N for p_ in parts]), kind=np.concatenate([p_.kind for p_ in parts]), cell=np.concatenate([p_.cell for p_ in parts]), params=np.concatenate([p_.params for p_ in parts]))
     for s, (_, d) in S.items():
         if s != "pilot" and len(d["times"]) == 201: assert np.allclose(d["times"], G), s
     assert np.allclose(S["train"][1]["times"], G[:101])
