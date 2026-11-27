@@ -1,0 +1,19 @@
+anti      False  True   All
+const_mz                   
+False      6302     0  6302
+True          0  1098  1098
+All        6302  1098  7400
+mismatches (constant m_z vs anti-palindromic Z-bitstring): 0
+constant m_z trajectories that are not identically zero: 0
+       const_mz    anti
+set                    
+S2       0.1380  0.1380
+S2N18    0.1700  0.1700
+S3       0.1786  0.1786
+S4a      0.0000  0.0000
+S4b      0.1169  0.1169
+ccal     0.1917  0.1917
+tcal     0.1583  0.1583
+test     0.1722  0.1722
+train    0.1674  0.1674
+val      0.1681  0.1681

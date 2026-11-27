@@ -1,0 +1,138 @@
+check,scope,value,threshold,result
+count equals design,tfim/train,2880,2880,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,tfim/train,"pts=[101], tmax=5.00",pts=101,PASS
+count equals design,tfim/val,720,720,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,tfim/val,"pts=[101], tmax=5.00",pts=101,PASS
+count equals design,tfim/ccal,240,240,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,tfim/ccal,"pts=[101], tmax=5.00",pts=101,PASS
+count equals design,tfim/tcal,240,240,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,tfim/tcal,"pts=[101], tmax=5.00",pts=101,PASS
+count equals design,tfim/test,720,720,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,tfim/test,"pts=[201], tmax=10.00",pts=201,PASS
+count equals design,tfim/S2,500,500,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,tfim/S2,"pts=[201], tmax=10.00",pts=201,PASS
+count equals design,tfim/S2N18,100,100,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,tfim/S2N18,"pts=[201], tmax=10.00",pts=201,PASS
+count equals design,tfim/S3,700,700,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,tfim/S3,"pts=[201], tmax=10.00",pts=201,PASS
+count equals design,tfim/S4a,650,650,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,tfim/S4a,"pts=[201], tmax=10.00",pts=201,PASS
+count equals design,tfim/S4b,650,650,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,tfim/S4b,"pts=[201], tmax=10.00",pts=201,PASS
+count equals design,lfim/train,2880,2880,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,lfim/train,"pts=[101], tmax=5.00",pts=101,PASS
+count equals design,lfim/val,720,720,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,lfim/val,"pts=[101], tmax=5.00",pts=101,PASS
+count equals design,lfim/ccal,240,240,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,lfim/ccal,"pts=[101], tmax=5.00",pts=101,PASS
+count equals design,lfim/tcal,240,240,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,lfim/tcal,"pts=[101], tmax=5.00",pts=101,PASS
+count equals design,lfim/test,720,720,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,lfim/test,"pts=[201], tmax=10.00",pts=201,PASS
+count equals design,lfim/S2,500,500,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,lfim/S2,"pts=[201], tmax=10.00",pts=201,PASS
+count equals design,lfim/S2N18,100,100,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,lfim/S2N18,"pts=[201], tmax=10.00",pts=201,PASS
+count equals design,lfim/S3,700,700,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,lfim/S3,"pts=[201], tmax=10.00",pts=201,PASS
+count equals design,lfim/S4a,650,650,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,lfim/S4a,"pts=[201], tmax=10.00",pts=201,PASS
+count equals design,lfim/S4b,650,650,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,lfim/S4b,"pts=[201], tmax=10.00",pts=201,PASS
+count equals design,xxz/train,2880,2880,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,xxz/train,"pts=[101], tmax=5.00",pts=101,PASS
+count equals design,xxz/val,720,720,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,xxz/val,"pts=[101], tmax=5.00",pts=101,PASS
+count equals design,xxz/ccal,240,240,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,xxz/ccal,"pts=[101], tmax=5.00",pts=101,PASS
+count equals design,xxz/tcal,240,240,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,xxz/tcal,"pts=[101], tmax=5.00",pts=101,PASS
+count equals design,xxz/test,720,720,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,xxz/test,"pts=[201], tmax=10.00",pts=201,PASS
+count equals design,xxz/S2,500,500,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,xxz/S2,"pts=[201], tmax=10.00",pts=201,PASS
+count equals design,xxz/S2N18,100,100,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,xxz/S2N18,"pts=[201], tmax=10.00",pts=201,PASS
+count equals design,xxz/S3,700,700,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,xxz/S3,"pts=[201], tmax=10.00",pts=201,PASS
+count equals design,xxz/S4a,650,650,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,xxz/S4a,"pts=[201], tmax=10.00",pts=201,PASS
+count equals design,xxz/S4b,650,650,PASS
+time window: train/val/cal store tau<=5 only; test and shifts reach tau=10,xxz/S4b,"pts=[201], tmax=10.00",pts=201,PASS
+trajectory ids unique,all,0,0,PASS
+"no duplicate (family, N, parameters, initial state) tuple, within or across sets",all,0,0,PASS
+no pilot trajectory reappears in the full data,all,0,0,PASS
+splits.json and shift_sets.json match the data and are disjoint,tfim,True,True,PASS
+splits.json and shift_sets.json match the data and are disjoint,lfim,True,True,PASS
+splits.json and shift_sets.json match the data and are disjoint,xxz,True,True,PASS
+"nearest train neighbour: min distance > 0, median ratio to train-train in [0.5, 2]",tfim/val,"min=4.72e-08, ratio=1.02-1.08","min>0, 0.5<=ratio<=2",PASS
+"nearest train neighbour: min distance > 0, median ratio to train-train in [0.5, 2]",tfim/ccal,"min=9.00e-08, ratio=1.12-1.29","min>0, 0.5<=ratio<=2",PASS
+"nearest train neighbour: min distance > 0, median ratio to train-train in [0.5, 2]",tfim/tcal,"min=1.53e-06, ratio=0.82-1.12","min>0, 0.5<=ratio<=2",PASS
+"nearest train neighbour: min distance > 0, median ratio to train-train in [0.5, 2]",tfim/test,"min=4.23e-07, ratio=0.98-1.33","min>0, 0.5<=ratio<=2",PASS
+"nearest train neighbour: min distance > 0, median ratio to train-train in [0.5, 2]",lfim/val,"min=2.96e-04, ratio=0.92-0.99","min>0, 0.5<=ratio<=2",PASS
+"nearest train neighbour: min distance > 0, median ratio to train-train in [0.5, 2]",lfim/ccal,"min=1.19e-03, ratio=0.96-1.04","min>0, 0.5<=ratio<=2",PASS
+"nearest train neighbour: min distance > 0, median ratio to train-train in [0.5, 2]",lfim/tcal,"min=1.60e-03, ratio=0.88-1.01","min>0, 0.5<=ratio<=2",PASS
+"nearest train neighbour: min distance > 0, median ratio to train-train in [0.5, 2]",lfim/test,"min=2.14e-04, ratio=0.98-1.08","min>0, 0.5<=ratio<=2",PASS
+"nearest train neighbour: min distance > 0, median ratio to train-train in [0.5, 2]",xxz/val,"min=3.14e-04, ratio=0.96-1.06","min>0, 0.5<=ratio<=2",PASS
+"nearest train neighbour: min distance > 0, median ratio to train-train in [0.5, 2]",xxz/ccal,"min=1.54e-03, ratio=0.89-1.11","min>0, 0.5<=ratio<=2",PASS
+"nearest train neighbour: min distance > 0, median ratio to train-train in [0.5, 2]",xxz/tcal,"min=1.23e-03, ratio=0.87-1.07","min>0, 0.5<=ratio<=2",PASS
+"nearest train neighbour: min distance > 0, median ratio to train-train in [0.5, 2]",xxz/test,"min=5.96e-05, ratio=0.93-0.99","min>0, 0.5<=ratio<=2",PASS
+ID initial-state mixture within 4 sigma of 70/15/15,tfim,worst deviation = 0.46 x tolerance,<=1,PASS
+"ID parameters uniform on the domain (KS, smallest p over sets and axes)",tfim,0.3252,>=0.001,PASS
+no single-domain-wall initial state outside S4b (all other sets),tfim,0,0,PASS
+"S2: only sizes [14, 16]; ID parameter domain; ID initial-state families",tfim,500 trajectories,all,PASS
+S2N18: only sizes [18]; ID parameter domain; ID initial-state families,tfim,100 trajectories,all,PASS
+"S3: exactly one axis outside the ID domain, all inside the S3 envelope",tfim,"single-axis 700/700, in envelope 700/700",all,PASS
+S3: ID sizes and ID initial-state families,tfim,700,all,PASS
+S3: held-out regions equally represented,tfim,{0: 700},difference <= 1,PASS
+"S4a: no computational-basis, plus or Neel state; ID parameters and sizes",tfim,650 trajectories,all,PASS
+S4a vs ID initial states separable (random forest AUC),tfim,1.000,>=0.99,PASS
+S4b: every state is a single domain wall; ID parameters and sizes,tfim,650 trajectories,all,PASS
+ID initial-state mixture within 4 sigma of 70/15/15,lfim,worst deviation = 0.49 x tolerance,<=1,PASS
+"ID parameters uniform on the domain (KS, smallest p over sets and axes)",lfim,0.0026,>=0.001,PASS
+no single-domain-wall initial state outside S4b (all other sets),lfim,0,0,PASS
+"S2: only sizes [14, 16]; ID parameter domain; ID initial-state families",lfim,500 trajectories,all,PASS
+S2N18: only sizes [18]; ID parameter domain; ID initial-state families,lfim,100 trajectories,all,PASS
+"S3: exactly one axis outside the ID domain, all inside the S3 envelope",lfim,"single-axis 700/700, in envelope 700/700",all,PASS
+S3: ID sizes and ID initial-state families,lfim,700,all,PASS
+S3: held-out regions equally represented,lfim,"{0: 350, 1: 350}",difference <= 1,PASS
+"S4a: no computational-basis, plus or Neel state; ID parameters and sizes",lfim,650 trajectories,all,PASS
+S4a vs ID initial states separable (random forest AUC),lfim,1.000,>=0.99,PASS
+S4b: every state is a single domain wall; ID parameters and sizes,lfim,650 trajectories,all,PASS
+ID initial-state mixture within 4 sigma of 70/15/15,xxz,worst deviation = 0.63 x tolerance,<=1,PASS
+"ID parameters uniform on the domain (KS, smallest p over sets and axes)",xxz,0.0729,>=0.001,PASS
+no single-domain-wall initial state outside S4b (all other sets),xxz,0,0,PASS
+"S2: only sizes [14, 16]; ID parameter domain; ID initial-state families",xxz,500 trajectories,all,PASS
+S2N18: only sizes [18]; ID parameter domain; ID initial-state families,xxz,100 trajectories,all,PASS
+"S3: exactly one axis outside the ID domain, all inside the S3 envelope",xxz,"single-axis 700/700, in envelope 700/700",all,PASS
+S3: ID sizes and ID initial-state families,xxz,700,all,PASS
+S3: held-out regions equally represented,xxz,"{0: 350, 1: 350}",difference <= 1,PASS
+"S4a: no computational-basis, plus or Neel state; ID parameters and sizes",xxz,650 trajectories,all,PASS
+S4a vs ID initial states separable (random forest AUC),xxz,1.000,>=0.99,PASS
+S4b: every state is a single domain wall; ID parameters and sizes,xxz,650 trajectories,all,PASS
+fraction within 0.1 of the critical value >= 15%,tfim/train,0.273,>=0.15,PASS
+fraction within 0.1 of the critical value >= 15%,tfim/val,0.256,>=0.15,PASS
+fraction within 0.1 of the critical value >= 15%,tfim/ccal,0.271,>=0.15,PASS
+"distance-to-critical bins [0,.05,.1,.2,.5] each >= 20 trajectories",tfim/ccal,"[33, 32, 67, 108]",>=20,PASS
+fraction within 0.1 of the critical value >= 15%,tfim/tcal,0.246,>=0.15,PASS
+"distance-to-critical bins [0,.05,.1,.2,.5] each >= 20 trajectories",tfim/tcal,"[28, 31, 58, 123]",>=20,PASS
+fraction within 0.1 of the critical value >= 15%,tfim/test,0.281,>=0.15,PASS
+"distance-to-critical bins [0,.05,.1,.2,.5] each >= 20 trajectories",tfim/test,"[92, 110, 190, 328]",>=20,PASS
+hx bins (4 equal) each >= 20 trajectories,lfim/ccal,"[54, 54, 65, 67]",>=20,PASS
+hx bins (4 equal) each >= 20 trajectories,lfim/tcal,"[46, 54, 78, 62]",>=20,PASS
+hx bins (4 equal) each >= 20 trajectories,lfim/test,"[181, 157, 205, 177]",>=20,PASS
+fraction within 0.1 of the critical value >= 15%,xxz/train,0.283,>=0.15,PASS
+fraction within 0.1 of the critical value >= 15%,xxz/val,0.279,>=0.15,PASS
+fraction within 0.1 of the critical value >= 15%,xxz/ccal,0.283,>=0.15,PASS
+"distance-to-critical bins [0,.05,.1,.2,.5] each >= 20 trajectories",xxz/ccal,"[30, 38, 48, 124]",>=20,PASS
+fraction within 0.1 of the critical value >= 15%,xxz/tcal,0.287,>=0.15,PASS
+"distance-to-critical bins [0,.05,.1,.2,.5] each >= 20 trajectories",xxz/tcal,"[37, 32, 54, 117]",>=20,PASS
+fraction within 0.1 of the critical value >= 15%,xxz/test,0.233,>=0.15,PASS
+"distance-to-critical bins [0,.05,.1,.2,.5] each >= 20 trajectories",xxz/test,"[91, 77, 217, 335]",>=20,PASS
+ID test set has >= 30 Hamiltonian cells (cluster bootstrap),tfim,"40 cells, per-cell min 9, median 19",>=30,PASS
+ID test set has >= 30 Hamiltonian cells (cluster bootstrap),lfim,"100 cells, per-cell min 1, median 7",>=30,PASS
+ID test set has >= 30 Hamiltonian cells (cluster bootstrap),xxz,"100 cells, per-cell min 3, median 7",>=30,PASS
+energy density constant in time for every trajectory (min fraction over sets),tfim,1.0000,>=0.999,PASS
+energy density constant in time for every trajectory (min fraction over sets),lfim,1.0000,>=0.999,PASS
+energy density constant in time for every trajectory (min fraction over sets),xxz,1.0000,>=0.999,PASS
+XXZ m_z constant in time for every trajectory (min fraction over sets),xxz,1.0000,>=0.999,PASS
