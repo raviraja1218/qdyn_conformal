@@ -1,0 +1,35 @@
+nohup: ignoring input
+code commit 0c3571e; expected per family: {'train': 2880, 'val': 720, 'ccal': 240, 'tcal': 240, 'test': 720, 'S2': 500, 'S3': 700, 'S4a': 650, 'S4b': 650, 'S2N18': 100}; total 22200 trajectories
+=== stage C: 30 batches, 1 workers ===
+[03:19:21] tfim S2N18  batch 0000 n=10/10 valid=10/10 verified existing 0.1s | 1/30 OK
+[03:19:21] tfim S2N18  batch 0001 n=10/10 valid=10/10 verified existing 0.0s | 2/30 OK
+[03:19:21] tfim S2N18  batch 0002 n=10/10 valid=10/10 verified existing 0.0s | 3/30 OK
+[03:19:21] tfim S2N18  batch 0003 n=10/10 valid=10/10 verified existing 0.0s | 4/30 OK
+[03:19:21] tfim S2N18  batch 0004 n=10/10 valid=10/10 verified existing 0.0s | 5/30 OK
+[03:19:21] tfim S2N18  batch 0005 n=10/10 valid=10/10 verified existing 0.0s | 6/30 OK
+[03:19:21] tfim S2N18  batch 0006 n=10/10 valid=10/10 verified existing 0.0s | 7/30 OK
+[03:19:21] tfim S2N18  batch 0007 n=10/10 valid=10/10 verified existing 0.0s | 8/30 OK
+[03:19:21] tfim S2N18  batch 0008 n=10/10 valid=10/10 verified existing 0.0s | 9/30 OK
+[03:19:21] tfim S2N18  batch 0009 n=10/10 valid=10/10 verified existing 0.0s | 10/30 OK
+[03:19:21] lfim S2N18  batch 0000 n=10/10 valid=10/10 verified existing 0.0s | 11/30 OK
+[03:19:21] lfim S2N18  batch 0001 n=10/10 valid=10/10 verified existing 0.0s | 12/30 OK
+[03:19:21] lfim S2N18  batch 0002 n=10/10 valid=10/10 verified existing 0.0s | 13/30 OK
+[03:19:21] lfim S2N18  batch 0003 n=10/10 valid=10/10 verified existing 0.0s | 14/30 OK
+[03:19:21] lfim S2N18  batch 0004 n=10/10 valid=10/10 verified existing 0.0s | 15/30 OK
+[03:19:21] lfim S2N18  batch 0005 n=10/10 valid=10/10 verified existing 0.0s | 16/30 OK
+[03:19:21] lfim S2N18  batch 0006 n=10/10 valid=10/10 verified existing 0.0s | 17/30 OK
+[03:19:21] lfim S2N18  batch 0007 n=10/10 valid=10/10 verified existing 0.0s | 18/30 OK
+[03:19:21] lfim S2N18  batch 0008 n=10/10 valid=10/10 verified existing 0.0s | 19/30 OK
+[03:19:21] lfim S2N18  batch 0009 n=10/10 valid=10/10 verified existing 0.1s | 20/30 OK
+[03:19:21] xxz  S2N18  batch 0000 n=10/10 valid=10/10 verified existing 0.0s | 21/30 OK
+[03:19:21] xxz  S2N18  batch 0001 n=10/10 valid=10/10 verified existing 0.0s | 22/30 OK
+[03:19:21] xxz  S2N18  batch 0002 n=10/10 valid=10/10 verified existing 0.0s | 23/30 OK
+[03:24:57] xxz  S2N18  batch 0003 n=10/10 valid=10/10 built 335.3s | 24/30 OK
+[03:24:57] xxz  S2N18  batch 0004 n=10/10 valid=10/10 verified existing 0.0s | 25/30 OK
+[03:24:57] xxz  S2N18  batch 0005 n=10/10 valid=10/10 verified existing 0.0s | 26/30 OK
+[03:24:57] xxz  S2N18  batch 0006 n=10/10 valid=10/10 verified existing 0.0s | 27/30 OK
+[03:24:57] xxz  S2N18  batch 0007 n=10/10 valid=10/10 verified existing 0.0s | 28/30 OK
+[03:24:57] xxz  S2N18  batch 0008 n=10/10 valid=10/10 verified existing 0.0s | 29/30 OK
+[03:24:57] xxz  S2N18  batch 0009 n=10/10 valid=10/10 verified existing 0.0s | 30/30 OK
+=== stage C complete, elapsed 5.6 min ===
+GENERATION COMPLETE
