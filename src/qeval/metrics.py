@@ -3,10 +3,14 @@ import numpy as np
 from scipy.stats import beta
 
 
+ZERO_RMS = 1e-8   # numerical zero for RMS(y); simulator noise on exactly-zero observables is ~1e-13
+
+
 def pooled_relerr(yhat, y):
-    """sqrt(sum (yhat-y)^2) / sqrt(sum y^2) over all trajectories and times; nan if the denominator is zero."""
-    den = np.sqrt((y ** 2).sum())
-    return float(np.sqrt(((yhat - y) ** 2).sum()) / den) if den > 0 else float("nan")
+    """sqrt(sum (yhat-y)^2) / sqrt(sum y^2) over all trajectories and times; nan (unestimable) if RMS(y) < ZERO_RMS."""
+    if np.sqrt((y ** 2).mean()) < ZERO_RMS:
+        return float("nan")
+    return float(np.sqrt(((yhat - y) ** 2).sum()) / np.sqrt((y ** 2).sum()))
 
 
 def rmse(yhat, y):
