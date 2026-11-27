@@ -1,0 +1,21 @@
+  arrays: {'N': ((2880,), 'int64'), 'cell': ((2880,), '<U4'), 'ids': ((2880,), '<U22'), 'index': ((2880,), 'int64'), 'kind': ((2880,), '<U5'), 'obs': ((2880, 101, 4), 'float64'), 'params': ((2880, 4), 'float64'), 'phi': ((2880, 18), 'float64'), 's3_region': ((2880,), 'int64'), 'theta': ((2880, 18), 'float64'), 'times': ((101,), 'float64'), 'x_init': ((2880, 6), 'float64'), 'x_param': ((2880, 2), 'float64')}
+
+== tfim: trajectories sharing identical 6-feature key but with different initial states: 1976/2880 (68.6%)
+   motif features, epochs=500: relerr [0.0329 0.0161 0.0328 0.0171] passed=False
+   motif features, epochs=2000: relerr [0.0026 0.0033 0.0026 0.0024] passed=True
+
+== lfim: trajectories sharing identical 6-feature key but with different initial states: 2004/2880 (69.6%)
+   motif features, epochs=500: relerr [0.0232 0.0155 0.0171 0.017 ] passed=False
+   motif features, epochs=2000: relerr [0.0025 0.0024 0.0026 0.0027] passed=True
+
+== xxz: trajectories sharing identical 6-feature key but with different initial states: 1973/2880 (68.5%)
+   motif features, epochs=500: relerr [0.0151 0.009  0.024  0.0134] passed=False
+   motif features, epochs=2000: relerr [0.0026 0.0018 0.0028 0.0018] passed=True
+
+   family features  epochs  collisions  relerr_m_z  relerr_m_x  relerr_c_zz  relerr_e  passed
+0   tfim  motif39     500    0.686111    0.032927    0.016133     0.032822  0.017106   False
+1   tfim  motif39    2000    0.686111    0.002559    0.003269     0.002584  0.002424    True
+2   lfim  motif39     500    0.695833    0.023231    0.015490     0.017141  0.016967   False
+3   lfim  motif39    2000    0.695833    0.002473    0.002380     0.002616  0.002681    True
+4    xxz  motif39     500    0.685069    0.015131    0.009031     0.023954  0.013413   False
+5    xxz  motif39    2000    0.685069    0.002597    0.001789     0.002773  0.001834    True

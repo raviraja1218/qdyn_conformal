@@ -1,0 +1,60 @@
+
+===== tfim =====
+1 window/grid: shape (2880, 101, 4) tau [0. 5.] -> labels = first 101 points
+2 order check, fraction identically zero per channel [m_z,m_x,c_zz,e]: [0.167 0.844 0.    0.313]
+  fraction constant in time per channel: [0.167 0.844 0.    1.   ] (e must be 1.0; xxz m_z must be 1.0)
+3 scale per channel: [0.2256 0.1811 0.1558 0.4331] | max |y|/scale in subset: [2.96 5.52 6.42 2.12]
+6 finite: True
+7 epochs=500: relerr [0.04   0.0138 0.0613 0.0151]  final_loss 1.21e-03  loss(end)/loss(80%)=0.96  finite=True
+  share of squared error from worst 5 of 100 trajectories: [0.43 0.28 0.7  0.17]
+  kind=neel   n= 19 relerr [   nan    nan 0.0132    nan]
+  kind=plus   n=  6 relerr [0.0065 0.0066 0.01   0.0065]
+  kind=zbits  n= 75 relerr [0.0472    nan 0.1051 0.0183]
+7 epochs=2000: relerr [0.0076 0.005  0.0345 0.0052]  final_loss 2.94e-04  loss(end)/loss(80%)=0.77  finite=True
+  share of squared error from worst 5 of 100 trajectories: [0.63 0.17 0.98 0.2 ]
+  kind=neel   n= 19 relerr [   nan    nan 0.0031    nan]
+  kind=plus   n=  6 relerr [0.0015 0.0012 0.0031 0.0013]
+  kind=zbits  n= 75 relerr [0.0088    nan 0.0599 0.0063]
+
+===== lfim =====
+1 window/grid: shape (2880, 101, 4) tau [0. 5.] -> labels = first 101 points
+2 order check, fraction identically zero per channel [m_z,m_x,c_zz,e]: [0. 0. 0. 0.]
+  fraction constant in time per channel: [0. 0. 0. 1.] (e must be 1.0; xxz m_z must be 1.0)
+3 scale per channel: [0.1839 0.2033 0.4188 0.4548] | max |y|/scale in subset: [4.08 4.92 2.39 2.02]
+6 finite: True
+7 epochs=500: relerr [0.0191 0.0259 0.0144 0.0124]  final_loss 3.55e-04  loss(end)/loss(80%)=0.91  finite=True
+  share of squared error from worst 5 of 100 trajectories: [0.64 0.77 0.15 0.17]
+  kind=neel   n= 14 relerr [0.0885 0.0093 0.0061 0.0065]
+  kind=plus   n= 13 relerr [0.0098 0.0046 0.0158 0.0108]
+  kind=zbits  n= 73 relerr [0.0196 0.0517 0.0235 0.0198]
+7 epochs=2000: relerr [0.0017 0.0019 0.002  0.0021]  final_loss 3.82e-06  loss(end)/loss(80%)=0.87  finite=True
+  share of squared error from worst 5 of 100 trajectories: [0.16 0.18 0.16 0.18]
+  kind=neel   n= 14 relerr [0.0168 0.0016 0.0012 0.0014]
+  kind=plus   n= 13 relerr [0.0014 0.0009 0.0022 0.0015]
+  kind=zbits  n= 73 relerr [0.0016 0.0033 0.003  0.0033]
+
+===== xxz =====
+1 window/grid: shape (2880, 101, 4) tau [0. 5.] -> labels = first 101 points
+2 order check, fraction identically zero per channel [m_z,m_x,c_zz,e]: [0.468 0.86  0.    0.   ]
+  fraction constant in time per channel: [1.    0.86  0.004 1.   ] (e must be 1.0; xxz m_z must be 1.0)
+3 scale per channel: [0.2743 0.2317 0.2481 0.5223] | max |y|/scale in subset: [2.19 4.32 4.03 2.05]
+6 finite: True
+7 epochs=500: relerr [0.0121 0.0067 0.0161 0.0095]  final_loss 1.12e-04  loss(end)/loss(80%)=0.94  finite=True
+  share of squared error from worst 5 of 100 trajectories: [0.23 0.18 0.24 0.23]
+  kind=neel   n= 14 relerr [   nan    nan 0.0095 0.0045]
+  kind=plus   n= 17 relerr [   nan 0.0035 0.0346 0.0059]
+  kind=zbits  n= 69 relerr [0.0104    nan 0.0195 0.0183]
+7 epochs=2000: relerr [0.002  0.0015 0.0022 0.0014]  final_loss 2.74e-06  loss(end)/loss(80%)=0.88  finite=True
+  share of squared error from worst 5 of 100 trajectories: [0.14 0.15 0.16 0.13]
+  kind=neel   n= 14 relerr [   nan    nan 0.0012 0.0011]
+  kind=plus   n= 17 relerr [   nan 0.0007 0.0039 0.0009]
+  kind=zbits  n= 69 relerr [0.0015    nan 0.003  0.0023]
+
+   family  epochs  relerr_m_z  relerr_m_x  relerr_c_zz  relerr_e  final_loss  passed
+0   tfim     500    0.040034    0.013762     0.061270  0.015096    0.001208   False
+1   tfim    2000    0.007601    0.005000     0.034481  0.005165    0.000294   False
+2   lfim     500    0.019074    0.025860     0.014422  0.012444    0.000355   False
+3   lfim    2000    0.001732    0.001926     0.002010  0.002114    0.000004    True
+4    xxz     500    0.012063    0.006701     0.016085  0.009495    0.000112    True
+5    xxz    2000    0.001952    0.001464     0.002244  0.001355    0.000003    True
+SANITY @2000 epochs: FAIL

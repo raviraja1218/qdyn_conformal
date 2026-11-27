@@ -1,0 +1,13 @@
+family,observable,persistence_relerr,trivial
+tfim,m_z,0.9795601391134302,False
+tfim,m_x,1.603770958239788,False
+tfim,c_zz,2.8913772082478144,False
+tfim,e,1.4673462894755262e-14,True
+lfim,m_z,0.8562449097074228,False
+lfim,m_x,1.5836282768257632,False
+lfim,c_zz,0.33079214791872696,False
+lfim,e,2.9408297286330156e-14,True
+xxz,m_z,1.2610546867900628e-15,True
+xxz,m_x,1.2287985107210933,False
+xxz,c_zz,1.221457815523008,False
+xxz,e,1.0847355230313598e-14,True

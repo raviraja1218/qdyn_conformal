@@ -1,0 +1,10 @@
+tfim done
+lfim done
+xxz done
+test                  id_val  size_inner  time_inner
+option                                              
+A_fullgrid_mask          NaN         NaN    0.505272
+B_train_short_grid       NaN         NaN    0.253571
+useN=False          0.106385    0.119233         NaN
+useN=True           0.093695    0.171587         NaN
+F3 use_N = True | F4 time scheme = B

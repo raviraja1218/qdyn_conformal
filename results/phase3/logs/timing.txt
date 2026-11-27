@@ -1,0 +1,10 @@
+  family model  params  sec_per_epoch  peak_gpu_mb
+0   tfim   fno  550468       0.603711   146.945536
+1   tfim   don  433796       0.785511    82.889216
+2   lfim   fno  550468       0.553655   146.945536
+3   lfim   don  433796       0.288825    82.889216
+4    xxz   fno  550468       0.552185   146.945536
+5    xxz   don  433796       0.275878    82.889216
+GP M=8000: OK, peak 1.61 GB
+GP M=12000: OK, peak 3.53 GB
+Projected training hours (largest FNO, median s/epoch per class): 6.7  (limit 16)
