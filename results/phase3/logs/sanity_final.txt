@@ -1,0 +1,6 @@
+  family    enc  relerr_m_z  relerr_m_x  relerr_c_zz  relerr_e    seconds  passed
+0   tfim  motif    0.002559    0.003269     0.002584  0.002424  69.043640    True
+1   lfim  motif    0.002473    0.002380     0.002616  0.002681  68.437986    True
+2    xxz  motif    0.002597    0.001789     0.002773  0.001834  69.381605    True
+determinism: {'tfim': 0.0, 'lfim': 0.0, 'xxz': 0.0} PASS
+SANITY FINAL (2000 epochs, <2%): PASS

@@ -1,0 +1,12 @@
+== 2026-11-27T04:21:16+00:00
+?? results/phase3/logs/entry_check.txt
+phase2-locked
+LOCKS OK
+torch 2.10.0+cu130 cuda True NVIDIA GeForce RTX 4050 Laptop GPU
+memory.total [MiB], memory.free [MiB]
+6141 MiB, 5159 MiB
+/dev/sdd       1007G  145G  811G  16% /
+lrwxrwxrwx 1 raviraja raviraja 47 Nov 26 14:49 data -> /home/raviraja/Research/Datasets/qdyn_conformal
+........................................................................ [ 92%]
+......                                                                   [100%]
+78 passed in 55.33s

@@ -1,0 +1,18 @@
+{'family': 'tfim', 'enc': 'x6', 'val_m_z': np.float64(0.12620905686010012), 'val_m_x': np.float64(0.006633780165682887), 'val_c_zz': np.float64(0.21575453179417167), 'val_e': np.float64(0.015109035136445383), 'val_mean': np.float64(0.09092660098910002), 'val_zbits_mean': np.float64(0.19930748379190297)}
+{'family': 'tfim', 'enc': 'motif', 'val_m_z': np.float64(0.11959182151551746), 'val_m_x': np.float64(0.008313751622179321), 'val_c_zz': np.float64(0.20910977967331776), 'val_e': np.float64(0.017368848977907237), 'val_mean': np.float64(0.08859605044723046), 'val_zbits_mean': np.float64(0.19337000233281584)}
+{'family': 'lfim', 'enc': 'x6', 'val_m_z': np.float64(0.3668680271766939), 'val_m_x': np.float64(0.2689014721762885), 'val_c_zz': np.float64(0.05667362888122729), 'val_e': np.float64(0.03092090449551547), 'val_mean': np.float64(0.1808410081824313), 'val_zbits_mean': np.float64(0.2735472346209954)}
+{'family': 'lfim', 'enc': 'motif', 'val_m_z': np.float64(0.28309245546680367), 'val_m_x': np.float64(0.23109210868020957), 'val_c_zz': np.float64(0.052116881336365745), 'val_e': np.float64(0.026449177814443323), 'val_mean': np.float64(0.1481876558244556), 'val_zbits_mean': np.float64(0.22836454850069385)}
+{'family': 'xxz', 'enc': 'x6', 'val_m_z': np.float64(0.013331024475383478), 'val_m_x': np.float64(0.011780464699791736), 'val_c_zz': np.float64(0.1739504085722274), 'val_e': np.float64(0.014044300349490843), 'val_mean': np.float64(0.053276549524223366), 'val_zbits_mean': np.float64(0.0999451725861553)}
+{'family': 'xxz', 'enc': 'motif', 'val_m_z': np.float64(0.014742042470310798), 'val_m_x': np.float64(0.014080027897375608), 'val_c_zz': np.float64(0.16227192540645657), 'val_e': np.float64(0.014785754735732959), 'val_mean': np.float64(0.05146993762746899), 'val_zbits_mean': np.float64(0.09465041632843235)}
+  family    enc   val_m_z   val_m_x  val_c_zz     val_e  val_mean  val_zbits_mean
+0   tfim     x6  0.126209  0.006634  0.215755  0.015109  0.090927        0.199307
+1   tfim  motif  0.119592  0.008314  0.209110  0.017369  0.088596        0.193370
+2   lfim     x6  0.366868  0.268901  0.056674  0.030921  0.180841        0.273547
+3   lfim  motif  0.283092  0.231092  0.052117  0.026449  0.148188        0.228365
+4    xxz     x6  0.013331  0.011780  0.173950  0.014044  0.053277        0.099945
+5    xxz  motif  0.014742  0.014080  0.162272  0.014786  0.051470        0.094650
+enc
+motif    0.096085
+x6       0.108348
+Name: val_mean, dtype: float64
+F2 encoding chosen: motif

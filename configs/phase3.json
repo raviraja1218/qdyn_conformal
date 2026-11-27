@@ -1,0 +1,126 @@
+{
+  "phase": 3,
+  "master_seed": 20261126,
+  "seed_stage_id": 3,
+  "n_seeds": 10,
+  "design_seed_start": 90,
+  "accuracy_bar": {
+    "metric": "pooled_relative_error_amendment3_A1",
+    "threshold": 0.05,
+    "model": "FNO-P",
+    "set": "test",
+    "window_tau": [
+      0,
+      5
+    ],
+    "aggregation": "mean_over_10_seeds_report_sd_and_worst",
+    "per": "family_observable_pair",
+    "trivial_pairs": "flag_but_count"
+  },
+  "inputs": {
+    "param_features": 2,
+    "init_encoding": "motif",
+    "use_N_over_18": true
+  },
+  "time_scheme": "B",
+  "targets": {
+    "scale": "train_pooled_rms_tau<=5",
+    "floor": 0.001,
+    "loss": "masked_mse_equal_weight",
+    "physics_penalty": false,
+    "clipping": false
+  },
+  "fno": {
+    "width": [
+      32,
+      48,
+      64
+    ],
+    "modes": [
+      12,
+      16
+    ],
+    "layers": 4,
+    "pad_frac": 0.1,
+    "max_params": 1000000
+  },
+  "deeponet": {
+    "depth": [
+      3,
+      4
+    ],
+    "width": [
+      128,
+      256
+    ],
+    "K": [
+      64,
+      128
+    ],
+    "param_match_tolerance": 0.25
+  },
+  "gp": {
+    "M": [
+      4000,
+      8000,
+      12000
+    ],
+    "kernels": [
+      "rbf",
+      "matern52"
+    ],
+    "hyperparams": "ML-II seed0 per family",
+    "seeds": "10 subsamples"
+  },
+  "variants": {
+    "dropout_rates": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "mc_passes": 30,
+    "quantile_levels": [
+      0.025,
+      0.05,
+      0.5,
+      0.95,
+      0.975
+    ]
+  },
+  "tuning": {
+    "trials_per_class_family": 10,
+    "epochs_per_trial": 200,
+    "final_epochs": 300,
+    "schedule": "cosine",
+    "optimizer": "AdamW",
+    "batch": 64
+  },
+  "thresholds": {
+    "sanity_relerr": 0.02,
+    "sanity_epochs": 2000,
+    "determinism_rel": 0.0001,
+    "projected_hours_max": 16
+  },
+  "prediction_files": {
+    "dtype": "float32",
+    "grid_points": 201,
+    "sets": [
+      "train",
+      "val",
+      "ccal",
+      "tcal",
+      "test",
+      "S2",
+      "S2N18",
+      "S3",
+      "S4a",
+      "S4b",
+      "pilot"
+    ]
+  },
+  "freeze": {
+    "tag": "step3.3-models-frozen",
+    "unseal_script": "phases/phase3_models/predict_all.py",
+    "unseal_once_per_set": true
+  }
+}

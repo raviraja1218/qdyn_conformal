@@ -1,0 +1,6 @@
+  family  relerr_m_z  relerr_m_x  relerr_c_zz  relerr_e  final_loss    seconds  passed
+0   tfim    0.040034    0.013762     0.061270  0.015096    0.001208  26.856430   False
+1   lfim    0.019074    0.025860     0.014422  0.012444    0.000355  26.591718   False
+2    xxz    0.012063    0.006701     0.016085  0.009495    0.000112  27.791106    True
+determinism (max rel diff, limit 1e-4): {'tfim': 0.0, 'lfim': 0.0, 'xxz': 0.0} PASS
+SANITY (<2% on every observable, every family): FAIL -> run data checklist before changing any model
