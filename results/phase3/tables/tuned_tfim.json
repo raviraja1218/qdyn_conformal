@@ -1,0 +1,17 @@
+{
+ "fno": {
+  "w": 64,
+  "m": 12,
+  "params": 432836,
+  "val_mean": 0.03383889357274251
+ },
+ "don": {
+  "depth": 4,
+  "width": 256,
+  "K": 64,
+  "params": 507716,
+  "val_mean": 0.034211023422070705
+ },
+ "param_ratio_don_over_fno": 1.1729985491040487,
+ "epochs_per_trial": 200
+}
