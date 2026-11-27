@@ -1,0 +1,124 @@
+    epoch 200/600  loss 1.473e-03  286s
+    epoch 400/600  loss 1.998e-04  578s
+    epoch 600/600  loss 5.577e-05  865s
+{'family': 'xxz', 'variant': 'fno_p', 'seed': 0, 'p': 0.0, 'w': 64, 'm': 16, 'epochs': 600, 'params': 563908, 'minutes': 14.418, 'peak_mb': 119.8771, 'final_loss': 0.0001, 'val_mean': 0.0287, 'val_m_z': 0.0128, 'val_m_x': 0.0079, 'val_c_zz': 0.0831, 'val_e': 0.0109}
+    epoch 200/600  loss 1.522e-03  206s
+    epoch 400/600  loss 1.210e-04  400s
+    epoch 600/600  loss 4.441e-05  599s
+{'family': 'xxz', 'variant': 'fno_p', 'seed': 1, 'p': 0.0, 'w': 64, 'm': 16, 'epochs': 600, 'params': 563908, 'minutes': 9.9816, 'peak_mb': 125.3893, 'final_loss': 0.0, 'val_mean': 0.0291, 'val_m_z': 0.0141, 'val_m_x': 0.0071, 'val_c_zz': 0.083, 'val_e': 0.0122}
+    epoch 200/600  loss 1.119e-03  204s
+    epoch 400/600  loss 3.583e-04  412s
+    epoch 600/600  loss 2.910e-05  618s
+{'family': 'xxz', 'variant': 'fno_p', 'seed': 2, 'p': 0.0, 'w': 64, 'm': 16, 'epochs': 600, 'params': 563908, 'minutes': 10.3031, 'peak_mb': 125.3893, 'final_loss': 0.0, 'val_mean': 0.0307, 'val_m_z': 0.013, 'val_m_x': 0.0081, 'val_c_zz': 0.087, 'val_e': 0.0147}
+    epoch 200/600  loss 2.852e-03  204s
+    epoch 400/600  loss 1.501e-04  405s
+    epoch 600/600  loss 3.663e-05  607s
+{'family': 'xxz', 'variant': 'fno_p', 'seed': 3, 'p': 0.0, 'w': 64, 'm': 16, 'epochs': 600, 'params': 563908, 'minutes': 10.1233, 'peak_mb': 125.3893, 'final_loss': 0.0, 'val_mean': 0.0344, 'val_m_z': 0.0186, 'val_m_x': 0.0119, 'val_c_zz': 0.0901, 'val_e': 0.0171}
+    epoch 200/600  loss 7.116e-04  201s
+    epoch 400/600  loss 1.041e-04  406s
+    epoch 600/600  loss 3.643e-05  610s
+{'family': 'xxz', 'variant': 'fno_p', 'seed': 4, 'p': 0.0, 'w': 64, 'm': 16, 'epochs': 600, 'params': 563908, 'minutes': 10.1747, 'peak_mb': 125.3893, 'final_loss': 0.0, 'val_mean': 0.0331, 'val_m_z': 0.0166, 'val_m_x': 0.0092, 'val_c_zz': 0.0903, 'val_e': 0.0163}
+    epoch 200/600  loss 1.666e-03  205s
+    epoch 400/600  loss 1.749e-04  402s
+    epoch 600/600  loss 5.290e-05  604s
+{'family': 'xxz', 'variant': 'fno_p', 'seed': 5, 'p': 0.0, 'w': 64, 'm': 16, 'epochs': 600, 'params': 563908, 'minutes': 10.0623, 'peak_mb': 125.3893, 'final_loss': 0.0001, 'val_mean': 0.0302, 'val_m_z': 0.0167, 'val_m_x': 0.0084, 'val_c_zz': 0.0836, 'val_e': 0.0119}
+    epoch 200/600  loss 1.122e-03  203s
+    epoch 400/600  loss 1.536e-04  401s
+    epoch 600/600  loss 4.441e-05  604s
+{'family': 'xxz', 'variant': 'fno_p', 'seed': 6, 'p': 0.0, 'w': 64, 'm': 16, 'epochs': 600, 'params': 563908, 'minutes': 10.0604, 'peak_mb': 125.3893, 'final_loss': 0.0, 'val_mean': 0.0299, 'val_m_z': 0.0133, 'val_m_x': 0.0069, 'val_c_zz': 0.0849, 'val_e': 0.0144}
+    epoch 200/600  loss 1.301e-03  199s
+    epoch 400/600  loss 1.640e-04  401s
+    epoch 600/600  loss 4.137e-05  604s
+{'family': 'xxz', 'variant': 'fno_p', 'seed': 7, 'p': 0.0, 'w': 64, 'm': 16, 'epochs': 600, 'params': 563908, 'minutes': 10.0652, 'peak_mb': 125.3893, 'final_loss': 0.0, 'val_mean': 0.0299, 'val_m_z': 0.0139, 'val_m_x': 0.0072, 'val_c_zz': 0.0848, 'val_e': 0.0136}
+    epoch 200/600  loss 1.781e-03  201s
+    epoch 400/600  loss 2.838e-04  401s
+    epoch 600/600  loss 5.479e-05  599s
+{'family': 'xxz', 'variant': 'fno_p', 'seed': 8, 'p': 0.0, 'w': 64, 'm': 16, 'epochs': 600, 'params': 563908, 'minutes': 9.9911, 'peak_mb': 125.3893, 'final_loss': 0.0001, 'val_mean': 0.0293, 'val_m_z': 0.0168, 'val_m_x': 0.007, 'val_c_zz': 0.0804, 'val_e': 0.0131}
+    epoch 200/600  loss 8.859e-04  200s
+    epoch 400/600  loss 3.088e-04  404s
+    epoch 600/600  loss 4.137e-05  607s
+{'family': 'xxz', 'variant': 'fno_p', 'seed': 9, 'p': 0.0, 'w': 64, 'm': 16, 'epochs': 600, 'params': 563908, 'minutes': 10.1167, 'peak_mb': 125.3893, 'final_loss': 0.0, 'val_mean': 0.0321, 'val_m_z': 0.017, 'val_m_x': 0.0069, 'val_c_zz': 0.0868, 'val_e': 0.0178}
+    epoch 200/600  loss 2.935e-03  200s
+    epoch 400/600  loss 1.010e-03  403s
+    epoch 600/600  loss 6.598e-04  606s
+{'family': 'xxz', 'variant': 'fno_d', 'seed': 0, 'p': 0.05, 'w': 64, 'm': 16, 'epochs': 600, 'params': 563908, 'minutes': 10.0953, 'peak_mb': 128.1254, 'final_loss': 0.0007, 'val_mean': 0.0311, 'val_m_z': 0.0206, 'val_m_x': 0.0109, 'val_c_zz': 0.074, 'val_e': 0.0188, 'val_det': 0.042}
+    epoch 200/600  loss 4.621e-03  205s
+    epoch 400/600  loss 9.482e-04  407s
+    epoch 600/600  loss 6.593e-04  612s
+{'family': 'xxz', 'variant': 'fno_d', 'seed': 1, 'p': 0.05, 'w': 64, 'm': 16, 'epochs': 600, 'params': 563908, 'minutes': 10.2006, 'peak_mb': 128.1254, 'final_loss': 0.0007, 'val_mean': 0.0307, 'val_m_z': 0.0201, 'val_m_x': 0.0106, 'val_c_zz': 0.0748, 'val_e': 0.0171, 'val_det': 0.0413}
+    epoch 200/600  loss 3.253e-03  207s
+    epoch 400/600  loss 9.960e-04  450s
+    epoch 600/600  loss 7.005e-04  693s
+{'family': 'xxz', 'variant': 'fno_d', 'seed': 2, 'p': 0.05, 'w': 64, 'm': 16, 'epochs': 600, 'params': 563908, 'minutes': 11.5419, 'peak_mb': 128.1254, 'final_loss': 0.0007, 'val_mean': 0.0319, 'val_m_z': 0.0202, 'val_m_x': 0.0108, 'val_c_zz': 0.0775, 'val_e': 0.019, 'val_det': 0.0419}
+    epoch 200/600  loss 2.615e-03  243s
+    epoch 400/600  loss 9.395e-04  492s
+    epoch 600/600  loss 6.307e-04  749s
+{'family': 'xxz', 'variant': 'fno_d', 'seed': 3, 'p': 0.05, 'w': 64, 'm': 16, 'epochs': 600, 'params': 563908, 'minutes': 12.485, 'peak_mb': 128.1254, 'final_loss': 0.0006, 'val_mean': 0.0347, 'val_m_z': 0.0256, 'val_m_x': 0.0125, 'val_c_zz': 0.08, 'val_e': 0.0206, 'val_det': 0.0468}
+    epoch 200/600  loss 3.320e-03  262s
+    epoch 400/600  loss 1.207e-03  548s
+    epoch 600/600  loss 7.605e-04  849s
+{'family': 'xxz', 'variant': 'fno_d', 'seed': 4, 'p': 0.05, 'w': 64, 'm': 16, 'epochs': 600, 'params': 563908, 'minutes': 14.1505, 'peak_mb': 128.1254, 'final_loss': 0.0008, 'val_mean': 0.0319, 'val_m_z': 0.0207, 'val_m_x': 0.0115, 'val_c_zz': 0.0756, 'val_e': 0.0199, 'val_det': 0.0432}
+    epoch 200/600  loss 2.811e-03  261s
+    epoch 400/600  loss 1.088e-03  452s
+    epoch 600/600  loss 6.552e-04  648s
+{'family': 'xxz', 'variant': 'fno_d', 'seed': 5, 'p': 0.05, 'w': 64, 'm': 16, 'epochs': 600, 'params': 563908, 'minutes': 10.8069, 'peak_mb': 128.1254, 'final_loss': 0.0007, 'val_mean': 0.0292, 'val_m_z': 0.0177, 'val_m_x': 0.0103, 'val_c_zz': 0.0726, 'val_e': 0.0161, 'val_det': 0.0426}
+    epoch 200/600  loss 2.498e-03  201s
+    epoch 400/600  loss 1.150e-03  405s
+    epoch 600/600  loss 7.424e-04  610s
+{'family': 'xxz', 'variant': 'fno_d', 'seed': 6, 'p': 0.05, 'w': 64, 'm': 16, 'epochs': 600, 'params': 563908, 'minutes': 10.1687, 'peak_mb': 128.1254, 'final_loss': 0.0007, 'val_mean': 0.0299, 'val_m_z': 0.0186, 'val_m_x': 0.0115, 'val_c_zz': 0.0735, 'val_e': 0.0162, 'val_det': 0.0429}
+    epoch 200/600  loss 2.316e-03  206s
+    epoch 400/600  loss 1.051e-03  412s
+    epoch 600/600  loss 7.064e-04  619s
+{'family': 'xxz', 'variant': 'fno_d', 'seed': 7, 'p': 0.05, 'w': 64, 'm': 16, 'epochs': 600, 'params': 563908, 'minutes': 10.3105, 'peak_mb': 128.1254, 'final_loss': 0.0007, 'val_mean': 0.0294, 'val_m_z': 0.0198, 'val_m_x': 0.0098, 'val_c_zz': 0.0725, 'val_e': 0.0157, 'val_det': 0.0413}
+    epoch 200/600  loss 2.522e-03  204s
+    epoch 400/600  loss 9.487e-04  408s
+    epoch 600/600  loss 6.157e-04  613s
+{'family': 'xxz', 'variant': 'fno_d', 'seed': 8, 'p': 0.05, 'w': 64, 'm': 16, 'epochs': 600, 'params': 563908, 'minutes': 10.213, 'peak_mb': 128.1254, 'final_loss': 0.0006, 'val_mean': 0.0304, 'val_m_z': 0.017, 'val_m_x': 0.0094, 'val_c_zz': 0.0763, 'val_e': 0.019, 'val_det': 0.0466}
+    epoch 200/600  loss 2.453e-03  205s
+    epoch 400/600  loss 9.501e-04  408s
+    epoch 600/600  loss 6.471e-04  611s
+{'family': 'xxz', 'variant': 'fno_d', 'seed': 9, 'p': 0.05, 'w': 64, 'm': 16, 'epochs': 600, 'params': 563908, 'minutes': 10.1821, 'peak_mb': 128.1254, 'final_loss': 0.0006, 'val_mean': 0.0298, 'val_m_z': 0.0187, 'val_m_x': 0.0108, 'val_c_zz': 0.0743, 'val_e': 0.0152, 'val_det': 0.0413}
+/home/raviraja/projects/qdyn_conformal/src/qmodels/p3fno.py:49: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0); opt.step(); sch.step(); tot += float(loss) * len(idx)
+    epoch 200/600  loss 3.228e-03  199s
+    epoch 400/600  loss 1.113e-03  404s
+    epoch 600/600  loss 4.734e-04  608s
+{'family': 'xxz', 'variant': 'fno_q', 'seed': 0, 'p': 0.0, 'w': 64, 'm': 16, 'epochs': 600, 'params': 565972, 'minutes': 10.1369, 'peak_mb': 215.1629, 'final_loss': 0.0005, 'val_mean': 0.0251, 'val_m_z': 0.0096, 'val_m_x': 0.005, 'val_c_zz': 0.0769, 'val_e': 0.0088, 'cov90_m_z': 0.5616, 'cov90_m_x': 0.8329, 'cov90_c_zz': 0.3917, 'cov90_e': 0.5756}
+    epoch 200/600  loss 3.615e-03  201s
+    epoch 400/600  loss 1.271e-03  405s
+    epoch 600/600  loss 4.876e-04  609s
+{'family': 'xxz', 'variant': 'fno_q', 'seed': 1, 'p': 0.0, 'w': 64, 'm': 16, 'epochs': 600, 'params': 565972, 'minutes': 10.1514, 'peak_mb': 215.1793, 'final_loss': 0.0005, 'val_mean': 0.0259, 'val_m_z': 0.0103, 'val_m_x': 0.0052, 'val_c_zz': 0.0777, 'val_e': 0.0104, 'cov90_m_z': 0.5424, 'cov90_m_x': 0.846, 'cov90_c_zz': 0.3912, 'cov90_e': 0.5443}
+    epoch 200/600  loss 3.654e-03  208s
+    epoch 400/600  loss 1.132e-03  413s
+    epoch 600/600  loss 4.341e-04  620s
+{'family': 'xxz', 'variant': 'fno_q', 'seed': 2, 'p': 0.0, 'w': 64, 'm': 16, 'epochs': 600, 'params': 565972, 'minutes': 10.3252, 'peak_mb': 215.1793, 'final_loss': 0.0004, 'val_mean': 0.0256, 'val_m_z': 0.0102, 'val_m_x': 0.0047, 'val_c_zz': 0.0774, 'val_e': 0.0102, 'cov90_m_z': 0.5462, 'cov90_m_x': 0.8444, 'cov90_c_zz': 0.3634, 'cov90_e': 0.5401}
+    epoch 200/600  loss 3.388e-03  204s
+    epoch 400/600  loss 9.470e-04  409s
+    epoch 600/600  loss 3.372e-04  616s
+{'family': 'xxz', 'variant': 'fno_q', 'seed': 3, 'p': 0.0, 'w': 64, 'm': 16, 'epochs': 600, 'params': 565972, 'minutes': 10.265, 'peak_mb': 215.1793, 'final_loss': 0.0003, 'val_mean': 0.0261, 'val_m_z': 0.0101, 'val_m_x': 0.0042, 'val_c_zz': 0.079, 'val_e': 0.0112, 'cov90_m_z': 0.5508, 'cov90_m_x': 0.8355, 'cov90_c_zz': 0.3109, 'cov90_e': 0.5016}
+    epoch 200/600  loss 3.437e-03  205s
+    epoch 400/600  loss 1.169e-03  411s
+    epoch 600/600  loss 3.777e-04  614s
+{'family': 'xxz', 'variant': 'fno_q', 'seed': 4, 'p': 0.0, 'w': 64, 'm': 16, 'epochs': 600, 'params': 565972, 'minutes': 10.2315, 'peak_mb': 215.1793, 'final_loss': 0.0004, 'val_mean': 0.0268, 'val_m_z': 0.0121, 'val_m_x': 0.005, 'val_c_zz': 0.08, 'val_e': 0.0102, 'cov90_m_z': 0.525, 'cov90_m_x': 0.8356, 'cov90_c_zz': 0.3275, 'cov90_e': 0.5145}
+    epoch 200/600  loss 3.394e-03  203s
+    epoch 400/600  loss 1.202e-03  409s
+    epoch 600/600  loss 4.299e-04  609s
+{'family': 'xxz', 'variant': 'fno_q', 'seed': 5, 'p': 0.0, 'w': 64, 'm': 16, 'epochs': 600, 'params': 565972, 'minutes': 10.1491, 'peak_mb': 215.1793, 'final_loss': 0.0004, 'val_mean': 0.0257, 'val_m_z': 0.0113, 'val_m_x': 0.0051, 'val_c_zz': 0.0764, 'val_e': 0.01, 'cov90_m_z': 0.5159, 'cov90_m_x': 0.8316, 'cov90_c_zz': 0.3676, 'cov90_e': 0.5216}
+    epoch 200/600  loss 3.821e-03  204s
+    epoch 400/600  loss 1.214e-03  405s
+    epoch 600/600  loss 5.369e-04  610s
+{'family': 'xxz', 'variant': 'fno_q', 'seed': 6, 'p': 0.0, 'w': 64, 'm': 16, 'epochs': 600, 'params': 565972, 'minutes': 10.1663, 'peak_mb': 215.1793, 'final_loss': 0.0005, 'val_mean': 0.0266, 'val_m_z': 0.0128, 'val_m_x': 0.0071, 'val_c_zz': 0.0777, 'val_e': 0.0088, 'cov90_m_z': 0.516, 'cov90_m_x': 0.8412, 'cov90_c_zz': 0.423, 'cov90_e': 0.5784}
+    epoch 200/600  loss 3.575e-03  204s
+    epoch 400/600  loss 1.196e-03  405s
+    epoch 600/600  loss 4.826e-04  612s
+{'family': 'xxz', 'variant': 'fno_q', 'seed': 7, 'p': 0.0, 'w': 64, 'm': 16, 'epochs': 600, 'params': 565972, 'minutes': 10.2011, 'peak_mb': 215.1793, 'final_loss': 0.0005, 'val_mean': 0.0262, 'val_m_z': 0.0109, 'val_m_x': 0.0054, 'val_c_zz': 0.0781, 'val_e': 0.0104, 'cov90_m_z': 0.5649, 'cov90_m_x': 0.8466, 'cov90_c_zz': 0.3784, 'cov90_e': 0.5425}
+    epoch 200/600  loss 3.616e-03  203s
+    epoch 400/600  loss 1.264e-03  410s
+    epoch 600/600  loss 4.513e-04  612s
+{'family': 'xxz', 'variant': 'fno_q', 'seed': 8, 'p': 0.0, 'w': 64, 'm': 16, 'epochs': 600, 'params': 565972, 'minutes': 10.1993, 'peak_mb': 215.1793, 'final_loss': 0.0005, 'val_mean': 0.0257, 'val_m_z': 0.0118, 'val_m_x': 0.0062, 'val_c_zz': 0.0772, 'val_e': 0.0074, 'cov90_m_z': 0.5263, 'cov90_m_x': 0.8357, 'cov90_c_zz': 0.3707, 'cov90_e': 0.5922}
+    epoch 200/600  loss 3.417e-03  201s
+    epoch 400/600  loss 1.115e-03  400s
+    epoch 600/600  loss 4.131e-04  580s
+{'family': 'xxz', 'variant': 'fno_q', 'seed': 9, 'p': 0.0, 'w': 64, 'm': 16, 'epochs': 600, 'params': 565972, 'minutes': 9.6629, 'peak_mb': 215.1793, 'final_loss': 0.0004, 'val_mean': 0.0262, 'val_m_z': 0.0125, 'val_m_x': 0.0048, 'val_c_zz': 0.0771, 'val_e': 0.0105, 'cov90_m_z': 0.5056, 'cov90_m_x': 0.8153, 'cov90_c_zz': 0.3632, 'cov90_e': 0.5108}
+FNO FINAL DONE xxz 30
