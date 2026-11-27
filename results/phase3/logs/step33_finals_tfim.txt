@@ -1,0 +1,124 @@
+    epoch 200/600  loss 7.757e-04  288s
+    epoch 400/600  loss 1.302e-04  581s
+    epoch 600/600  loss 4.857e-05  862s
+{'family': 'tfim', 'variant': 'fno_p', 'seed': 0, 'p': 0.0, 'w': 64, 'm': 12, 'epochs': 600, 'params': 432836, 'minutes': 14.3664, 'peak_mb': 117.9602, 'final_loss': 0.0, 'val_mean': 0.0257, 'val_m_z': 0.0304, 'val_m_x': 0.0025, 'val_c_zz': 0.0617, 'val_e': 0.0083}
+    epoch 200/600  loss 8.513e-04  204s
+    epoch 400/600  loss 1.205e-04  393s
+    epoch 600/600  loss 5.507e-05  595s
+{'family': 'tfim', 'variant': 'fno_p', 'seed': 1, 'p': 0.0, 'w': 64, 'm': 12, 'epochs': 600, 'params': 432836, 'minutes': 9.9239, 'peak_mb': 122.2436, 'final_loss': 0.0001, 'val_mean': 0.0238, 'val_m_z': 0.0269, 'val_m_x': 0.0025, 'val_c_zz': 0.0582, 'val_e': 0.0075}
+    epoch 200/600  loss 7.243e-04  205s
+    epoch 400/600  loss 1.082e-04  410s
+    epoch 600/600  loss 4.653e-05  614s
+{'family': 'tfim', 'variant': 'fno_p', 'seed': 2, 'p': 0.0, 'w': 64, 'm': 12, 'epochs': 600, 'params': 432836, 'minutes': 10.235, 'peak_mb': 122.2436, 'final_loss': 0.0, 'val_mean': 0.0271, 'val_m_z': 0.0309, 'val_m_x': 0.0024, 'val_c_zz': 0.0674, 'val_e': 0.0077}
+    epoch 200/600  loss 6.938e-04  204s
+    epoch 400/600  loss 2.285e-04  402s
+    epoch 600/600  loss 4.811e-05  603s
+{'family': 'tfim', 'variant': 'fno_p', 'seed': 3, 'p': 0.0, 'w': 64, 'm': 12, 'epochs': 600, 'params': 432836, 'minutes': 10.049, 'peak_mb': 122.2436, 'final_loss': 0.0, 'val_mean': 0.0282, 'val_m_z': 0.0334, 'val_m_x': 0.0031, 'val_c_zz': 0.0673, 'val_e': 0.0091}
+    epoch 200/600  loss 2.194e-03  202s
+    epoch 400/600  loss 1.017e-04  407s
+    epoch 600/600  loss 4.083e-05  608s
+{'family': 'tfim', 'variant': 'fno_p', 'seed': 4, 'p': 0.0, 'w': 64, 'm': 12, 'epochs': 600, 'params': 432836, 'minutes': 10.1302, 'peak_mb': 122.2436, 'final_loss': 0.0, 'val_mean': 0.028, 'val_m_z': 0.033, 'val_m_x': 0.0026, 'val_c_zz': 0.0674, 'val_e': 0.0088}
+    epoch 200/600  loss 9.760e-04  202s
+    epoch 400/600  loss 1.652e-04  402s
+    epoch 600/600  loss 6.062e-05  601s
+{'family': 'tfim', 'variant': 'fno_p', 'seed': 5, 'p': 0.0, 'w': 64, 'm': 12, 'epochs': 600, 'params': 432836, 'minutes': 10.0116, 'peak_mb': 122.2436, 'final_loss': 0.0001, 'val_mean': 0.0252, 'val_m_z': 0.0292, 'val_m_x': 0.0024, 'val_c_zz': 0.0608, 'val_e': 0.0082}
+    epoch 200/600  loss 5.496e-04  201s
+    epoch 400/600  loss 1.925e-04  402s
+    epoch 600/600  loss 4.673e-05  600s
+{'family': 'tfim', 'variant': 'fno_p', 'seed': 6, 'p': 0.0, 'w': 64, 'm': 12, 'epochs': 600, 'params': 432836, 'minutes': 9.9978, 'peak_mb': 122.2436, 'final_loss': 0.0, 'val_mean': 0.0267, 'val_m_z': 0.0308, 'val_m_x': 0.0024, 'val_c_zz': 0.0653, 'val_e': 0.0084}
+    epoch 200/600  loss 8.195e-04  201s
+    epoch 400/600  loss 1.358e-04  404s
+    epoch 600/600  loss 4.654e-05  602s
+{'family': 'tfim', 'variant': 'fno_p', 'seed': 7, 'p': 0.0, 'w': 64, 'm': 12, 'epochs': 600, 'params': 432836, 'minutes': 10.0288, 'peak_mb': 122.2436, 'final_loss': 0.0, 'val_mean': 0.0262, 'val_m_z': 0.0304, 'val_m_x': 0.0025, 'val_c_zz': 0.0638, 'val_e': 0.0082}
+    epoch 200/600  loss 8.520e-04  201s
+    epoch 400/600  loss 1.631e-04  399s
+    epoch 600/600  loss 5.965e-05  599s
+{'family': 'tfim', 'variant': 'fno_p', 'seed': 8, 'p': 0.0, 'w': 64, 'm': 12, 'epochs': 600, 'params': 432836, 'minutes': 9.9859, 'peak_mb': 122.2436, 'final_loss': 0.0001, 'val_mean': 0.0269, 'val_m_z': 0.0313, 'val_m_x': 0.0028, 'val_c_zz': 0.0652, 'val_e': 0.0083}
+    epoch 200/600  loss 1.115e-03  196s
+    epoch 400/600  loss 1.841e-04  397s
+    epoch 600/600  loss 5.767e-05  597s
+{'family': 'tfim', 'variant': 'fno_p', 'seed': 9, 'p': 0.0, 'w': 64, 'm': 12, 'epochs': 600, 'params': 432836, 'minutes': 9.9568, 'peak_mb': 122.2436, 'final_loss': 0.0001, 'val_mean': 0.0311, 'val_m_z': 0.0354, 'val_m_x': 0.0028, 'val_c_zz': 0.0776, 'val_e': 0.0084}
+    epoch 200/600  loss 2.554e-03  199s
+    epoch 400/600  loss 1.013e-03  403s
+    epoch 600/600  loss 5.803e-04  603s
+{'family': 'tfim', 'variant': 'fno_d', 'seed': 0, 'p': 0.05, 'w': 64, 'm': 12, 'epochs': 600, 'params': 432836, 'minutes': 10.0505, 'peak_mb': 124.9797, 'final_loss': 0.0006, 'val_mean': 0.0258, 'val_m_z': 0.0303, 'val_m_x': 0.0043, 'val_c_zz': 0.059, 'val_e': 0.0097, 'val_det': 0.0406}
+    epoch 200/600  loss 2.062e-03  205s
+    epoch 400/600  loss 9.274e-04  407s
+    epoch 600/600  loss 6.078e-04  609s
+{'family': 'tfim', 'variant': 'fno_d', 'seed': 1, 'p': 0.05, 'w': 64, 'm': 12, 'epochs': 600, 'params': 432836, 'minutes': 10.1493, 'peak_mb': 124.9797, 'final_loss': 0.0006, 'val_mean': 0.0303, 'val_m_z': 0.0352, 'val_m_x': 0.0056, 'val_c_zz': 0.0687, 'val_e': 0.0119, 'val_det': 0.0463}
+    epoch 200/600  loss 1.810e-03  202s
+    epoch 400/600  loss 8.241e-04  432s
+    epoch 600/600  loss 5.615e-04  673s
+{'family': 'tfim', 'variant': 'fno_d', 'seed': 2, 'p': 0.05, 'w': 64, 'm': 12, 'epochs': 600, 'params': 432836, 'minutes': 11.2215, 'peak_mb': 124.9797, 'final_loss': 0.0006, 'val_mean': 0.031, 'val_m_z': 0.0361, 'val_m_x': 0.0042, 'val_c_zz': 0.0722, 'val_e': 0.0114, 'val_det': 0.0483}
+    epoch 200/600  loss 2.383e-03  246s
+    epoch 400/600  loss 9.063e-04  493s
+    epoch 600/600  loss 6.350e-04  752s
+{'family': 'tfim', 'variant': 'fno_d', 'seed': 3, 'p': 0.05, 'w': 64, 'm': 12, 'epochs': 600, 'params': 432836, 'minutes': 12.534, 'peak_mb': 124.9797, 'final_loss': 0.0006, 'val_mean': 0.0274, 'val_m_z': 0.0311, 'val_m_x': 0.0043, 'val_c_zz': 0.0641, 'val_e': 0.0102, 'val_det': 0.0408}
+    epoch 200/600  loss 1.789e-03  260s
+    epoch 400/600  loss 7.697e-04  540s
+    epoch 600/600  loss 5.728e-04  843s
+{'family': 'tfim', 'variant': 'fno_d', 'seed': 4, 'p': 0.05, 'w': 64, 'm': 12, 'epochs': 600, 'params': 432836, 'minutes': 14.0453, 'peak_mb': 124.9797, 'final_loss': 0.0006, 'val_mean': 0.0296, 'val_m_z': 0.0335, 'val_m_x': 0.0045, 'val_c_zz': 0.0693, 'val_e': 0.0112, 'val_det': 0.0447}
+    epoch 200/600  loss 1.903e-03  288s
+    epoch 400/600  loss 8.281e-04  467s
+    epoch 600/600  loss 5.825e-04  665s
+{'family': 'tfim', 'variant': 'fno_d', 'seed': 5, 'p': 0.05, 'w': 64, 'm': 12, 'epochs': 600, 'params': 432836, 'minutes': 11.0907, 'peak_mb': 124.9797, 'final_loss': 0.0006, 'val_mean': 0.0267, 'val_m_z': 0.0298, 'val_m_x': 0.0043, 'val_c_zz': 0.0617, 'val_e': 0.0111, 'val_det': 0.04}
+    epoch 200/600  loss 2.923e-03  200s
+    epoch 400/600  loss 9.742e-04  399s
+    epoch 600/600  loss 6.067e-04  604s
+{'family': 'tfim', 'variant': 'fno_d', 'seed': 6, 'p': 0.05, 'w': 64, 'm': 12, 'epochs': 600, 'params': 432836, 'minutes': 10.0651, 'peak_mb': 124.9797, 'final_loss': 0.0006, 'val_mean': 0.0277, 'val_m_z': 0.0315, 'val_m_x': 0.0042, 'val_c_zz': 0.0639, 'val_e': 0.0114, 'val_det': 0.0422}
+    epoch 200/600  loss 2.155e-03  205s
+    epoch 400/600  loss 8.580e-04  410s
+    epoch 600/600  loss 6.000e-04  615s
+{'family': 'tfim', 'variant': 'fno_d', 'seed': 7, 'p': 0.05, 'w': 64, 'm': 12, 'epochs': 600, 'params': 432836, 'minutes': 10.2477, 'peak_mb': 124.9797, 'final_loss': 0.0006, 'val_mean': 0.0272, 'val_m_z': 0.0305, 'val_m_x': 0.0043, 'val_c_zz': 0.0638, 'val_e': 0.01, 'val_det': 0.0419}
+    epoch 200/600  loss 2.551e-03  204s
+    epoch 400/600  loss 9.047e-04  410s
+    epoch 600/600  loss 5.972e-04  611s
+{'family': 'tfim', 'variant': 'fno_d', 'seed': 8, 'p': 0.05, 'w': 64, 'm': 12, 'epochs': 600, 'params': 432836, 'minutes': 10.1898, 'peak_mb': 124.9797, 'final_loss': 0.0006, 'val_mean': 0.0272, 'val_m_z': 0.0305, 'val_m_x': 0.0047, 'val_c_zz': 0.0629, 'val_e': 0.0106, 'val_det': 0.0396}
+    epoch 200/600  loss 2.159e-03  203s
+    epoch 400/600  loss 8.230e-04  407s
+    epoch 600/600  loss 5.709e-04  612s
+{'family': 'tfim', 'variant': 'fno_d', 'seed': 9, 'p': 0.05, 'w': 64, 'm': 12, 'epochs': 600, 'params': 432836, 'minutes': 10.1956, 'peak_mb': 124.9797, 'final_loss': 0.0006, 'val_mean': 0.0275, 'val_m_z': 0.0329, 'val_m_x': 0.0043, 'val_c_zz': 0.0619, 'val_e': 0.011, 'val_det': 0.0405}
+/home/raviraja/projects/qdyn_conformal/src/qmodels/p3fno.py:49: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0); opt.step(); sch.step(); tot += float(loss) * len(idx)
+    epoch 200/600  loss 3.656e-03  201s
+    epoch 400/600  loss 1.674e-03  404s
+    epoch 600/600  loss 6.987e-04  608s
+{'family': 'tfim', 'variant': 'fno_q', 'seed': 0, 'p': 0.0, 'w': 64, 'm': 12, 'epochs': 600, 'params': 434900, 'minutes': 10.1297, 'peak_mb': 212.0172, 'final_loss': 0.0007, 'val_mean': 0.0246, 'val_m_z': 0.0283, 'val_m_x': 0.001, 'val_c_zz': 0.0637, 'val_e': 0.0053, 'cov90_m_z': 0.6516, 'cov90_m_x': 0.8801, 'cov90_c_zz': 0.5254, 'cov90_e': 0.7355}
+    epoch 200/600  loss 4.586e-03  206s
+    epoch 400/600  loss 1.682e-03  409s
+    epoch 600/600  loss 9.433e-04  612s
+{'family': 'tfim', 'variant': 'fno_q', 'seed': 1, 'p': 0.0, 'w': 64, 'm': 12, 'epochs': 600, 'params': 434900, 'minutes': 10.1941, 'peak_mb': 212.0335, 'final_loss': 0.0009, 'val_mean': 0.0258, 'val_m_z': 0.0299, 'val_m_x': 0.0015, 'val_c_zz': 0.0661, 'val_e': 0.0058, 'cov90_m_z': 0.6943, 'cov90_m_x': 0.8797, 'cov90_c_zz': 0.5794, 'cov90_e': 0.7389}
+    epoch 200/600  loss 3.329e-03  203s
+    epoch 400/600  loss 1.210e-03  404s
+    epoch 600/600  loss 5.607e-04  608s
+{'family': 'tfim', 'variant': 'fno_q', 'seed': 2, 'p': 0.0, 'w': 64, 'm': 12, 'epochs': 600, 'params': 434900, 'minutes': 10.1287, 'peak_mb': 212.0335, 'final_loss': 0.0006, 'val_mean': 0.0235, 'val_m_z': 0.0255, 'val_m_x': 0.0011, 'val_c_zz': 0.0621, 'val_e': 0.0055, 'cov90_m_z': 0.6067, 'cov90_m_x': 0.8722, 'cov90_c_zz': 0.4883, 'cov90_e': 0.6768}
+    epoch 200/600  loss 3.929e-03  203s
+    epoch 400/600  loss 1.280e-03  406s
+    epoch 600/600  loss 6.623e-04  610s
+{'family': 'tfim', 'variant': 'fno_q', 'seed': 3, 'p': 0.0, 'w': 64, 'm': 12, 'epochs': 600, 'params': 434900, 'minutes': 10.1733, 'peak_mb': 212.0335, 'final_loss': 0.0007, 'val_mean': 0.0255, 'val_m_z': 0.0298, 'val_m_x': 0.001, 'val_c_zz': 0.0654, 'val_e': 0.0057, 'cov90_m_z': 0.628, 'cov90_m_x': 0.8747, 'cov90_c_zz': 0.4983, 'cov90_e': 0.719}
+    epoch 200/600  loss 3.582e-03  203s
+    epoch 400/600  loss 1.283e-03  404s
+    epoch 600/600  loss 5.925e-04  608s
+{'family': 'tfim', 'variant': 'fno_q', 'seed': 4, 'p': 0.0, 'w': 64, 'm': 12, 'epochs': 600, 'params': 434900, 'minutes': 10.1256, 'peak_mb': 212.0335, 'final_loss': 0.0006, 'val_mean': 0.0254, 'val_m_z': 0.0306, 'val_m_x': 0.0011, 'val_c_zz': 0.0647, 'val_e': 0.0053, 'cov90_m_z': 0.6035, 'cov90_m_x': 0.8802, 'cov90_c_zz': 0.4724, 'cov90_e': 0.748}
+    epoch 200/600  loss 4.201e-03  204s
+    epoch 400/600  loss 1.212e-03  409s
+    epoch 600/600  loss 6.109e-04  610s
+{'family': 'tfim', 'variant': 'fno_q', 'seed': 5, 'p': 0.0, 'w': 64, 'm': 12, 'epochs': 600, 'params': 434900, 'minutes': 10.1714, 'peak_mb': 212.0335, 'final_loss': 0.0006, 'val_mean': 0.0243, 'val_m_z': 0.0279, 'val_m_x': 0.0014, 'val_c_zz': 0.0624, 'val_e': 0.0053, 'cov90_m_z': 0.6247, 'cov90_m_x': 0.8742, 'cov90_c_zz': 0.4974, 'cov90_e': 0.7226}
+    epoch 200/600  loss 3.610e-03  201s
+    epoch 400/600  loss 1.395e-03  406s
+    epoch 600/600  loss 6.667e-04  608s
+{'family': 'tfim', 'variant': 'fno_q', 'seed': 6, 'p': 0.0, 'w': 64, 'm': 12, 'epochs': 600, 'params': 434900, 'minutes': 10.1325, 'peak_mb': 212.0335, 'final_loss': 0.0007, 'val_mean': 0.0241, 'val_m_z': 0.0276, 'val_m_x': 0.001, 'val_c_zz': 0.0624, 'val_e': 0.0055, 'cov90_m_z': 0.6344, 'cov90_m_x': 0.8754, 'cov90_c_zz': 0.5184, 'cov90_e': 0.7133}
+    epoch 200/600  loss 3.812e-03  207s
+    epoch 400/600  loss 1.260e-03  408s
+    epoch 600/600  loss 6.522e-04  613s
+{'family': 'tfim', 'variant': 'fno_q', 'seed': 7, 'p': 0.0, 'w': 64, 'm': 12, 'epochs': 600, 'params': 434900, 'minutes': 10.216, 'peak_mb': 212.0335, 'final_loss': 0.0007, 'val_mean': 0.0237, 'val_m_z': 0.0271, 'val_m_x': 0.0013, 'val_c_zz': 0.0611, 'val_e': 0.0053, 'cov90_m_z': 0.6493, 'cov90_m_x': 0.8702, 'cov90_c_zz': 0.5152, 'cov90_e': 0.7429}
+    epoch 200/600  loss 3.838e-03  203s
+    epoch 400/600  loss 1.428e-03  404s
+    epoch 600/600  loss 7.918e-04  609s
+{'family': 'tfim', 'variant': 'fno_q', 'seed': 8, 'p': 0.0, 'w': 64, 'm': 12, 'epochs': 600, 'params': 434900, 'minutes': 10.1545, 'peak_mb': 212.0335, 'final_loss': 0.0008, 'val_mean': 0.0284, 'val_m_z': 0.032, 'val_m_x': 0.0011, 'val_c_zz': 0.0748, 'val_e': 0.0055, 'cov90_m_z': 0.6452, 'cov90_m_x': 0.8835, 'cov90_c_zz': 0.5222, 'cov90_e': 0.7485}
+    epoch 200/600  loss 3.601e-03  203s
+    epoch 400/600  loss 1.315e-03  399s
+    epoch 600/600  loss 6.807e-04  601s
+{'family': 'tfim', 'variant': 'fno_q', 'seed': 9, 'p': 0.0, 'w': 64, 'm': 12, 'epochs': 600, 'params': 434900, 'minutes': 10.012, 'peak_mb': 212.0335, 'final_loss': 0.0007, 'val_mean': 0.0259, 'val_m_z': 0.0288, 'val_m_x': 0.0012, 'val_c_zz': 0.068, 'val_e': 0.0054, 'cov90_m_z': 0.6412, 'cov90_m_x': 0.8808, 'cov90_c_zz': 0.5095, 'cov90_e': 0.7363}
+FNO FINAL DONE tfim 30

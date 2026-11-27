@@ -1,0 +1,10 @@
+/home/raviraja/projects/qdyn_conformal/src/qmodels/p3fno.py:49: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0); opt.step(); sch.step(); tot += float(loss) * len(idx)
+make_x (cond, tg)
+fno_p params 119204 val(2 ep) 0.609 min 0.04 {}
+fno_d params 119204 val(2 ep) 0.624 min 0.02 {'val_det': 0.62}
+  dropout modules 1 | MC passes differ: True | eval deterministic: True
+fno_q params 121268 val(2 ep) 0.859 min 0.03 {'cov90_m_z': 0.903, 'cov90_m_x': 0.937, 'cov90_c_zz': 0.916, 'cov90_e': 0.909}
+  quantile output shape (16, 101, 5, 4) head layer: fno.proj.2
+SMOKE OK
