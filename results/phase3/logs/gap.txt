@@ -1,0 +1,115 @@
+nohup: ignoring input
+    epoch 100/1000  loss 1.411e-02  40s
+    epoch 200/1000  loss 7.405e-03  80s
+    epoch 300/1000  loss 5.667e-03  119s
+    epoch 400/1000  loss 4.339e-03  157s
+    epoch 500/1000  loss 3.342e-03  195s
+    epoch 600/1000  loss 2.874e-03  232s
+    epoch 700/1000  loss 2.569e-03  270s
+    epoch 800/1000  loss 2.250e-03  310s
+    epoch 900/1000  loss 2.092e-03  348s
+    epoch 1000/1000  loss 2.045e-03  385s
+{'family': 'tfim', 'variant': 'A_motif_w32', 'params': 108676, 'minutes': 6.4233, 'final_loss': 0.002, 'train_mean': np.float64(0.0319), 'train_zbits': np.float64(0.0656), 'train_m_z': np.float64(0.0488), 'train_m_x': np.float64(0.0042), 'train_c_zz': np.float64(0.0658), 'train_e': np.float64(0.0089), 'val_mean': np.float64(0.1005), 'val_zbits': np.float64(0.2218), 'val_m_z': np.float64(0.1431), 'val_m_x': np.float64(0.0048), 'val_c_zz': np.float64(0.2413), 'val_e': np.float64(0.0129)}
+    epoch 100/1000  loss 1.334e-02  37s
+    epoch 200/1000  loss 3.938e-03  75s
+    epoch 300/1000  loss 3.425e-03  113s
+    epoch 400/1000  loss 2.325e-03  151s
+    epoch 500/1000  loss 1.963e-03  189s
+    epoch 600/1000  loss 1.487e-03  228s
+    epoch 700/1000  loss 1.089e-03  269s
+    epoch 800/1000  loss 8.388e-04  308s
+    epoch 900/1000  loss 7.118e-04  347s
+    epoch 1000/1000  loss 6.592e-04  385s
+{'family': 'tfim', 'variant': 'B_motif_w64', 'params': 552580, 'minutes': 6.4189, 'final_loss': 0.0007, 'train_mean': np.float64(0.0181), 'train_zbits': np.float64(0.0371), 'train_m_z': np.float64(0.0269), 'train_m_x': np.float64(0.0028), 'train_c_zz': np.float64(0.0379), 'train_e': np.float64(0.0049), 'val_mean': np.float64(0.0982), 'val_zbits': np.float64(0.2168), 'val_m_z': np.float64(0.1456), 'val_m_x': np.float64(0.0035), 'val_c_zz': np.float64(0.2341), 'val_e': np.float64(0.0095)}
+    epoch 100/1000  loss 3.364e-03  48s
+    epoch 200/1000  loss 1.372e-03  99s
+    epoch 300/1000  loss 6.679e-04  146s
+    epoch 400/1000  loss 5.365e-04  197s
+    epoch 500/1000  loss 4.141e-04  245s
+    epoch 600/1000  loss 1.996e-04  293s
+    epoch 700/1000  loss 1.800e-04  342s
+    epoch 800/1000  loss 1.050e-04  390s
+    epoch 900/1000  loss 8.654e-05  440s
+    epoch 1000/1000  loss 8.231e-05  488s
+{'family': 'tfim', 'variant': 'C_chain_w32', 'params': 119204, 'minutes': 8.1318, 'final_loss': 0.0001, 'train_mean': np.float64(0.0075), 'train_zbits': np.float64(0.0148), 'train_m_z': np.float64(0.0111), 'train_m_x': np.float64(0.0019), 'train_c_zz': np.float64(0.0125), 'train_e': np.float64(0.0044), 'val_mean': np.float64(0.0229), 'val_zbits': np.float64(0.0505), 'val_m_z': np.float64(0.0249), 'val_m_x': np.float64(0.002), 'val_c_zz': np.float64(0.0578), 'val_e': np.float64(0.0068)}
+    epoch 100/1000  loss 2.104e-02  38s
+    epoch 200/1000  loss 7.428e-03  76s
+    epoch 300/1000  loss 3.676e-03  113s
+    epoch 400/1000  loss 2.503e-03  151s
+    epoch 500/1000  loss 1.559e-03  192s
+    epoch 600/1000  loss 1.179e-03  229s
+    epoch 700/1000  loss 7.412e-04  267s
+    epoch 800/1000  loss 5.363e-04  305s
+    epoch 900/1000  loss 4.510e-04  343s
+    epoch 1000/1000  loss 4.247e-04  381s
+{'family': 'lfim', 'variant': 'A_motif_w32', 'params': 108676, 'minutes': 6.3419, 'final_loss': 0.0004, 'train_mean': np.float64(0.0165), 'train_zbits': np.float64(0.027), 'train_m_z': np.float64(0.0224), 'train_m_x': np.float64(0.0224), 'train_c_zz': np.float64(0.0136), 'train_e': np.float64(0.0078), 'val_mean': np.float64(0.1604), 'val_zbits': np.float64(0.2494), 'val_m_z': np.float64(0.3022), 'val_m_x': np.float64(0.2545), 'val_c_zz': np.float64(0.0592), 'val_e': np.float64(0.0259)}
+    epoch 100/1000  loss 7.669e-03  38s
+    epoch 200/1000  loss 3.714e-03  78s
+    epoch 300/1000  loss 2.263e-03  116s
+    epoch 400/1000  loss 1.853e-03  158s
+    epoch 500/1000  loss 1.768e-03  197s
+    epoch 600/1000  loss 7.841e-04  237s
+    epoch 700/1000  loss 2.475e-04  277s
+    epoch 800/1000  loss 1.180e-04  316s
+    epoch 900/1000  loss 7.418e-05  356s
+    epoch 1000/1000  loss 6.613e-05  395s
+{'family': 'lfim', 'variant': 'B_motif_w64', 'params': 552580, 'minutes': 6.5891, 'final_loss': 0.0001, 'train_mean': np.float64(0.0062), 'train_zbits': np.float64(0.0101), 'train_m_z': np.float64(0.0075), 'train_m_x': np.float64(0.0074), 'train_c_zz': np.float64(0.0061), 'train_e': np.float64(0.0037), 'val_mean': np.float64(0.1363), 'val_zbits': np.float64(0.2105), 'val_m_z': np.float64(0.2654), 'val_m_x': np.float64(0.2143), 'val_c_zz': np.float64(0.0478), 'val_e': np.float64(0.0178)}
+    epoch 100/1000  loss 3.785e-03  53s
+    epoch 200/1000  loss 1.597e-03  102s
+    epoch 300/1000  loss 1.167e-03  153s
+    epoch 400/1000  loss 5.269e-04  202s
+    epoch 500/1000  loss 3.201e-04  252s
+    epoch 600/1000  loss 2.319e-04  300s
+    epoch 700/1000  loss 1.560e-04  348s
+    epoch 800/1000  loss 1.184e-04  424s
+    epoch 900/1000  loss 9.577e-05  499s
+    epoch 1000/1000  loss 9.006e-05  572s
+{'family': 'lfim', 'variant': 'C_chain_w32', 'params': 119204, 'minutes': 9.5253, 'final_loss': 0.0001, 'train_mean': np.float64(0.0088), 'train_zbits': np.float64(0.0145), 'train_m_z': np.float64(0.011), 'train_m_x': np.float64(0.0123), 'train_c_zz': np.float64(0.0071), 'train_e': np.float64(0.0048), 'val_mean': np.float64(0.0559), 'val_zbits': np.float64(0.0874), 'val_m_z': np.float64(0.0941), 'val_m_x': np.float64(0.0728), 'val_c_zz': np.float64(0.0333), 'val_e': np.float64(0.0236)}
+    epoch 100/1000  loss 4.431e-03  60s
+    epoch 200/1000  loss 3.443e-03  118s
+    epoch 300/1000  loss 1.591e-03  179s
+    epoch 400/1000  loss 9.122e-04  245s
+    epoch 500/1000  loss 7.005e-04  308s
+    epoch 600/1000  loss 4.865e-04  365s
+    epoch 700/1000  loss 3.646e-04  427s
+    epoch 800/1000  loss 2.764e-04  487s
+    epoch 900/1000  loss 2.431e-04  547s
+    epoch 1000/1000  loss 2.326e-04  604s
+{'family': 'xxz', 'variant': 'A_motif_w32', 'params': 108676, 'minutes': 10.0626, 'final_loss': 0.0002, 'train_mean': np.float64(0.0113), 'train_zbits': np.float64(0.0206), 'train_m_z': np.float64(0.006), 'train_m_x': np.float64(0.0047), 'train_c_zz': np.float64(0.0287), 'train_e': np.float64(0.006), 'val_mean': np.float64(0.0582), 'val_zbits': np.float64(0.1114), 'val_m_z': np.float64(0.0101), 'val_m_x': np.float64(0.0099), 'val_c_zz': np.float64(0.2032), 'val_e': np.float64(0.0098)}
+    epoch 100/1000  loss 3.415e-03  62s
+    epoch 200/1000  loss 4.454e-03  124s
+    epoch 300/1000  loss 5.054e-04  181s
+    epoch 400/1000  loss 2.986e-04  241s
+    epoch 500/1000  loss 4.420e-04  302s
+    epoch 600/1000  loss 1.814e-04  359s
+    epoch 700/1000  loss 6.337e-05  419s
+    epoch 800/1000  loss 4.613e-05  478s
+    epoch 900/1000  loss 3.144e-05  537s
+    epoch 1000/1000  loss 2.813e-05  594s
+{'family': 'xxz', 'variant': 'B_motif_w64', 'params': 552580, 'minutes': 9.8931, 'final_loss': 0.0, 'train_mean': np.float64(0.0041), 'train_zbits': np.float64(0.0072), 'train_m_z': np.float64(0.0028), 'train_m_x': np.float64(0.0023), 'train_c_zz': np.float64(0.0086), 'train_e': np.float64(0.0027), 'val_mean': np.float64(0.0504), 'val_zbits': np.float64(0.0979), 'val_m_z': np.float64(0.0078), 'val_m_x': np.float64(0.0066), 'val_c_zz': np.float64(0.1794), 'val_e': np.float64(0.008)}
+    epoch 100/1000  loss 2.720e-03  73s
+    epoch 200/1000  loss 2.365e-03  149s
+    epoch 300/1000  loss 1.986e-03  227s
+    epoch 400/1000  loss 5.767e-04  302s
+    epoch 500/1000  loss 6.165e-04  375s
+    epoch 600/1000  loss 4.172e-04  448s
+    epoch 700/1000  loss 1.910e-04  523s
+    epoch 800/1000  loss 1.312e-04  596s
+    epoch 900/1000  loss 1.114e-04  671s
+    epoch 1000/1000  loss 1.052e-04  744s
+{'family': 'xxz', 'variant': 'C_chain_w32', 'params': 119204, 'minutes': 12.4019, 'final_loss': 0.0001, 'train_mean': np.float64(0.0085), 'train_zbits': np.float64(0.0154), 'train_m_z': np.float64(0.006), 'train_m_x': np.float64(0.0037), 'train_c_zz': np.float64(0.019), 'train_e': np.float64(0.0054), 'val_mean': np.float64(0.0319), 'val_zbits': np.float64(0.061), 'val_m_z': np.float64(0.0124), 'val_m_x': np.float64(0.0088), 'val_c_zz': np.float64(0.0884), 'val_e': np.float64(0.0179)}
+  family      variant  params    minutes  train_mean  val_mean  val_zbits
+0   tfim  A_motif_w32  108676   6.423324    0.031924  0.100530   0.221754
+1   tfim  B_motif_w64  552580   6.418868    0.018126  0.098156   0.216838
+2   tfim  C_chain_w32  119204   8.131797    0.007470  0.022880   0.050515
+3   lfim  A_motif_w32  108676   6.341868    0.016543  0.160436   0.249426
+4   lfim  B_motif_w64  552580   6.589102    0.006192  0.136328   0.210456
+5   lfim  C_chain_w32  119204   9.525304    0.008822  0.055934   0.087394
+6    xxz  A_motif_w32  108676  10.062650    0.011320  0.058235   0.111419
+7    xxz  B_motif_w64  552580   9.893080    0.004108  0.050448   0.097858
+8    xxz  C_chain_w32  119204  12.401864    0.008519  0.031880   0.060958
+variant
+A_motif_w32    0.106400
+B_motif_w64    0.094977
+C_chain_w32    0.036898
+Name: val_mean, dtype: float64
