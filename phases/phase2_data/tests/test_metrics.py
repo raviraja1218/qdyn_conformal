@@ -43,3 +43,9 @@ def test_horizon_functions():
     assert np.isinf(M.failure_time(np.zeros((1, 4)), times, 0.05)[0])
     L = M.horizon_loss(cm, times, np.array([2.0]), np.array([0., .1, .2, .5]))
     assert L.tolist() == [[0., 0., 1., 1.]]
+
+
+def test_relerr_numerically_zero_denominator_is_unestimable():
+    y = np.full((3, 4), 1e-13)
+    assert np.isnan(M.pooled_relerr(y + 1.0, y))
+    assert not np.isnan(M.pooled_relerr(np.ones((3, 4)) * 1.1, np.ones((3, 4))))

@@ -1,23 +1,23 @@
-[tfim] trained 3 members in 83s on 600 trajectories
-[lfim] trained 3 members in 80s on 600 trajectories
-[xxz] trained 3 members in 78s on 600 trajectories
+[tfim] trained 3 members in 81s on 600 trajectories; held-out pool 2280
+[lfim] trained 3 members in 81s on 600 trajectories; held-out pool 2280
+[xxz] trained 3 members in 77s on 600 trajectories; held-out pool 2280
 
-== accuracy (Amendment 3 pooled RelErr; trivial = persistence RelErr < 5%) ==
- family  obs  relerr   rmse  persist_relerr  trivial  frac_const  relerr_zbits  relerr_plus  relerr_neel
-  tfim  m_z  0.1328 0.0315          1.0008    False       0.130  2.026000e-01 1.630000e-02 7.666644e+13
-  tfim  m_x  0.0127 0.0023          1.7974    False       0.825  7.418483e+13 9.400000e-03 3.147469e+13
-  tfim c_zz  0.2330 0.0347          2.6189    False       0.000  3.938000e-01 3.400000e-02 2.500000e-02
-  tfim    e  0.0175 0.0079          0.0000     True       1.000  2.970000e-02 5.900000e-03 9.943400e+13
-  lfim  m_z  0.3883 0.0715          0.8896    False       0.000  4.047000e-01 9.190000e-02 1.980000e-01
-  lfim  m_x  0.3114 0.0580          1.4385    False       0.000  5.738000e-01 4.970000e-02 2.680000e-02
-  lfim c_zz  0.0634 0.0252          0.3274    False       0.000  9.990000e-02 4.360000e-02 9.200000e-03
-  lfim    e  0.0341 0.0146          0.0000     True       1.000  5.410000e-02 2.270000e-02 1.100000e-02
-   xxz  m_z  0.0155 0.0039          0.0000     True       1.000  1.410000e-02 1.371750e+13 6.517584e+29
-   xxz  m_x  0.0219 0.0058          1.1690    False       0.845  5.529791e+13 2.030000e-02 2.805404e+13
-   xxz c_zz  0.1764 0.0411          1.2689    False       0.000  2.729000e-01 1.222000e-01 4.150000e-02
-   xxz    e  0.0190 0.0101          0.0000     True       1.000  4.120000e-02 9.600000e-03 5.900000e-03
+== accuracy (Amendment 3 pooled RelErr, NaN = unestimable stratum; trivial = persistence RelErr < 5%) ==
+ family  obs  relerr   rmse  persist_relerr  trivial  frac_const  relerr_zbits  rmse_zbits  relerr_plus  rmse_plus  relerr_neel  rmse_neel
+  tfim  m_z  0.1328 0.0315          1.0008    False       0.130        0.2026      0.0371       0.0163     0.0070          NaN     0.0029
+  tfim  m_x  0.0127 0.0023          1.7974    False       0.825           NaN      0.0018       0.0094     0.0041          NaN     0.0011
+  tfim c_zz  0.2330 0.0347          2.6189    False       0.000        0.3938      0.0408       0.0340     0.0067       0.0250     0.0066
+  tfim    e  0.0175 0.0079          0.0000     True       1.000        0.0297      0.0089       0.0059     0.0053          NaN     0.0034
+  lfim  m_z  0.3883 0.0715          0.8896    False       0.000        0.4047      0.0808       0.0919     0.0153       0.1980     0.0056
+  lfim  m_x  0.3114 0.0580          1.4385    False       0.000        0.5738      0.0652       0.0497     0.0188       0.0268     0.0079
+  lfim c_zz  0.0634 0.0252          0.3274    False       0.000        0.0999      0.0279       0.0436     0.0139       0.0092     0.0079
+  lfim    e  0.0341 0.0146          0.0000     True       1.000        0.0541      0.0157       0.0227     0.0104       0.0110     0.0099
+   xxz  m_z  0.0155 0.0039          0.0000     True       1.000        0.0141      0.0043          NaN     0.0033          NaN     0.0024
+   xxz  m_x  0.0219 0.0058          1.1690    False       0.845           NaN      0.0025       0.0203     0.0138          NaN     0.0013
+   xxz c_zz  0.1764 0.0411          1.2689    False       0.000        0.2729      0.0485       0.1222     0.0113       0.0415     0.0183
+   xxz    e  0.0190 0.0101          0.0000     True       1.000        0.0412      0.0112       0.0096     0.0086       0.0059     0.0048
 
-== split conformal ==
+== split conformal, single split (cal 200, eval 200) ==
  family    score  alpha  k_needed  coverage  cp_lo  cp_hi  in_cp  radius_focus
   tfim adaptive   0.10       181     0.930 0.8853 0.9612   True        0.1619
   tfim adaptive   0.05       191     0.965 0.9292 0.9858   True        0.1886
@@ -32,10 +32,31 @@
    xxz   global   0.10       181     0.925 0.8793 0.9574   True        0.1850
    xxz   global   0.05       191     0.955 0.9163 0.9792   True        0.2343
 
-== CRC horizon (risk target 0.10) ==
+== CRC horizon, single split (risk target 0.10) ==
  family  obs  n_fail_tcal  n_tcal    lam status  violation_rate  cp_lo  cp_hi  target  mean_horizon  mean_true_fail_or_cap  frac_eval_failing
-  tfim  m_z           73     200 0.0108     ok           0.110 0.0702 0.1618     0.1        2.1975                 3.9760              0.330
-  lfim  m_z          150     200 0.0283     ok           0.155 0.1078 0.2127     0.1        1.4268                 2.3438              0.770
-   xxz c_zz          152     200 0.0130     ok           0.060 0.0314 0.1025     0.1        0.6370                 1.9800              0.735
+  tfim  m_z           73     200 0.0109     ok           0.110 0.0702 0.1618     0.1        2.2248                 3.9760              0.330
+  lfim  m_z          150     200 0.0284     ok           0.155 0.1078 0.2127     0.1        1.4268                 2.3438              0.770
+   xxz c_zz          152     200 0.0133     ok           0.065 0.0351 0.1086     0.1        0.6770                 1.9800              0.735
 
-PIPELINE: COMPLETE   (informational: results come from a throwaway model; no threshold is judged here)
+== validity over 500 random splits (calibration 240, evaluation 2040) ==
+ family                   analysis      level   mean    p05    p95  target                                              gate   ok
+  tfim         conformal adaptive  alpha=0.1 0.9010 0.8642 0.9328    0.90                            mean >= target - 0.015 True
+  tfim         conformal adaptive alpha=0.05 0.9504 0.9250 0.9716    0.95                            mean >= target - 0.015 True
+  tfim           conformal global  alpha=0.1 0.9003 0.8652 0.9304    0.90                            mean >= target - 0.015 True
+  tfim           conformal global alpha=0.05 0.9499 0.9265 0.9706    0.95                            mean >= target - 0.015 True
+  tfim      CRC horizon violation   risk=0.1 0.0991 0.0676 0.1338    0.10 mean <= target + 0.015, no unestimable splits (0) True
+  tfim CRC mean certified horizon            2.4748 1.9486 2.9672     NaN                                     informational True
+  lfim         conformal adaptive  alpha=0.1 0.9009 0.8671 0.9319    0.90                            mean >= target - 0.015 True
+  lfim         conformal adaptive alpha=0.05 0.9498 0.9230 0.9716    0.95                            mean >= target - 0.015 True
+  lfim           conformal global  alpha=0.1 0.9000 0.8627 0.9324    0.90                            mean >= target - 0.015 True
+  lfim           conformal global alpha=0.05 0.9505 0.9225 0.9711    0.95                            mean >= target - 0.015 True
+  lfim      CRC horizon violation   risk=0.1 0.0975 0.0681 0.1343    0.10 mean <= target + 0.015, no unestimable splits (0) True
+  lfim CRC mean certified horizon            1.5503 1.4133 1.7188     NaN                                     informational True
+   xxz         conformal adaptive  alpha=0.1 0.9002 0.8652 0.9314    0.90                            mean >= target - 0.015 True
+   xxz         conformal adaptive alpha=0.05 0.9499 0.9221 0.9716    0.95                            mean >= target - 0.015 True
+   xxz           conformal global  alpha=0.1 0.8991 0.8666 0.9275    0.90                            mean >= target - 0.015 True
+   xxz           conformal global alpha=0.05 0.9500 0.9279 0.9701    0.95                            mean >= target - 0.015 True
+   xxz      CRC horizon violation   risk=0.1 0.0984 0.0691 0.1348    0.10 mean <= target + 0.015, no unestimable splits (0) True
+   xxz CRC mean certified horizon            0.6313 0.4627 0.8323     NaN                                     informational True
+
+PIPELINE: COMPLETE   (results come from a throwaway model; only the pipeline and its validity are judged here)

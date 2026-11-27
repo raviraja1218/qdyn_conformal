@@ -1,0 +1,19 @@
+family,analysis,level,mean,p05,p95,target,gate,ok
+tfim,conformal adaptive,alpha=0.1,0.9009960784313725,0.8641666666666667,0.932843137254902,0.9,mean >= target - 0.015,True
+tfim,conformal adaptive,alpha=0.05,0.9504009803921568,0.925,0.9715931372549019,0.95,mean >= target - 0.015,True
+tfim,conformal global,alpha=0.1,0.9002901960784313,0.8651960784313726,0.9303921568627451,0.9,mean >= target - 0.015,True
+tfim,conformal global,alpha=0.05,0.9499205882352941,0.9264705882352942,0.9705882352941176,0.95,mean >= target - 0.015,True
+tfim,CRC horizon violation,risk=0.1,0.09908627450980392,0.06764705882352941,0.1338235294117647,0.1,"mean <= target + 0.015, no unestimable splits (0)",True
+tfim,CRC mean certified horizon,,2.4748099019607843,1.9486017156862745,2.9671911764705876,,informational,True
+lfim,conformal adaptive,alpha=0.1,0.9009313725490197,0.8671323529411765,0.9318872549019608,0.9,mean >= target - 0.015,True
+lfim,conformal adaptive,alpha=0.05,0.9497696078431372,0.9230392156862746,0.9715686274509804,0.95,mean >= target - 0.015,True
+lfim,conformal global,alpha=0.1,0.8999813725490197,0.8627205882352942,0.9323529411764706,0.9,mean >= target - 0.015,True
+lfim,conformal global,alpha=0.05,0.9504862745098039,0.9225490196078432,0.9711029411764706,0.95,mean >= target - 0.015,True
+lfim,CRC horizon violation,risk=0.1,0.09752941176470588,0.06813725490196078,0.13431372549019607,0.1,"mean <= target + 0.015, no unestimable splits (0)",True
+lfim,CRC mean certified horizon,,1.5502797549019607,1.413264705882353,1.718830882352941,,informational,True
+xxz,conformal adaptive,alpha=0.1,0.9001666666666668,0.865171568627451,0.9313970588235294,0.9,mean >= target - 0.015,True
+xxz,conformal adaptive,alpha=0.05,0.9498931372549019,0.9220588235294118,0.9715931372549019,0.95,mean >= target - 0.015,True
+xxz,conformal global,alpha=0.1,0.8991401960784314,0.8666421568627451,0.9274509803921569,0.9,mean >= target - 0.015,True
+xxz,conformal global,alpha=0.05,0.9499823529411765,0.9278921568627452,0.9700980392156863,0.95,mean >= target - 0.015,True
+xxz,CRC horizon violation,risk=0.1,0.09835490196078431,0.06911764705882353,0.13480392156862744,0.1,"mean <= target + 0.015, no unestimable splits (0)",True
+xxz,CRC mean certified horizon,,0.6312502450980393,0.4627156862745098,0.8323051470588233,,informational,True

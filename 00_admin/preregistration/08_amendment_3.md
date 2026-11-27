@@ -34,3 +34,8 @@ Report for every evaluated set the fraction of trajectories in which each observ
 ## A4. Observable for the trust horizon
 The certified trust horizon (CRC, epsilon = 0.05, absolute error) is computed on m_z for TFIM and LFIM, and on c_zz for XXZ.
 For XXZ, m_z is conserved, so a horizon on it only tests whether a constant was learned. It is reported as a secondary sanity result.
+
+## A1 numerical note (added 2026-11-27 after the step 2.5 rehearsal, before any real model was trained)
+"Zero denominator" in A1 is implemented as RMS(y) < 1e-8, because the simulator leaves about 1e-13 of numerical noise on observables that are exactly zero.
+Strata below this tolerance (for example m_x for Z-bitstring states) are reported as unestimable and their absolute RMSE is reported instead.
+No threshold, hypothesis or evaluation set changes.
