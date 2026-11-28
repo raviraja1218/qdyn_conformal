@@ -1,0 +1,14 @@
+[tfim] heuristic intervals: finite, shape (n,101), lo<=hi (raw quantile heads exempt, crossing reported): PASS
+[tfim] pilot re-partition done (200 partitions x 10 seeds x 4 obs x 2 alpha x 6 methods)
+[lfim] heuristic intervals: finite, shape (n,101), lo<=hi (raw quantile heads exempt, crossing reported): PASS
+[lfim] pilot re-partition done (200 partitions x 10 seeds x 4 obs x 2 alpha x 6 methods)
+[xxz] heuristic intervals: finite, shape (n,101), lo<=hi (raw quantile heads exempt, crossing reported): PASS
+[xxz] pilot re-partition done (200 partitions x 10 seeds x 4 obs x 2 alpha x 6 methods)
+[tfim] alpha=0.1 sc_sim mean coverage by observable: c_zz=0.9032 (target 0.9048), m_x=0.9035 (target 0.9048), m_z=0.9026 (target 0.9048)
+[tfim] alpha=0.05 sc_sim mean coverage by observable: c_zz=0.9511 (target 0.9524), m_x=0.9534 (target 0.9524), m_z=0.9545 (target 0.9524)
+[lfim] alpha=0.1 sc_sim mean coverage by observable: c_zz=0.8996 (target 0.9048), m_x=0.9015 (target 0.9048), m_z=0.8979 (target 0.9048)
+[lfim] alpha=0.05 sc_sim mean coverage by observable: c_zz=0.9494 (target 0.9524), m_x=0.9515 (target 0.9524), m_z=0.9476 (target 0.9524)
+[xxz] alpha=0.1 sc_sim mean coverage by observable: c_zz=0.8988 (target 0.9048), m_x=0.8929 (target 0.9048)
+[xxz] alpha=0.05 sc_sim mean coverage by observable: c_zz=0.9473 (target 0.9524), m_x=0.9424 (target 0.9524)
+non-trivial rows beyond 5.0 pp of target: 0
+CODE TEST PASS
