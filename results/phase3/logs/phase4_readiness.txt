@@ -1,0 +1,19 @@
+family horizon_obs  n_ccal  n_tcal  k_alpha010  k_alpha005  order_stats_ok  n_cells_tcal  tolerance  fail_traj_mean  fail_traj_min  fail_traj_max  fail_groups_mean  fail_groups_min  enough_groups_ge30  has_failure_group
+  tfim         m_z     240     240         217         229            True            40       0.02            59.2             48             82              27.7               25                True               True
+  tfim         m_z     240     240         217         229            True            40       0.05             2.9              0              5               2.7                0                True              False
+  tfim         m_z     240     240         217         229            True            40       0.10             0.2              0              1               0.2                0                True              False
+  lfim         m_z     240     240         217         229            True            90       0.02           109.8            100            121              61.4               57                True               True
+  lfim         m_z     240     240         217         229            True            90       0.05            25.5             20             30              20.7               16                True               True
+  lfim         m_z     240     240         217         229            True            90       0.10             0.7              0              2               0.7                0                True              False
+   xxz        c_zz     240     240         217         229            True            92       0.02           160.8            157            164              81.2               80                True               True
+   xxz        c_zz     240     240         217         229            True            92       0.05            82.3             69             87              59.5               55                True               True
+   xxz        c_zz     240     240         217         229            True            92       0.10             7.8              5             12               6.8                4                True               True
+
+PHASE 4 DRY RUN on pilot predictions (FNO-P seed 0, split-conformal on the pilot ccal rows, max abs error over tau<=5)
+  tfim  alpha=0.1: pilot ccal n=20, order statistic k=19 exists=True, threshold=0.0308, coverage on pilot tcal (n=20) = 0.950
+  tfim  alpha=0.05: pilot ccal n=20, order statistic k=20 exists=True, threshold=0.0554, coverage on pilot tcal (n=20) = 1.000
+  lfim  alpha=0.1: pilot ccal n=20, order statistic k=19 exists=True, threshold=0.0350, coverage on pilot tcal (n=20) = 0.650
+  lfim  alpha=0.05: pilot ccal n=20, order statistic k=20 exists=True, threshold=0.0414, coverage on pilot tcal (n=20) = 0.800
+  xxz   alpha=0.1: pilot ccal n=20, order statistic k=19 exists=True, threshold=0.0671, coverage on pilot tcal (n=20) = 0.700
+  xxz   alpha=0.05: pilot ccal n=20, order statistic k=20 exists=True, threshold=0.0682, coverage on pilot tcal (n=20) = 0.700
+DRY RUN OK: ids align, labels padded with NaN beyond tau=5 are not touched, quantile computed

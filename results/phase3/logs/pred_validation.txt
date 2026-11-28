@@ -1,0 +1,7 @@
+tfim validated
+lfim validated
+xxz validated
+prediction files validated and hashed: 1650 (expect 1650) | failures: 0 | label files: 33 | total GB: 12.91
+per family: {'lfim': 550, 'tfim': 550, 'xxz': 550} | per variant: {'don': 330, 'fno_d': 330, 'fno_p': 330, 'fno_q': 330, 'gp': 330} | pilot files: 150
+distinct commits stamped: 2 | files with window pass (FNO): 990 of 990 | GP seed-0 std files: 30
+MANIFEST PASS
