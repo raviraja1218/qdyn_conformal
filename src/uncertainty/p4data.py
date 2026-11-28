@@ -93,3 +93,20 @@ def load_p4(family, variant, seed, set_name, subset=None):
         if k != "ids" and out[k].shape[1] != T5:
             raise AssertionError(f"{k} has {out[k].shape[1]} time points, expected {T5}")
     return out
+
+
+INTERFACE_SETS = ("S3",)
+
+
+def load_interface_points(family, seed, set_name="S3"):
+    """Phase 5 readiness only (step 4.5): FNO-P window-pass POINT predictions of one shift set, no labels, tau <= 5.
+
+    Returns an array (n, 101, 4). The caller may check shapes and finiteness only; no coverage or width from it may
+    enter a Phase 4 table. Any other shift set raises PermissionError.
+    """
+    if set_name not in INTERFACE_SETS:
+        raise PermissionError(f"interface check is limited to {INTERFACE_SETS}, got {set_name!r}")
+    _check(family, "fno_p", "val", None)  # validates family and variant only
+    from qdata.pred_loader import load_pred
+    d = load_pred(family, "fno_p", seed, set_name, check=False)
+    return np.asarray(d["pred_win"])[:, :T5].astype(np.float64)

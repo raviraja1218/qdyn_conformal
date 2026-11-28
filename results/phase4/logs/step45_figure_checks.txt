@@ -1,0 +1,79 @@
+PASS  Fig2 tfim m_z cov_pw alpha=0.1: n=13, max |plot - table| = 0.00e+00
+PASS  Fig2 tfim m_z cov_pw alpha=0.05: n=13, max |plot - table| = 0.00e+00
+PASS  Fig2 tfim m_z cov_sim alpha=0.1: n=13, max |plot - table| = 0.00e+00
+PASS  Fig2 tfim m_z cov_sim alpha=0.05: n=13, max |plot - table| = 0.00e+00
+PASS  Fig2 tfim m_z width_norm alpha=0.1: n=13, max |plot - table| = 0.00e+00
+PASS  Fig2 tfim m_z width_norm alpha=0.05: n=13, max |plot - table| = 0.00e+00
+PASS  Fig2 lfim m_z cov_pw alpha=0.1: n=13, max |plot - table| = 0.00e+00
+PASS  Fig2 lfim m_z cov_pw alpha=0.05: n=13, max |plot - table| = 0.00e+00
+PASS  Fig2 lfim m_z cov_sim alpha=0.1: n=13, max |plot - table| = 0.00e+00
+PASS  Fig2 lfim m_z cov_sim alpha=0.05: n=13, max |plot - table| = 0.00e+00
+PASS  Fig2 lfim m_z width_norm alpha=0.1: n=13, max |plot - table| = 0.00e+00
+PASS  Fig2 lfim m_z width_norm alpha=0.05: n=13, max |plot - table| = 0.00e+00
+PASS  Fig2 xxz c_zz cov_pw alpha=0.1: n=13, max |plot - table| = 0.00e+00
+PASS  Fig2 xxz c_zz cov_pw alpha=0.05: n=13, max |plot - table| = 0.00e+00
+PASS  Fig2 xxz c_zz cov_sim alpha=0.1: n=13, max |plot - table| = 0.00e+00
+PASS  Fig2 xxz c_zz cov_sim alpha=0.05: n=13, max |plot - table| = 0.00e+00
+PASS  Fig2 xxz c_zz width_norm alpha=0.1: n=13, max |plot - table| = 0.00e+00
+PASS  Fig2 xxz c_zz width_norm alpha=0.05: n=13, max |plot - table| = 0.00e+00
+PASS  S1 tfim sc_pw: n=2, max |plot - table| = 0.00e+00
+PASS  S1 tfim cqr_pw: n=2, max |plot - table| = 0.00e+00
+PASS  S1 tfim ensemble: n=2, max |plot - table| = 0.00e+00
+PASS  S1 tfim mcdrop_gauss: n=2, max |plot - table| = 0.00e+00
+PASS  S1 tfim quantile_head: n=2, max |plot - table| = 0.00e+00
+PASS  S1 tfim gp: n=2, max |plot - table| = 0.00e+00
+PASS  S1 lfim sc_pw: n=2, max |plot - table| = 0.00e+00
+PASS  S1 lfim cqr_pw: n=2, max |plot - table| = 0.00e+00
+PASS  S1 lfim ensemble: n=2, max |plot - table| = 0.00e+00
+PASS  S1 lfim mcdrop_gauss: n=2, max |plot - table| = 0.00e+00
+PASS  S1 lfim quantile_head: n=2, max |plot - table| = 0.00e+00
+PASS  S1 lfim gp: n=2, max |plot - table| = 0.00e+00
+PASS  S1 xxz sc_pw: n=2, max |plot - table| = 0.00e+00
+PASS  S1 xxz cqr_pw: n=2, max |plot - table| = 0.00e+00
+PASS  S1 xxz ensemble: n=2, max |plot - table| = 0.00e+00
+PASS  S1 xxz mcdrop_gauss: n=2, max |plot - table| = 0.00e+00
+PASS  S1 xxz quantile_head: n=2, max |plot - table| = 0.00e+00
+PASS  S1 xxz gp: n=2, max |plot - table| = 0.00e+00
+PASS  S2 tfim m_z a=0.1 median: n=1, max |plot - table| = 0.00e+00
+PASS  S2 tfim m_x a=0.1 median: n=1, max |plot - table| = 0.00e+00
+PASS  S2 tfim c_zz a=0.1 median: n=1, max |plot - table| = 0.00e+00
+PASS  S2 lfim m_z a=0.1 median: n=1, max |plot - table| = 0.00e+00
+PASS  S2 lfim m_x a=0.1 median: n=1, max |plot - table| = 0.00e+00
+PASS  S2 lfim c_zz a=0.1 median: n=1, max |plot - table| = 0.00e+00
+PASS  S2 xxz m_x a=0.1 median: n=1, max |plot - table| = 0.00e+00
+PASS  S2 xxz c_zz a=0.1 median: n=1, max |plot - table| = 0.00e+00
+PASS  S2 tfim m_z a=0.05 median: n=1, max |plot - table| = 0.00e+00
+PASS  S2 tfim m_x a=0.05 median: n=1, max |plot - table| = 0.00e+00
+PASS  S2 tfim c_zz a=0.05 median: n=1, max |plot - table| = 0.00e+00
+PASS  S2 lfim m_z a=0.05 median: n=1, max |plot - table| = 0.00e+00
+PASS  S2 lfim m_x a=0.05 median: n=1, max |plot - table| = 0.00e+00
+PASS  S2 lfim c_zz a=0.05 median: n=1, max |plot - table| = 0.00e+00
+PASS  S2 xxz m_x a=0.05 median: n=1, max |plot - table| = 0.00e+00
+PASS  S2 xxz c_zz a=0.05 median: n=1, max |plot - table| = 0.00e+00
+PASS  S3 tfim sc_pw: n=5, max |plot - table| = 0.00e+00
+PASS  S3 tfim cqr_pw: n=5, max |plot - table| = 0.00e+00
+PASS  S3 tfim ensemble: n=5, max |plot - table| = 0.00e+00
+PASS  S3 tfim mcdrop_gauss: n=5, max |plot - table| = 0.00e+00
+PASS  S3 tfim quantile_head: n=5, max |plot - table| = 0.00e+00
+PASS  S3 tfim gp: n=5, max |plot - table| = 0.00e+00
+PASS  S3 lfim sc_pw: n=5, max |plot - table| = 0.00e+00
+PASS  S3 lfim cqr_pw: n=5, max |plot - table| = 0.00e+00
+PASS  S3 lfim ensemble: n=5, max |plot - table| = 0.00e+00
+PASS  S3 lfim mcdrop_gauss: n=5, max |plot - table| = 0.00e+00
+PASS  S3 lfim quantile_head: n=5, max |plot - table| = 0.00e+00
+PASS  S3 lfim gp: n=5, max |plot - table| = 0.00e+00
+PASS  S3 xxz sc_pw: n=5, max |plot - table| = 0.00e+00
+PASS  S3 xxz cqr_pw: n=5, max |plot - table| = 0.00e+00
+PASS  S3 xxz ensemble: n=5, max |plot - table| = 0.00e+00
+PASS  S3 xxz mcdrop_gauss: n=5, max |plot - table| = 0.00e+00
+PASS  S3 xxz quantile_head: n=5, max |plot - table| = 0.00e+00
+PASS  S3 xxz gp: n=5, max |plot - table| = 0.00e+00
+PASS  S4 tfim sc_pw: n=3, max |plot - table| = 0.00e+00
+PASS  S4 tfim ensemble: n=3, max |plot - table| = 0.00e+00
+PASS  S4 lfim sc_pw: n=3, max |plot - table| = 0.00e+00
+PASS  S4 lfim ensemble: n=3, max |plot - table| = 0.00e+00
+PASS  S4 xxz sc_pw: n=3, max |plot - table| = 0.00e+00
+PASS  S4 xxz ensemble: n=3, max |plot - table| = 0.00e+00
+INFO  supplement table rows: 312 (expected 312)
+PASS  supplement table complete
+STEP 4.5a FIGURE CHECKS PASS
