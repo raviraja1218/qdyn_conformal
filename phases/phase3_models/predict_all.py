@@ -6,9 +6,9 @@ from qdata.loader import load_set
 from qdata.pilot_loader import load_pilot, PILOT_SETS
 
 ap = argparse.ArgumentParser(); ap.add_argument("--fams", nargs="+", default=list(FAMS)); ap.add_argument("--seeds", nargs="+", type=int, default=list(range(10)))
-ap.add_argument("--pilot-only", action="store_true"); a = ap.parse_args()
+ap.add_argument("--pilot-only", action="store_true"); ap.add_argument("--fno-window", action="store_true"); a = ap.parse_args()
 OPEN = ("train", "val", "ccal", "tcal"); SEAL = ("test", "S2", "S2N18", "S3", "S4a", "S4b"); SETS = OPEN + SEAL + ("pilot",)
-VARS = ("fno_p", "fno_d", "fno_q", "don", "gp"); TAG = "step3.3-models-frozen"; STRIDE = 4; NMC = 30; QD = (0.025, 0.05, 0.95, 0.975)
+VARS = ("fno_p", "fno_d", "fno_q", "don", "gp"); TAG = "step3.3-models-frozen"; STRIDE = 4; NMC = 30; QD = (0.025, 0.05, 0.95, 0.975); WK = {"fno_p": "pred_win", "fno_d": "mean_win", "fno_q": "q_win"}
 sh = lambda *c: subprocess.run(c, capture_output=True, text=True).stdout.strip()
 commit = sh("git", "rev-parse", "HEAD"); assert sh("git", "rev-parse", TAG + "^{commit}"), "freeze tag missing"
 assert subprocess.run(["git", "diff", "--quiet", TAG, "--", "src/qmodels", "configs/phase3.json"]).returncode == 0, "frozen code changed since the freeze tag"
@@ -35,6 +35,8 @@ for fam in a.fams:
     for v in VARS: os.makedirs(f"data/predictions/{fam}/{v}", exist_ok=True)
     todo = [(v, k, s) for v in VARS for k in a.seeds for s in SETS if not os.path.exists(outp(fam, v, k, s))]
     if a.pilot_only: todo = [t for t in todo if t[2] == "pilot"]
+    if a.fno_window:
+        todo = [(v, k, s) for v in ("fno_p", "fno_d", "fno_q") for k in a.seeds for s in SETS if os.path.exists(outp(fam, v, k, s)) and WK[v] not in np.load(outp(fam, v, k, s)).files]
     todoset = set(todo); labp = lambda s: f"data/predictions/{fam}/labels_{s}.npz"
     need = {s for _, _, s in todo} | {s for s in SETS if not os.path.exists(labp(s)) and (s == "pilot" or not a.pilot_only)}
     if not need: print(fam, "already complete", flush=True); continue
@@ -61,6 +63,28 @@ for fam in a.fams:
     tgs = {s: (G[:101] if s == "train" else G) for s in S}; ex = lambda s: ({"pilot_set": PL} if s == "pilot" else {})
     trd = S["train"][1]; stc = make_stats(trd, True, "chain"); stm = make_stats(trd, True, "motif")
     Xc = {s: cond_std(S[s][1], stc) for s in need}
+    if a.fno_window:
+        G101 = G[:101]
+        for v in ("fno_p", "fno_d", "fno_q"):
+            for k in a.seeds:
+                miss = [s for s in SETS if (v, k, s) in todoset]
+                if not miss: continue
+                path = f"data/predictions/checkpoints/{fam}/{v}/seed{k}.pt"; h = verified(path); ck = torch.load(path, map_location=DEV, weights_only=False)
+                cin = Xc[miss[0]].shape[1] + 1
+                model = QFNO(cin, ck["w"], ck["m"]) if v == "fno_q" else ChainFNO(cin, w=ck["w"], m=ck["m"], p=ck["p"])
+                model.to(DEV).load_state_dict(ck["state"]); model.eval(); sc = stc["scale"]
+                for s in miss:
+                    X = Xc[s]; fp = outp(fam, v, k, s); z0 = np.load(fp); arrs = {n_: z0[n_] for n_ in z0.files}
+                    if v == "fno_p": arrs["pred_win"] = (fwd(model, X, G101) * sc).astype(np.float32)
+                    elif v == "fno_q": arrs["q_win"] = (fwd(model, X, G101) * sc).astype(np.float32)
+                    else:
+                        torch.manual_seed(seed_for(fam, MODEL_ID["fno_d"], k) + 4243)
+                        P = np.stack([fwd(model, X, G101, mc=True) for _ in range(NMC)]) * sc
+                        arrs.update(mean_win=P.mean(0).astype(np.float32), std_win=P.std(0, ddof=1).astype(np.float32), q_win=np.moveaxis(np.quantile(P, QD, axis=0), 0, 2).astype(np.float32))
+                    arrs["window_pass"] = np.array("101-point grid [0,5], Amendment 4d")
+                    np.savez(fp[:-4] + "_tmp.npz", **arrs); os.replace(fp[:-4] + "_tmp.npz", fp)
+                print(f"{fam} {v} seed{k}: window pass, {len(miss)} files", flush=True)
+        continue
     for v in ("fno_p", "fno_d", "fno_q", "don"):
         for k in a.seeds:
             miss = [s for s in SETS if (v, k, s) in todoset]

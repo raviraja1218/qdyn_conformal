@@ -10,3 +10,39 @@
 2026-11-27T19:54:45.549164Z   loaded family=tfim set=S4a n=650
 2026-11-27T19:54:45.549270Z UNSEAL family=tfim set=S4b commit=e05ec271bcec29481e6c0eedd1f2e81bb35de59f code_tag=step3.3-models-frozen
 2026-11-27T19:54:45.586687Z   loaded family=tfim set=S4b n=650
+2026-11-27T19:57:17.487546Z RELOAD family=tfim set=test commit=d08f02f0c59a6bb79660e33415701efe23606cd4 code_tag=step3.3-models-frozen
+2026-11-27T19:57:17.513635Z   loaded family=tfim set=test n=720
+2026-11-27T19:57:17.513719Z RELOAD family=tfim set=S2 commit=d08f02f0c59a6bb79660e33415701efe23606cd4 code_tag=step3.3-models-frozen
+2026-11-27T19:57:17.547030Z   loaded family=tfim set=S2 n=500
+2026-11-27T19:57:17.547116Z RELOAD family=tfim set=S2N18 commit=d08f02f0c59a6bb79660e33415701efe23606cd4 code_tag=step3.3-models-frozen
+2026-11-27T19:57:17.559928Z   loaded family=tfim set=S2N18 n=100
+2026-11-27T19:57:17.559999Z RELOAD family=tfim set=S3 commit=d08f02f0c59a6bb79660e33415701efe23606cd4 code_tag=step3.3-models-frozen
+2026-11-27T19:57:17.590902Z   loaded family=tfim set=S3 n=700
+2026-11-27T19:57:17.590987Z RELOAD family=tfim set=S4a commit=d08f02f0c59a6bb79660e33415701efe23606cd4 code_tag=step3.3-models-frozen
+2026-11-27T19:57:17.625447Z   loaded family=tfim set=S4a n=650
+2026-11-27T19:57:17.625528Z RELOAD family=tfim set=S4b commit=d08f02f0c59a6bb79660e33415701efe23606cd4 code_tag=step3.3-models-frozen
+2026-11-27T19:57:17.652605Z   loaded family=tfim set=S4b n=650
+2026-11-27T20:35:02.370551Z UNSEAL family=lfim set=test commit=d08f02f0c59a6bb79660e33415701efe23606cd4 code_tag=step3.3-models-frozen
+2026-11-27T20:35:02.406434Z   loaded family=lfim set=test n=720
+2026-11-27T20:35:02.406525Z UNSEAL family=lfim set=S2 commit=d08f02f0c59a6bb79660e33415701efe23606cd4 code_tag=step3.3-models-frozen
+2026-11-27T20:35:02.476030Z   loaded family=lfim set=S2 n=500
+2026-11-27T20:35:02.476123Z UNSEAL family=lfim set=S2N18 commit=d08f02f0c59a6bb79660e33415701efe23606cd4 code_tag=step3.3-models-frozen
+2026-11-27T20:35:02.506024Z   loaded family=lfim set=S2N18 n=100
+2026-11-27T20:35:02.506144Z UNSEAL family=lfim set=S3 commit=d08f02f0c59a6bb79660e33415701efe23606cd4 code_tag=step3.3-models-frozen
+2026-11-27T20:35:02.549904Z   loaded family=lfim set=S3 n=700
+2026-11-27T20:35:02.550004Z UNSEAL family=lfim set=S4a commit=d08f02f0c59a6bb79660e33415701efe23606cd4 code_tag=step3.3-models-frozen
+2026-11-27T20:35:02.593412Z   loaded family=lfim set=S4a n=650
+2026-11-27T20:35:02.593507Z UNSEAL family=lfim set=S4b commit=d08f02f0c59a6bb79660e33415701efe23606cd4 code_tag=step3.3-models-frozen
+2026-11-27T20:35:02.638008Z   loaded family=lfim set=S4b n=650
+2026-11-27T21:07:39.262765Z UNSEAL family=xxz set=test commit=d08f02f0c59a6bb79660e33415701efe23606cd4 code_tag=step3.3-models-frozen
+2026-11-27T21:07:39.300915Z   loaded family=xxz set=test n=720
+2026-11-27T21:07:39.301011Z UNSEAL family=xxz set=S2 commit=d08f02f0c59a6bb79660e33415701efe23606cd4 code_tag=step3.3-models-frozen
+2026-11-27T21:07:39.364836Z   loaded family=xxz set=S2 n=500
+2026-11-27T21:07:39.364922Z UNSEAL family=xxz set=S2N18 commit=d08f02f0c59a6bb79660e33415701efe23606cd4 code_tag=step3.3-models-frozen
+2026-11-27T21:07:39.396133Z   loaded family=xxz set=S2N18 n=100
+2026-11-27T21:07:39.396228Z UNSEAL family=xxz set=S3 commit=d08f02f0c59a6bb79660e33415701efe23606cd4 code_tag=step3.3-models-frozen
+2026-11-27T21:07:39.440753Z   loaded family=xxz set=S3 n=700
+2026-11-27T21:07:39.440875Z UNSEAL family=xxz set=S4a commit=d08f02f0c59a6bb79660e33415701efe23606cd4 code_tag=step3.3-models-frozen
+2026-11-27T21:07:39.482869Z   loaded family=xxz set=S4a n=650
+2026-11-27T21:07:39.482965Z UNSEAL family=xxz set=S4b commit=d08f02f0c59a6bb79660e33415701efe23606cd4 code_tag=step3.3-models-frozen
+2026-11-27T21:07:39.526495Z   loaded family=xxz set=S4b n=650
