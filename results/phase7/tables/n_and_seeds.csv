@@ -1,0 +1,22 @@
+item,value,source
+ID trajectories per family: train,2880,configs counts.id_fractions x n_id_per_family
+ID trajectories per family: val,720,configs counts.id_fractions x n_id_per_family
+ID trajectories per family: ccal,240,configs counts.id_fractions x n_id_per_family
+ID trajectories per family: tcal,240,configs counts.id_fractions x n_id_per_family
+ID trajectories per family: test,720,configs counts.id_fractions x n_id_per_family
+shift trajectories per family: S2_N14,300,configs counts.shift_counts
+shift trajectories per family: S2_N16,200,configs counts.shift_counts
+shift trajectories per family: S2_N18,100,configs counts.shift_counts
+shift trajectories per family: S3,700,configs counts.shift_counts
+shift trajectories per family: S4a,650,configs counts.shift_counts
+shift trajectories per family: S4b,650,configs counts.shift_counts
+master seed,20261126,configs seed.master
+system sizes in distribution / shift / extra,"{'in_dist': [8, 10, 12], 'shift': [14, 16], 'extra_shift': [18]}",configs sizes
+FNO-P seeds in the ensemble,10,Amendment 7 section (a)
+"bootstrap resamples, cluster over Hamiltonian cells",2000,Amendments 5 to 7
+"random conformal re-partitions (calibration 240 / test 720), plus canonical",200,phases/phase4_uncertainty/step43_conformal.py
+K1 S1: Hamiltonian cells,240,results/phase5/tables/k1_k3_shift.csv
+K1 S2: Hamiltonian cells,239,results/phase5/tables/k1_k3_shift.csv
+K1 S3: Hamiltonian cells,174,results/phase5/tables/k1_k3_shift.csv
+K1 S4: Hamiltonian cells,480,results/phase5/tables/k1_k3_shift.csv
+K3 S3: Hamiltonian cells,174,results/phase5/tables/k1_k3_shift.csv
