@@ -1,0 +1,5 @@
+item,file,source_table,derived_from
+Fig. 3,figures/fig3_shift_coverage.png/pdf,tables/fig3_shift_coverage_data.csv,"shift_runs_*_step52/53.npz, traj_flags_*.npz; asserted equal to shift_coverage_time_size.csv and shift_coverage_param_state.csv"
+Fig. 3 alpha 0.05,figures/fig3_shift_coverage_alpha005.png/pdf,tables/fig3_shift_coverage_alpha005_data.csv,same
+Fig. 5,figures/fig5_conditional_heatmap.png/pdf,tables/fig5_data.csv,"traj_flags_*.npz (conditional_time.csv, conditional_size.csv, conditional_phase.csv are the descriptive tables)"
+Table 2 draft,tables/table2_draft.md,tables/table2_draft.csv,"shift_coverage_*.csv, k1_k3_shift.csv"

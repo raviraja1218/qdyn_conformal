@@ -1,0 +1,111 @@
+=== 1. K1 estimator regression on ID (Phase 4 family rows) ===
+tfim: mine est 0.0026512651 p 0.5687 n_cells 40 | Phase 4 est 0.0026065721 p 0.5547 n_cells 40 | |diff| 4.47e-05
+lfim: mine est -0.0311633663 p 0.0030 n_cells 100 | Phase 4 est -0.0291584152 p 0.0030 n_cells 100 | |diff| 2.00e-03
+xxz: mine est -0.0693784378 p 0.0010 n_cells 100 | Phase 4 est -0.0676113846 p 0.0010 n_cells 100 | |diff| 1.77e-03
+
+=== 2. K1 shift parts and K3 ===
+consistency: unweighted flags in weighted file vs trajectory flags, max abs diff 1.11e-16
+K3 finite-only coverage beside it (C=1): {'tfim': 0.975, 'lfim': 0.832, 'xxz': 0.63} | infinite share: {'tfim': 0.977, 'lfim': 0.146, 'xxz': 0.213}
+comparison axis  estimate   ci_lo   ci_hi  p_two  p_less  n_cells        role
+        K1   S1   -0.0515 -0.0602 -0.0426  0.001  0.0005      240     K1 test
+        K1   S2    0.2155  0.2045  0.2268  0.001  1.0000      239     K1 test
+        K1   S3    0.1302  0.0971  0.1621  0.001  1.0000      174     K1 test
+        K1   S4    0.4444  0.4336  0.4551  0.001  1.0000      480     K1 test
+        K1  S4a    0.4735  0.4636  0.4830  0.001  1.0000      240 descriptive
+        K1  S4b    0.4095  0.3989  0.4194  0.001  1.0000      240 descriptive
+        K3   S3   -0.2867 -0.3391 -0.2360  0.001  0.0005      174     K3 test
+(estimate < 0 means the conformal coverage error is smaller than the comparator's; K3: negative = weighting reduces coverage error)
+
+=== 3. R5 contrasts (ID test, tau<=5, canonical split, alpha 0.1) ===
+contrast family                                       description  n_first  n_second  bins_ok  estimate   ci_lo   ci_hi  p_less_raw  p_greater_raw  n_cells  p_less_holm  p_greater_holm  survives_negative  survives_opposite
+      C1   tfim SC-sim simultaneous: bin0 (near) minus bin2 (far)      202       224     True    0.2255  0.1712  0.2889      1.0000         0.0005       40       1.0000          0.0025              False               True
+      C1    xxz SC-sim simultaneous: bin0 (near) minus bin2 (far)      168       242     True    0.0134 -0.0297  0.0571      0.7216         0.2789      100       1.0000          1.0000              False              False
+      C2   tfim     SC-pw pointwise: late [4,5] minus early [0,1)      720       720     True   -0.1189 -0.1408 -0.0981      0.0005         1.0000       40       0.0025          1.0000               True              False
+      C2   lfim     SC-pw pointwise: late [4,5] minus early [0,1)      720       720     True   -0.2098 -0.2304 -0.1893      0.0005         1.0000      100       0.0025          1.0000               True              False
+      C2    xxz     SC-pw pointwise: late [4,5] minus early [0,1)      720       720     True   -0.0538 -0.0644 -0.0434      0.0005         1.0000      100       0.0025          1.0000               True              False
+marginal ID SC-sim coverage: {'tfim': 0.89, 'lfim': 0.906, 'xxz': 0.913} | band +-0.0219 | marginal holds: True
+R5 outcome: supported (3 contrasts survive Holm in the hypothesised direction, 1 in the opposite direction)
+
+=== 4. Placebo: random-cell bins on exchangeable ID data, 200 draws, one-sided p <= 0.05 counts as a false positive ===
+family             statistic  n_draws  n_cells  false_positive_rate  band_lo  band_hi  passed
+  tfim simultaneous (SC-sim)      200       40                0.070   0.0198   0.0802    True
+  tfim     pointwise (SC-pw)      200       40                0.080   0.0198   0.0802    True
+  lfim simultaneous (SC-sim)      200      100                0.055   0.0198   0.0802    True
+  lfim     pointwise (SC-pw)      200      100                0.055   0.0198   0.0802    True
+   xxz simultaneous (SC-sim)      200      100                0.015   0.0198   0.0802   False
+   xxz     pointwise (SC-pw)      200      100                0.045   0.0198   0.0802    True
+placebo overall: FAIL | pooled false-positive rate 0.0533
+
+=== 5. R2 / H3 outcome ===
+(a) supported {'tfim': True, 'lfim': True, 'xxz': True}
+(b) partial {'S1': True, 'S2': False, 'S3': False, 'S4': False}
+(c) partial (S3 restored: {'tfim': False, 'lfim': False, 'xxz': False}; S2 not restored: {'tfim': True, 'lfim': True, 'xxz': True}; S1 not restored: {'tfim': True, 'lfim': True, 'xxz': True})
+R2 outcome: partially supported
+component accuracy coverage efficiency
+scope                                 
+S1            None     True       True
+S2            None     True       True
+S2N18         None     True       True
+S3            None     True      False
+S4a           None     True       True
+S4b           None     True      False
+
+=== 6. Descriptive conditional tables ===
+written: conditional_size.csv, conditional_phase.csv, conditional_time.csv, conditional_param.csv, k1_k3_shift.csv, placebo_test.csv, r5_conditional_outcome.csv, r2_h3_outcome.csv
+
+SC-pw pointwise coverage by time bin (ID bins 0-4, S1 bins 5-9), horizon observable, alpha 0.1:
+family         lfim   tfim    xxz
+set time_bin                     
+ID  0         0.991  0.965  0.935
+    1         0.974  0.917  0.928
+    2         0.923  0.876  0.928
+    3         0.851  0.861  0.903
+    4         0.781  0.846  0.881
+S1  5         0.288  0.317  0.540
+    6         0.325  0.312  0.569
+    7         0.338  0.345  0.544
+    8         0.357  0.340  0.561
+    9         0.371  0.341  0.586
+
+SC-sim simultaneous coverage by phase bin (0 near critical, 2 far), horizon observable, alpha 0.1:
+family         lfim   tfim    xxz
+set   group                      
+ID    phase0  0.970  0.973  0.917
+      phase1  0.910  0.942  0.918
+      phase2  0.840  0.748  0.903
+S2    phase0  0.766  0.314  0.494
+      phase1  0.651  0.304  0.347
+      phase2  0.649  0.228  0.269
+S2N18 phase0  0.300  0.000  0.038
+      phase1  0.313  0.003  0.016
+      phase2  0.373  0.000  0.000
+S3    phase0  0.781    NaN  0.858
+      phase1  0.680    NaN  0.778
+      phase2  0.521  0.361  0.417
+S4a   phase0  0.037  0.001  0.040
+      phase1  0.022  0.000  0.035
+      phase2  0.015  0.000  0.023
+S4b   phase0  0.273  0.122  0.046
+      phase1  0.273  0.089  0.063
+      phase2  0.098  0.033  0.025
+n:
+family         lfim   tfim    xxz
+set   group                      
+ID    phase0  224.0  202.0  168.0
+      phase1  260.0  294.0  310.0
+      phase2  236.0  224.0  242.0
+S2    phase0  159.0  113.0  137.0
+      phase1  183.0  222.0  186.0
+      phase2  158.0  165.0  177.0
+S2N18 phase0   33.0   24.0   29.0
+      phase1   30.0   38.0   38.0
+      phase2   37.0   38.0   33.0
+S3    phase0  118.0    NaN   96.0
+      phase1  127.0    NaN  144.0
+      phase2  455.0  700.0  460.0
+S4a   phase0  216.0  194.0  189.0
+      phase1  234.0  237.0  248.0
+      phase2  200.0  219.0  213.0
+S4b   phase0  193.0  166.0  184.0
+      phase1  208.0  254.0  234.0
+      phase2  249.0  230.0  232.0

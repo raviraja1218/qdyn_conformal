@@ -1,0 +1,17 @@
+                 items  passed
+kind                          
+conformal           36      36
+conformal_other      6       6
+heuristic          216     216
+heuristic_n         18      18
+heuristic K by method: {'ensemble': array([20.]), 'gp': array([1.]), 'mcdrop_gauss': array([10.]), 'mcdrop_quant': array([10.]), 'quantile_head': array([10.]), 'quantile_head_sorted': array([10.])}
+heuristic sets (n, T, t_start): {'S1': {'n': [720.0], 'T': [100.0], 't_start': [101.0]}, 'S2': {'n': [500.0], 'T': [201.0], 't_start': [0.0]}, 'S2N18': {'n': [100.0], 'T': [201.0], 't_start': [0.0]}, 'S3': {'n': [700.0], 'T': [201.0], 't_start': [0.0]}, 'S4a': {'n': [650.0], 'T': [201.0], 't_start': [0.0]}, 'S4b': {'n': [650.0], 'T': [201.0], 't_start': [0.0]}}
+max crossed share by method:
+ method
+ensemble                0.0000
+gp                      0.0000
+mcdrop_gauss            0.0000
+mcdrop_quant            0.0000
+quantile_head           0.1855
+quantile_head_sorted    0.0000
+PHASE 6 INTERFACE CHECK: PASS

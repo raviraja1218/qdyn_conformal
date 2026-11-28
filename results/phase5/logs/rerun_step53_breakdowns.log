@@ -1,0 +1,97 @@
+ID regression: ID flags vs Phase 4 canonical cov_sim, max abs diff over 144 cells: 3.33e-16
+
+S3: SC-sim simultaneous coverage, horizon observable, alpha=0.1 (nominal 0.90)
+family           lfim   tfim    xxz
+set group                          
+ID  all         0.906  0.890  0.913
+S3  all         0.593  0.361  0.552
+    region0     0.507  0.361  0.312
+    region0_m0  0.660  0.649  0.709
+    region0_m1  0.527  0.315  0.203
+    region0_m2  0.336  0.119  0.024
+    region1     0.679    NaN  0.791
+    region1_m0  0.765    NaN  0.861
+    region1_m1  0.685    NaN  0.760
+    region1_m2  0.588    NaN  0.752
+n per group:
+family           lfim   tfim    xxz
+set group                          
+ID  all         720.0  720.0  720.0
+S3  all         700.0  700.0  700.0
+    region0     350.0  700.0  350.0
+    region0_m0  117.0  233.0  117.0
+    region0_m1  116.0  233.0  116.0
+    region0_m2  117.0  234.0  117.0
+    region1     350.0    NaN  350.0
+    region1_m0  117.0    NaN  117.0
+    region1_m1  116.0    NaN  116.0
+    region1_m2  117.0    NaN  117.0
+S3: SC-pw and ensemble pointwise coverage
+family                    lfim   tfim    xxz
+set group      method                       
+ID  all        ensemble  0.866  0.895  0.816
+               sc_pw     0.903  0.892  0.915
+S3  all        ensemble  0.791  0.853  0.797
+               sc_pw     0.734  0.588  0.726
+    region0    ensemble  0.813  0.853  0.754
+               sc_pw     0.696  0.588  0.612
+    region0_m0 ensemble  0.801  0.875  0.779
+               sc_pw     0.755  0.814  0.806
+    region0_m1 ensemble  0.817  0.863  0.762
+               sc_pw     0.714  0.569  0.601
+    region0_m2 ensemble  0.821  0.820  0.721
+               sc_pw     0.619  0.383  0.428
+    region1    ensemble  0.768    NaN  0.840
+               sc_pw     0.773    NaN  0.841
+    region1_m0 ensemble  0.789    NaN  0.833
+               sc_pw     0.818    NaN  0.878
+    region1_m1 ensemble  0.781    NaN  0.835
+               sc_pw     0.784    NaN  0.830
+    region1_m2 ensemble  0.734    NaN  0.852
+               sc_pw     0.718    NaN  0.815
+
+S4: SC-sim simultaneous coverage, horizon observable, alpha=0.1 (nominal 0.90)
+family      lfim   tfim    xxz
+set group                     
+ID  all    0.906  0.890  0.913
+S4a all    0.024  0.000  0.033
+    pol0   0.023  0.000  0.026
+    pol1   0.028  0.000  0.041
+    pol2   0.022  0.000  0.031
+S4b all    0.206  0.078  0.045
+    wall0  0.222  0.068  0.083
+    wall1  0.204  0.089  0.000
+    wall2  0.194  0.073  0.062
+n per group:
+family      lfim   tfim    xxz
+set group                     
+ID  all    720.0  720.0  720.0
+S4a all    650.0  650.0  650.0
+    pol0   217.0  217.0  217.0
+    pol1   216.0  216.0  216.0
+    pol2   217.0  217.0  217.0
+S4b all    650.0  650.0  650.0
+    wall0  188.0  187.0  198.0
+    wall1  246.0  243.0  246.0
+    wall2  216.0  220.0  206.0
+S4: SC-pw and ensemble pointwise coverage
+family               lfim   tfim    xxz
+set group method                       
+ID  all   ensemble  0.866  0.895  0.816
+          sc_pw     0.903  0.892  0.915
+S4a all   ensemble  0.790  0.412  0.784
+          sc_pw     0.206  0.088  0.271
+    pol0  ensemble  0.778  0.409  0.831
+          sc_pw     0.204  0.095  0.246
+    pol1  ensemble  0.786  0.427  0.715
+          sc_pw     0.212  0.090  0.312
+    pol2  ensemble  0.806  0.401  0.806
+          sc_pw     0.203  0.079  0.257
+S4b all   ensemble  0.845  0.909  0.687
+          sc_pw     0.419  0.448  0.327
+    wall0 ensemble  0.852  0.875  0.784
+          sc_pw     0.432  0.426  0.376
+    wall1 ensemble  0.866  0.946  0.561
+          sc_pw     0.414  0.462  0.262
+    wall2 ensemble  0.815  0.896  0.745
+          sc_pw     0.415  0.452  0.359

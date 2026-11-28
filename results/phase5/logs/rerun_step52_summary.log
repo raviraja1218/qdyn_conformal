@@ -1,0 +1,49 @@
+shift_coverage_time_size.csv: 2592 rows (1296 conformal, 1296 heuristic)
+NaN in cov_pw, cov_sim, score: {'cov_pw': 0, 'cov_sim': 0, 'score': 0} | width_norm NaN only where unestimable: True
+family                        lfim   tfim    xxz
+set   group window method                       
+S1    all   s1     cqr_sim   0.152  0.170  0.371
+                   ensemble  0.022  0.111  0.003
+                   mc_sim    0.365  0.212  0.623
+                   sc_pw     0.077  0.136  0.029
+                   sc_sim    0.244  0.181  0.444
+S2    N14   w10    cqr_sim   0.169  0.138  0.555
+                   ensemble  0.062  0.097  0.071
+                   mc_sim    0.423  0.255  0.767
+                   sc_pw     0.065  0.028  0.027
+                   sc_sim    0.254  0.162  0.599
+            w5     cqr_sim   0.715  0.401  0.543
+                   ensemble  0.259  0.078  0.015
+                   mc_sim    0.578  0.367  0.404
+                   sc_pw     0.302  0.031  0.015
+                   sc_sim    0.759  0.439  0.500
+      N16   w10    cqr_sim   0.173  0.079  0.331
+                   ensemble  0.168  0.157  0.182
+                   mc_sim    0.395  0.185  0.523
+                   sc_pw     0.079  0.000  0.003
+                   sc_sim    0.242  0.072  0.305
+            w5     cqr_sim   0.546  0.086  0.163
+                   ensemble  0.294  0.098  0.066
+                   mc_sim    0.369  0.045  0.075
+                   sc_pw     0.167  0.000  0.002
+                   sc_sim    0.558  0.068  0.108
+      all   w10    cqr_sim   0.170  0.115  0.465
+                   ensemble  0.104  0.121  0.115
+                   mc_sim    0.412  0.227  0.669
+                   sc_pw     0.071  0.017  0.017
+                   sc_sim    0.249  0.126  0.481
+            w5     cqr_sim   0.647  0.275  0.391
+                   ensemble  0.273  0.086  0.035
+                   mc_sim    0.494  0.238  0.272
+                   sc_pw     0.248  0.019  0.010
+                   sc_sim    0.679  0.291  0.343
+S2N18 all   w10    cqr_sim   0.179  0.013  0.135
+                   ensemble  0.268  0.218  0.238
+                   mc_sim    0.505  0.075  0.228
+                   sc_pw     0.043  0.000  0.000
+                   sc_sim    0.293  0.011  0.096
+            w5     cqr_sim   0.340  0.004  0.018
+                   ensemble  0.296  0.102  0.076
+                   mc_sim    0.158  0.000  0.016
+                   sc_pw     0.061  0.000  0.000
+                   sc_sim    0.326  0.003  0.015

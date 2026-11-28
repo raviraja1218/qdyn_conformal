@@ -1,0 +1,6 @@
+conditional_time sets: ['ID', 'S1'] | methods: ['cqr_pw', 'cqr_sim', 'ensemble', 'gp', 'mc_pw', 'mc_sim', 'mcdrop_gauss', 'mcdrop_quant', 'quantile_head', 'quantile_head_sorted', 'sc_pw', 'sc_sim']
+conditional_size sets: ['ID', 'S2', 'S2N18'] | groups: ['N10', 'N12', 'N14', 'N16', 'N18', 'N8'] | methods: ['cqr_pw', 'cqr_sim', 'ensemble', 'gp', 'mc_pw', 'mc_sim', 'mcdrop_gauss', 'mcdrop_quant', 'quantile_head', 'quantile_head_sorted', 'sc_pw', 'sc_sim']
+s3_by_margin groups: ['all', 'region0', 'region0_m0', 'region0_m1', 'region0_m2', 'region1', 'region1_m0', 'region1_m1', 'region1_m2'] | sets: ['ID', 'S3']
+s4_by_kind groups: ['all', 'pol0', 'pol1', 'pol2', 'wall0', 'wall1', 'wall2'] | sets: ['ID', 'S4a', 'S4b']
+ACI bound_ok for all rows: True | rows 360
+supplement written: ['phase5_supplement.md', 'phase6_readiness.md', 's3_by_margin_sc_sim.md', 's4_by_kind_sc_sim.md']

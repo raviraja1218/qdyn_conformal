@@ -1,0 +1,34 @@
+shift_coverage_param_state.csv: 1728 rows (864 conformal, 864 heuristic)
+NaN in cov_pw, cov_sim, score: {'cov_pw': 0, 'cov_sim': 0, 'score': 0} | width_norm NaN only where unestimable: True
+family                      lfim   tfim    xxz
+set group window method                       
+S3  all   w10    cqr_sim   0.091  0.150  0.235
+                 ensemble  0.027  0.104  0.009
+                 mc_sim    0.376  0.268  0.447
+                 sc_pw     0.011  0.047  0.007
+                 sc_sim    0.158  0.169  0.292
+          w5     cqr_sim   0.557  0.345  0.539
+                 ensemble  0.062  0.099  0.010
+                 mc_sim    0.502  0.345  0.530
+                 sc_pw     0.201  0.077  0.178
+                 sc_sim    0.584  0.370  0.539
+S4a all   w10    cqr_sim   0.068  0.000  0.140
+                 ensemble  0.547  0.034  0.530
+                 mc_sim    0.289  0.001  0.393
+                 sc_pw     0.002  0.000  0.016
+                 sc_sim    0.103  0.000  0.262
+          w5     cqr_sim   0.014  0.000  0.009
+                 ensemble  0.356  0.049  0.330
+                 mc_sim    0.003  0.000  0.011
+                 sc_pw     0.000  0.000  0.000
+                 sc_sim    0.022  0.000  0.030
+S4b all   w10    cqr_sim   0.028  0.022  0.049
+                 ensemble  0.182  0.088  0.058
+                 mc_sim    0.167  0.085  0.117
+                 sc_pw     0.002  0.000  0.001
+                 sc_sim    0.065  0.038  0.058
+          w5     cqr_sim   0.134  0.082  0.025
+                 ensemble  0.304  0.116  0.068
+                 mc_sim    0.072  0.032  0.026
+                 sc_pw     0.003  0.000  0.000
+                 sc_sim    0.198  0.087  0.043
