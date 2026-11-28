@@ -1,0 +1,120 @@
+placebo done tfim
+placebo done lfim
+placebo done xxz
+
+=== K5 = gap(spread) - gap(drift); positive supports H3 ===
+unit                       ID     S1     S2     S3     S4
+alpha scope                                              
+0.05  lfim             -0.005 -0.031 -0.026  0.039 -0.019
+      pooled_validated  0.001  0.087 -0.003  0.022 -0.013
+      tfim              0.000  0.000  0.000  0.000  0.000
+      xxz               0.007  0.205  0.020  0.004 -0.008
+0.10  lfim             -0.004 -0.035 -0.012  0.010 -0.030
+      pooled_validated  0.000  0.076  0.003  0.008 -0.021
+      tfim              0.000  0.000  0.000  0.000  0.000
+      xxz               0.004  0.186  0.019  0.005 -0.012
+
+pooled validated K5 with CI and raw p:
+ alpha unit    stat   ci_lo   ci_hi  p_raw
+  0.10   ID  0.0000 -0.0074  0.0076 0.9915
+  0.05   ID  0.0012 -0.0055  0.0081 0.7176
+  0.10   S1  0.0756  0.0598  0.0912 0.0010
+  0.05   S1  0.0869  0.0681  0.1049 0.0010
+  0.10   S2  0.0033 -0.0063  0.0129 0.5087
+  0.05   S2 -0.0030 -0.0120  0.0058 0.4828
+  0.10   S3  0.0078 -0.0009  0.0166 0.0820
+  0.05   S3  0.0216  0.0136  0.0300 0.0010
+  0.10   S4 -0.0211 -0.0244 -0.0182 0.0010
+  0.05   S4 -0.0135 -0.0153 -0.0117 0.0010
+
+=== realized risk (seed mean) with CI, alpha primary, validated, prereg signals, per axis ===
+unit                     ID     S1     S2     S3     S4
+family signal                                          
+lfim   drift          0.091  0.726  0.263  0.277  0.578
+       fixed_horizon  0.090  0.288  0.375  0.395  0.885
+       halfwidth      0.067  0.265  0.341  0.331  0.847
+       spread         0.087  0.691  0.250  0.287  0.548
+xxz    drift          0.098  0.325  0.351  0.134  0.719
+       fixed_horizon  0.099  0.099  0.674  0.391  0.982
+       halfwidth      0.032  0.032  0.420  0.168  0.805
+       spread         0.102  0.511  0.370  0.139  0.707
+
+=== placebo K4: false-positive rate by family/view (band 0.020-0.080) ===
+view    test_id     S1     S2  S2N18     S3    S4a    S4b
+family                                                   
+lfim      0.050  0.065  0.060   0.06  0.055  0.045  0.075
+tfim      0.215  0.090  0.035   0.03  0.075  0.060  0.070
+xxz       0.070  0.060  0.080   0.05  0.030  0.065  0.055
+inside band: 19 of 21 | overall rate: 0.0664
+
+=== outcome R3 ===
+ alpha                                  component          detail   value  limit passes   ci_lo   ci_hi  p_raw            category
+  0.10               (a) ID repartition mean risk     lfim/spread  0.0922 0.1219   True     NaN     NaN    NaN                 NaN
+  0.10               (a) ID repartition mean risk  lfim/halfwidth  0.0719 0.1219   True     NaN     NaN    NaN                 NaN
+  0.10               (a) ID repartition mean risk      lfim/drift  0.0927 0.1219   True     NaN     NaN    NaN                 NaN
+  0.10               (a) ID repartition mean risk      xxz/spread  0.0976 0.1219   True     NaN     NaN    NaN                 NaN
+  0.10               (a) ID repartition mean risk   xxz/halfwidth  0.0351 0.1219   True     NaN     NaN    NaN                 NaN
+  0.10               (a) ID repartition mean risk       xxz/drift  0.0995 0.1219   True     NaN     NaN    NaN                 NaN
+  0.10                    (b) K5 pooled validated              S1  0.0756 0.0000   True  0.0598  0.0912 0.0010                 NaN
+  0.10                    (b) K5 pooled validated              S2  0.0033 0.0000   True -0.0063  0.0129 0.5087                 NaN
+  0.10                    (b) K5 pooled validated              S3  0.0078 0.0000   True -0.0009  0.0166 0.0820                 NaN
+  0.10                    (b) K5 pooled validated              S4 -0.0211 0.0000  False -0.0244 -0.0182 0.0010                 NaN
+  0.10 (c) collapse (all signals, families, sets)              S1  0.0266 0.1000  False     NaN     NaN    NaN                 NaN
+  0.10 (c) collapse (all signals, families, sets)              S2  0.1927 0.1000   True     NaN     NaN    NaN                 NaN
+  0.10 (c) collapse (all signals, families, sets)              S3  0.1128 0.1000   True     NaN     NaN    NaN                 NaN
+  0.10 (c) collapse (all signals, families, sets)              S4  0.4037 0.1000   True     NaN     NaN    NaN                 NaN
+  0.10                                   CATEGORY R3 risk control     NaN    NaN    NaN     NaN     NaN    NaN partially supported
+  0.05               (a) ID repartition mean risk     lfim/spread  0.0484 0.0659   True     NaN     NaN    NaN                 NaN
+  0.05               (a) ID repartition mean risk  lfim/halfwidth  0.0305 0.0659   True     NaN     NaN    NaN                 NaN
+  0.05               (a) ID repartition mean risk      lfim/drift  0.0495 0.0659   True     NaN     NaN    NaN                 NaN
+  0.05               (a) ID repartition mean risk      xxz/spread  0.0481 0.0659   True     NaN     NaN    NaN                 NaN
+  0.05               (a) ID repartition mean risk   xxz/halfwidth  0.0048 0.0659   True     NaN     NaN    NaN                 NaN
+  0.05               (a) ID repartition mean risk       xxz/drift  0.0496 0.0659   True     NaN     NaN    NaN                 NaN
+  0.05                    (b) K5 pooled validated              S1  0.0869 0.0000   True  0.0681  0.1049 0.0010                 NaN
+  0.05                    (b) K5 pooled validated              S2 -0.0030 0.0000  False -0.0120  0.0058 0.4828                 NaN
+  0.05                    (b) K5 pooled validated              S3  0.0216 0.0000   True  0.0136  0.0300 0.0010                 NaN
+  0.05                    (b) K5 pooled validated              S4 -0.0135 0.0000  False -0.0153 -0.0117 0.0010                 NaN
+  0.05 (c) collapse (all signals, families, sets)              S1  0.0025 0.0500  False     NaN     NaN    NaN                 NaN
+  0.05 (c) collapse (all signals, families, sets)              S2  0.0625 0.0500   True     NaN     NaN    NaN                 NaN
+  0.05 (c) collapse (all signals, families, sets)              S3  0.0441 0.0500  False     NaN     NaN    NaN                 NaN
+  0.05 (c) collapse (all signals, families, sets)              S4  0.1647 0.0500   True     NaN     NaN    NaN                 NaN
+  0.05                                   CATEGORY R3 risk control     NaN    NaN    NaN     NaN     NaN    NaN partially supported
+
+=== outcome R4 ===
+           scope      status    view      k4   ci_lo   ci_hi  p_raw             reading
+pooled_validated   validated test_id -0.2075 -0.2311 -0.1859 0.0010       spread better
+pooled_validated   validated      S1 -0.0421 -0.0564 -0.0281 0.0010       spread better
+pooled_validated   validated      S2 -0.1894 -0.2062 -0.1726 0.0010       spread better
+pooled_validated   validated   S2N18 -0.1272 -0.1712 -0.0837 0.0010       spread better
+pooled_validated   validated      S3 -0.1656 -0.1794 -0.1515 0.0010       spread better
+pooled_validated   validated     S4a -0.0304 -0.0445 -0.0168 0.0010       spread better
+pooled_validated   validated     S4b -0.0706 -0.0836 -0.0571 0.0010       spread better
+            lfim   validated test_id -0.2055 -0.2500 -0.1643 0.0010       spread better
+            lfim   validated      S1 -0.0796 -0.1003 -0.0574 0.0010       spread better
+            lfim   validated      S2 -0.2409 -0.2698 -0.2086 0.0010       spread better
+            lfim   validated   S2N18 -0.1700 -0.2531 -0.0883 0.0010       spread better
+            lfim   validated      S3 -0.2001 -0.2225 -0.1776 0.0010       spread better
+            lfim   validated     S4a -0.0440 -0.0567 -0.0323 0.0010       spread better
+            lfim   validated     S4b -0.1298 -0.1504 -0.1101 0.0010       spread better
+             xxz   validated test_id -0.2095 -0.2236 -0.1952 0.0010       spread better
+             xxz   validated      S1 -0.0047 -0.0246  0.0130 0.5947 no clear difference
+             xxz   validated      S2 -0.1379 -0.1526 -0.1235 0.0010       spread better
+             xxz   validated   S2N18 -0.0843 -0.1133 -0.0568 0.0010       spread better
+             xxz   validated      S3 -0.1311 -0.1485 -0.1151 0.0010       spread better
+             xxz   validated     S4a -0.0169 -0.0415  0.0062 0.1789 no clear difference
+             xxz   validated     S4b -0.0114 -0.0279  0.0056 0.2079 no clear difference
+            tfim exploratory test_id -0.2731 -0.3603 -0.1430 0.0010       spread better
+            tfim exploratory      S1 -0.0570 -0.0776 -0.0350 0.0010       spread better
+            tfim exploratory      S2 -0.2347 -0.2814 -0.1722 0.0010       spread better
+            tfim exploratory   S2N18  0.1029  0.0287  0.1710 0.0110        drift better
+            tfim exploratory      S3 -0.1001 -0.1299 -0.0766 0.0010       spread better
+            tfim exploratory     S4a  0.2500  0.2205  0.2830 0.0010        drift better
+            tfim exploratory     S4b -0.2500 -0.2764 -0.2146 0.0010       spread better
+     pooled_all3       mixed test_id -0.2294 -0.2629 -0.1829 0.0010       spread better
+     pooled_all3       mixed      S1 -0.0471 -0.0586 -0.0350 0.0010       spread better
+     pooled_all3       mixed      S2 -0.2045 -0.2229 -0.1803 0.0010       spread better
+     pooled_all3       mixed   S2N18 -0.0505 -0.0889 -0.0145 0.0070       spread better
+     pooled_all3       mixed      S3 -0.1438 -0.1580 -0.1319 0.0010       spread better
+     pooled_all3       mixed     S4a  0.0631  0.0494  0.0776 0.0010        drift better
+     pooled_all3       mixed     S4b -0.1304 -0.1426 -0.1156 0.0010       spread better
+        CATEGORY exploratory test_id -0.2075 -0.2311 -0.1859 0.0010           falsified
