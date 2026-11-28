@@ -1,0 +1,899 @@
+##### J. Amendment 1b (full)
+# Preregistration Amendment 1b
+
+Date: 2026-11-26
+Status: clarification written before any simulation data exist. It changes no
+threshold, tolerance or protocol item in Amendment 1. It only fixes hypothesis labels
+and the status of the hypotheses in document 01.
+
+## 1. Label clash and resolution
+Document 01 has hypotheses H1-H5. The project report has a different set of five
+hypotheses, which Amendment 1 sections 4, 6 and 7 also called H1-H5. To remove the
+ambiguity:
+- Document 01 keeps the labels H1-H5.
+- The project-report hypotheses, as written in Amendment 1 section 7, are renamed
+  R1-R5:
+  R1 conformal vs heuristic interval coverage on ID data
+  R2 coverage under shift along time, size, parameter and initial state
+  R3 conformal risk control of the trust-horizon stopping rule
+  R4 (exploratory) energy-density drift vs ensemble spread, by AUROC
+  R5 conditional coverage near criticality and at late times
+- In Amendment 1, comparison K4 tests R4 and K5 tests R3. Where Amendment 1 section 7
+  says document 01's numbering governs, this means the labels H1-H5 are document 01's
+  and R1-R5 are the report's. They are all tested.
+
+## 2. Status of the document 01 hypotheses
+- H1 restated. On the ID test set, the FNO reaches mean relative error under 5% on
+  m_z, m_x, c_zz and e (Amendment 1 section 3). Differences from DeepONet and the
+  Gaussian process are measured, not assumed. Phase-invariant distance and fidelity
+  outcomes in documents 01 and 02 are superseded by Amendment 1 section 2.
+- H2 retained as written. It is tested together with R1.
+- H3 retained as written. It holds if any of S1, S2, S3, S4a or S4b shows measurable
+  degradation in accuracy, coverage or efficiency. R2 gives the directional
+  predictions.
+- H4 superseded. The 90% sensitivity objective and persistence rule become a secondary
+  descriptive comparator (Amendment 1 section 6). "The signals contain information
+  about failures" is evaluated through R3 and R4: a signal is informative if the
+  cluster-bootstrap 95% interval of its AUROC excludes 0.5.
+- H5 retained and restated. It is measured by the certified-to-oracle horizon ratio and
+  by the fraction of trajectories whose certified stop falls at or before the oracle
+  horizon. The three-point persistence rule is dropped. A negative result is reported.
+
+## 3. Primary outcomes
+Any primary outcome or metric in documents 01 to 04 based on state distance or
+fidelity is superseded by the observable-based outcomes in Amendment 1 sections 2 to 6.
+
+##### K. Amendment 1 lines 40-120
+## 4. Statistical protocol (supersedes 04 where it differs)
+- Model seeds: 10 per configuration: 42, 123, 2026, 31415, 271828, 7, 99, 1729,
+  8191, 65537.
+- Coverage targets: alpha = 0.1 and 0.05 (90% and 95%).
+- Coverage reported with Clopper-Pearson 95% intervals, mean interval width and
+  interval score. With about 500 ID test trajectories per cell, no coverage claim is
+  finer than about 2.6 percentage points at 90%.
+- Calibration and ID-test groups are re-partitioned at least 200 times; the
+  distribution of realized coverage is reported.
+- Interval types: pointwise per time bin and simultaneous (sup-norm band over the
+  trajectory). Mondrian bins by time and phase.
+- Method comparisons: cluster bootstrap over Hamiltonian cells (2000 resamples,
+  seed 20261126) with Holm correction over this pre-specified family:
+  K1 split conformal vs ensemble coverage error, per shift axis (ID, S1-S4);
+  K2 split conformal vs CQR interval width on ID;
+  K3 weighted vs unweighted conformal coverage under S3;
+  K4 AUROC of ensemble spread vs energy-density drift (H4);
+  K5 realized-risk gap under shift, ensemble spread vs energy drift (H3).
+  No other comparison is tested.
+- Conformal finite-sample rule from document 03 is unchanged: k = ceil((n+1)(1-alpha));
+  if k > n the radius is reported as unbounded.
+- Group-level splits (60/15/10/15 with calibration divided 5/5 into conformal and
+  trust-signal parts) are unchanged. Counts are frozen in the Phase 2 manifest.
+- The 90% and 95% descriptive bands in document 04 are kept as descriptive only.
+
+## 5. Shift definitions (adds to 03)
+- S1 time, S2 size, S3 parameter: as in document 03.
+- S4 initial state: S4a random Bloch-product states (as in 03). New S4b: domain-wall
+  states, held out from training, validation and calibration. Neel states stay in the
+  training family as in 02, so no Neel claim is made about shift.
+- Conditional coverage (H5): Mondrian bins by time, size, phase and distance to the
+  critical region: |h_x/J - 1| for the transverse-field chain and |Delta - 1| for the
+  XXZ chain; for the longitudinal-field chain, bins by h_x. These bins lie inside the
+  ID range and test undercoverage near criticality even when marginal coverage holds.
+
+## 6. Trust horizon: conformal risk control (supersedes 04, "Trust signals" and
+## "Threshold selection")
+- Tolerance: epsilon = 0.05 on m_z. Secondary flag: |e error| > 0.01 (kept from 04).
+- Oracle horizon: the last time before the surrogate's m_z error first exceeds epsilon.
+- Label-free signals, computed from saved predictions only: (a) ensemble spread,
+  (b) time-varying interval half-width (Mondrian by time bin), (c) drift of predicted
+  energy density from its known initial value. A constant per-trajectory conformal
+  radius is NOT used as a trust signal because it cannot separate trajectories or times.
+- Stopping rule: for signal score s_g(t) and threshold lambda, stop at
+  tau_g(lambda) = first t with s_g(t) >= lambda. Loss L_g(lambda) = 1 if the true m_z
+  error exceeded epsilon at some t <= tau_g(lambda), else 0. L is monotone in lambda.
+- Conformal risk control: choose the largest lambda with
+  (n/(n+1)) * mean_g L_g(lambda) + 1/(n+1) <= alpha, using the trust-signal
+  calibration groups. Realized risk is then evaluated on ID test and on S1-S4.
+- Utility: certified horizon divided by oracle horizon; AUROC of each signal for
+  predicting error above epsilon.
+- The minimum rule of document 03 stays (at least 30 groups, at least one failure
+  group). If it is not met, results are exploratory and not reported as validated.
+- The sensitivity/specificity threshold grid and persistence rule of document 04 are
+  demoted to a secondary descriptive comparator, with no guarantee claimed.
+- "Certified" is used only for the conformal-risk-control stopping rule, and only under
+  its stated exchangeability assumption. Under shift, results are reported as empirical
+  realized risk against alpha.
+- Thresholds are never relaxed after results are seen.
+
+## 7. Hypotheses
+The five hypotheses in document 01 stay. In addition, the project-report hypotheses and
+falsification conditions apply as follows:
+- H1: conformal coverage lies inside the 95% binomial interval of 1 - alpha in all three
+  families, and at least one ensemble or dropout interval misses nominal by more than
+  3 percentage points. Falsified if conformal misses nominal on iid data, or every
+  heuristic interval is calibrated (then report that).
+- H2: unadjusted split conformal undercovers by more than 5 points at the largest time
+  and size shifts; ensembles undercover more than conformal; weighted conformal
+  restores coverage under S3 but not under S1 or S2.
+- H3: risk is controlled in distribution for all signals; under shift the violation gap
+  is larger for ensemble spread than for energy drift.
+- H4 (exploratory): energy drift beats ensemble spread in AUROC.
+- H5: conditional coverage shows undercoverage concentrated near criticality and at late
+  times even when marginal coverage holds.
+If the numbering in document 01 differs, document 01's numbering governs and this
+list is its content check.
+
+## 8. Cut order if time runs short
+XXZ first, then entanglement entropy, then N = 18.
+
+##### L. doc 01 hypotheses
+
+## 3. Hypotheses
+
+**H1:** Neural operators will achieve useful phase-invariant state prediction accuracy on the in-distribution test population. Performance differences between FNO, DeepONet, and Gaussian Process baselines will be measured rather than assumed.
+
+**H2:** Under the pre-registered trajectory-group exchangeability assumptions and adequate calibration sample size, split conformal prediction will provide a finite-sample marginal coverage procedure for complete in-distribution trajectories. Empirical coverage will be reported with uncertainty; no claim is made that a finite test sample must fall inside a descriptive coverage band.
+
+**H3:** At least one of S1–S4 will produce measurable degradation in prediction accuracy, coverage, or uncertainty efficiency relative to the in-distribution test population. The magnitude and direction of degradation remain empirical questions.
+
+**H4:** The pre-registered label-free trust signals will contain information about reference-label-defined prediction failures. The calibration-set sensitivity objective is at least 90%, subject to the minimum sample-size and positive-group requirements. This is not a guarantee under future or shifted data.
+
+**H5:** The trust rule will identify a persistent untrusted region before or near the retrospective oracle failure horizon on at least some evaluated trajectories. If this is not observed, the negative result will be reported.
+
+## 4. Primary outcomes
+
+1. Phase-invariant state distance and pure-state fidelity.
+2. 90% and 95% simultaneous trajectory-level conformal coverage and trajectory-level radius.
+
+##### M. doc 03 shifts and methods
+### S1 — Longer-time extrapolation
+
+Use held-out in-distribution test trajectories with the same eligible Hamiltonian and initial-state domains.
+
+- Training interval: tau in [0, 5].
+- Shift evaluation interval: tau in (5, 10].
+- The model receives no reference labels from the extended-time evaluation interval during training, validation, calibration, or threshold fitting.
+
+Report prediction error, uncertainty coverage, interval width, and trust-horizon behavior separately for S1.
+
+The S1 extension is not an exchangeable continuation of the ordinary calibration population for purposes of claiming standard split-conformal coverage.
+
+### S2 — Larger-system extrapolation
+
+Evaluate N = 14 and N = 16.
+
+These system sizes are excluded from:
+- Model fitting.
+- Architecture and hyperparameter selection.
+- Conformal calibration.
+- Trust-signal calibration.
+
+Use the benchmark's documented in-distribution parameter and initial-state domains. Report each system size separately.
+
+### S3 — Unseen Hamiltonian parameters
+
+Use the held-out Hamiltonian parameter regions specified in the benchmark specification.
+
+S3 evaluation trajectories must not enter training, validation, calibration, or model selection.
+
+Record the exact parameter values and verify that no evaluation point is present in the in-distribution parameter manifest.
+
+### S4 — Unseen initial states
+
+Use the held-out random Bloch-product initial-state family specified in the benchmark specification.
+
+No S4 trajectory or initial-state realization may enter training, validation, calibration, or model selection.
+
+Record exact initial-state vectors and generation seeds.
+
+## 5. Primary conformal prediction target
+
+The primary target is the phase-invariant state-trajectory prediction error.
+
+For normalized exact and predicted states, define:
+
+d_t = min_phi ||psi(t) - exp(i*phi)*psi_hat(t)||_2
+
+For each complete calibration trajectory g, define its nonconformity score:
+
+s_g = max_t d_(g,t)
+
+The maximum is taken over the pre-registered in-distribution evaluation grid tau in [0, 5].
+
+The split-conformal quantile is estimated separately for nominal coverage levels 90% and 95%, using only the conformal calibration subset.
+
+The resulting trajectory-level radius defines a phase-invariant error ball around the predicted trajectory. Its intended coverage event is simultaneous coverage of the entire evaluated trajectory, not independent pointwise coverage at each time.
+
+The finite-sample quantile must use the standard conservative order-statistic convention, with the finite calibration sample count recorded. If the requested quantile is not estimable at the available sample size, report that limitation rather than silently substituting another method.
+
+This trajectory-level score is the primary conformal baseline. Alternative scores and methods, including CQR and group-conditional methods, must be documented as separate experiments.
+
+## 6. Conformal method comparisons
+
+The planned comparison includes:
+
+1. Split conformal prediction as the primary baseline.
+2. Conformalized quantile regression (CQR).
+3. Mondrian or group-conditional conformal prediction.
+4. Weighted conformal prediction as a shift-aware experimental method.
+5. Adaptive conformal prediction as an online or sequential experimental method.
+
+For every method, record:
+- Prediction target and nonconformity score.
+- Calibration population and sample count.
+- Nominal coverage.
+- Quantile or interval construction.
+- Exchangeability, weighting, or sequential assumptions.
+- Whether labels are required at inference time.
+- Limitations under each shift.
+
+Ordinary split-conformal guarantees apply only under the stated exchangeability assumptions. No automatic nominal coverage guarantee is claimed for S1–S4.
+
+Weighted conformal requires defensible weighting assumptions and an appropriate density-ratio model where applicable.
+
+Adaptive conformal results must be reported with their exact sequential assumptions. They must not be described as automatically distribution-free under arbitrary distribution shift.
+
+## 7. Trust-signal calibration and inference
+
+Candidate inference-time signals:
+
+
+##### N. Amendment 5 sections 1, 2, 7
+# Preregistration Amendment 5 (Phase 4: uncertainty on exchangeable data)
+
+Date: 2026-11-28
+Status: written before any coverage, width or interval score was computed on the real `ccal`/`test` data. It changes no threshold, tolerance or hypothesis of Amendments 1 to 4d; it fixes how Phase 4 evaluates them. Where it conflicts with `claude/phase4_execution_plan.md` or its addendum 01, this amendment governs.
+Governing documents: 01 to 04, Amendments 1, 1b, 2, 3, 4 to 4d. Amendment 1 governs conflicts; Amendment 3 governs point-metric definitions.
+
+## 0. What had and had not been seen
+Seen before this amendment: Phase 3 point accuracy and its dry-run conformal interface check on the pilot (n = 20 + 20 per family, coverage 0.95/0.65/0.70 TFIM/LFIM/XXZ at alpha 0.1); the `ccal`/`test` label metadata (ids, cells, parameters, initial-state kind, N), used for the exchangeability check; the pilot re-partition code test (`results/phase4/tables/pilot_repartition.csv`, 200 re-partitions x 10 seeds, no non-trivial row beyond 5 pp of target) and the heuristic-interval smoke test on the pilot.
+Not seen: any residual, coverage, width or score on `ccal` or `test`.
+
+## 1. Hypothesis labels
+Phase 4 resolves **R1** (conformal vs heuristic interval coverage on ID data), tested together with document 01's **H2**, as fixed in Amendment 1b section 2. Document 01's H1 (FNO accuracy under 5%) is not resolved here; its verdict is written in Phase 7 from `tables/accuracy_bar_decision.csv`. The "H1" wording in Amendment 1 section 7 is the report's hypothesis now called R1.
+
+## 2. Data and sets (guard)
+Phase 4 reads only `ccal` and `test` (labels and predictions, tau in [0, 5], 101 points), `val` (only for the time-scale sigma(t) of method MC-sim) and the pilot subsets `ccal`, `val`, `test` (code tests only). It never reads `tcal`, `train`, S2, S2N18, S3, S4a, S4b, the pilot `tcal`/`train`/shift subsets, or any label beyond tau = 5. Access goes through `src/uncertainty/p4data.py`; `test_p4_guard.py` enforces this. FNO predictions use the window pass (tau <= 5), so the tau = 5 splice does not enter.
+Nothing is retrained. No Phase 3 model is recalibrated or modified.
+
+## 3. Calibration and test design
+- **Canonical split:** `ccal` (240 trajectories) calibrates; `test` (720) evaluates.
+- **Re-partitions:** pool = `ccal` + `test` (960 per family); 200 random partitions into 240 calibration and 720 test trajectories, seeded by `SeedSequence(20261126, spawn_key=(4, family_id, 0, r))`, r = 0..199, family_id tfim 0, lfim 1, xxz 2. The partition is by trajectory: the exchangeability check found that every `ccal` trajectory lies in a Hamiltonian cell that `test` also contains (cells shared 40/40, 93/100, 91/100 for ccal/test), so a cell-level split would not reproduce the real design. Pilot code tests use slot 1 in the spawn key.
+- **Predictors:** each of the 10 FNO-P seeds (indices 0 to 9) is a replicate; CQR uses the FNO-Q heads of the same index. Reported: mean, SD and worst seed over seeds. Exploratory only, never in the verdict: E1 conformal around the 10-seed ensemble mean; E2 conformal around DeepONet.
+
+## 7. Decision rule for R1 / H2
+The preregistered wording (Amendment 1 section 7) is kept: (a) conformal coverage lies inside the 95% binomial interval of 1 - alpha in all three families; (b) at least one ensemble or dropout interval misses nominal by more than 3 percentage points. Falsified if conformal misses nominal on iid data (then check the code first), or if every heuristic interval is calibrated (then report that).
+Because one calibration draw of 240 has a coverage SD of 1.9 pp (1.4 pp at alpha 0.05) and the 720-trajectory binomial half-width is 2.19 pp (1.59 pp), a valid method falls outside the band on a single split about one time in three (document 01, H2: no claim is made that a finite test sample must fall inside a descriptive band). The rule is therefore fixed as follows:
+- **(a)** For each family and each non-trivial observable, the mean simultaneous coverage of SC-sim over the 200 re-partitions and over the 10 seeds must lie inside the binomial band for n = 720 (nominal +/- 2.19 pp at alpha 0.1, +/- 1.59 pp at alpha 0.05), at both alpha levels. A family passes if all its non-trivial observables pass. Also reported, not decisive: the share of the 200 re-partitions whose realised coverage lies inside the band (about 0.67 expected for a valid method), the canonical single-split coverage with its Clopper-Pearson interval, and the distribution of realised coverage against Beta(k, n + 1 - k).
+- **(b)** A heuristic (ensemble, MC-dropout Gaussian, MC-dropout quantile) "misses nominal" in a (family, non-trivial observable, alpha) cell if its pointwise coverage, averaged over seeds and draws, is more than 3 pp from 1 - alpha. (b) holds if at least one such cell exists. The number of missed cells out of all cells, and the same for quantile heads and GP, are reported.
+- **Outcome categories:** supported ((a) and (b)); conformal valid, heuristics calibrated ((a) only, reported as such); conformal misses ((a) fails; falsified, code checked first); partial (any other combination). The result is reported with equal weight whichever way it falls.
+
+
+##### O. Phase 4 code (locked, read only)
+=== p4data.py
+"""Guarded Phase 4 data access (design item G10).
+
+Phase 4 may read only `ccal`, `test`, `val` and `pilot`; for `pilot` only the
+subsets `ccal`, `val`, `test` (never the pilot tcal, train or shift subsets).
+Only the first 101 time points (tau in [0, 5]) and only the FNO window-pass arrays
+are returned (no splice at tau = 5). Everything else raises PermissionError
+before any file is opened. This is the ONLY Phase 4 module allowed to import
+qdata/simulation code.
+"""
+import numpy as np
+
+ALLOWED_SETS = ("ccal", "test", "val", "pilot")
+ALLOWED_PILOT_SUBSETS = ("ccal", "val", "test")
+FORBIDDEN_SETS = ("train", "tcal", "S2", "S2N18", "S3", "S4a", "S4b")
+T5 = 101  # tau in [0, 5], step 0.05
+FAMILIES = ("tfim", "lfim", "xxz")
+VARIANTS = ("fno_p", "fno_d", "fno_q", "don", "gp")
+FNO_D_LEVELS = (0.025, 0.05, 0.95, 0.975)
+FNO_Q_LEVELS = (0.025, 0.05, 0.5, 0.95, 0.975)
+_ROWKEYS = ("ids", "obs", "N", "kind", "cell", "s3_region", "params", "pilot_set")
+
+
+def _check(family, variant, set_name, subset):
+    if set_name not in ALLOWED_SETS:
+        raise PermissionError(f"Phase 4 may not read set {set_name!r}; allowed: {ALLOWED_SETS}")
+    if set_name == "pilot":
+        if subset not in ALLOWED_PILOT_SUBSETS:
+            raise PermissionError(f"pilot subset {subset!r} not allowed; allowed: {ALLOWED_PILOT_SUBSETS}")
+    elif subset is not None:
+        raise PermissionError("subset is only valid for the pilot set")
+    if family not in FAMILIES:
+        raise ValueError(f"unknown family {family!r}")
+    if variant is not None and variant not in VARIANTS:
+        raise ValueError(f"unknown variant {variant!r}")
+
+
+def _rows(full, set_name, subset):
+    if set_name != "pilot":
+        return None
+    m = np.asarray(full["pilot_set"]).astype(str) == subset
+    if not m.any():
+        raise AssertionError(f"pilot subset {subset!r} is empty")
+    return m
+
+
+def load_labels5(family, set_name, subset=None):
+    """Labels cut to tau <= 5. Keys: ids, obs (n,101,4), times, N, kind, cell, s3_region, params."""
+    _check(family, None, set_name, subset)
+    from qdata.pred_loader import load_labels  # lazy: keeps this module importable without the repo
+    full = load_labels(family, set_name)
+    m = _rows(full, set_name, subset)
+    out = {}
+    for k, v in full.items():
+        out[k] = v[m] if (m is not None and k in _ROWKEYS) else v
+    out["obs"] = out["obs"][:, :T5]
+    out["times"] = full["times"][:T5]
+    if out["obs"].shape[1] != T5:
+        raise AssertionError("labels have fewer than 101 time points")
+    return out
+
+
+def load_p4(family, variant, seed, set_name, subset=None):
+    """Validated predictions, window pass only, first 101 points (seed = index 0..9).
+
+    Returns dict: point (n,101,4); optional std (n,101,4), q (n,101,L,4) with levels
+    FNO_D_LEVELS (fno_d) or FNO_Q_LEVELS (fno_q); y (n,101,4) labels; ids.
+    GP std exists for seed 0 only. FNO-Q point = median head.
+    """
+    _check(family, variant, set_name, subset)
+    from qdata.pred_loader import load_labels, load_pred
+    full = load_labels(family, set_name)
+    d = load_pred(family, variant, seed, set_name, labels=full)  # validates ids, grid, provenance
+    m = _rows(full, set_name, subset)
+    out = {"ids": d["ids"], "y": full["obs"][:, :T5].astype(np.float64)}
+    if variant == "fno_p":
+        out["point"] = d["pred_win"].astype(np.float64)
+    elif variant == "fno_d":
+        out["point"] = d["mean_win"].astype(np.float64)
+        out["std"] = d["std_win"].astype(np.float64)
+        out["q"] = d["q_win"].astype(np.float64)
+    elif variant == "fno_q":
+        out["q"] = d["q_win"].astype(np.float64)
+        out["point"] = out["q"][:, :, 2, :]
+    elif variant == "don":
+        out["point"] = d["pred"][:, :T5].astype(np.float64)
+    else:  # gp
+        out["point"] = d["mean"][:, :T5].astype(np.float64)
+        if "std" in d:
+            out["std"] = d["std"][:, :T5].astype(np.float64)
+    for k in list(out):
+        if m is not None:
+            out[k] = out[k][m]
+        if k != "ids" and out[k].shape[1] != T5:
+            raise AssertionError(f"{k} has {out[k].shape[1]} time points, expected {T5}")
+    return out
+
+
+INTERFACE_SETS = ("S3",)
+
+
+def load_interface_points(family, seed, set_name="S3"):
+    """Phase 5 readiness only (step 4.5): FNO-P window-pass POINT predictions of one shift set, no labels, tau <= 5.
+
+    Returns an array (n, 101, 4). The caller may check shapes and finiteness only; no coverage or width from it may
+    enter a Phase 4 table. Any other shift set raises PermissionError.
+    """
+    if set_name not in INTERFACE_SETS:
+        raise PermissionError(f"interface check is limited to {INTERFACE_SETS}, got {set_name!r}")
+    _check(family, "fno_p", "val", None)  # validates family and variant only
+    from qdata.pred_loader import load_pred
+    d = load_pred(family, "fno_p", seed, set_name, check=False)
+    return np.asarray(d["pred_win"])[:, :T5].astype(np.float64)
+=== conformal.py
+"""Conformal bands for one observable (design item G6). Arrays are (n, T), T = 101.
+
+Methods: sc_pw, mc_pw, sc_sim, mc_sim, cqr_pw, cqr_sim.
+  pw  = pointwise: calibration scores pooled over (trajectory, time) pairs
+        (mc_pw: pooled within each Mondrian time bin).
+  sim = simultaneous: one score per trajectory (max over time), so the
+        finite-sample guarantee holds per trajectory.
+Rank rule: threshold = k-th smallest score, k = ceil((n+1)(1-alpha)); +inf if k > n.
+fit_band returns parameters; apply_band is the only way a band is built from them.
+"""
+import numpy as np
+
+METHODS = ("sc_pw", "mc_pw", "sc_sim", "mc_sim", "cqr_pw", "cqr_sim")
+SIGMA_FLOOR = 1e-8  # Amendment 3: RMS below 1e-8 is numerical zero
+
+
+def rank_k(n, alpha):
+    if not 0 < alpha < 1:
+        raise ValueError("alpha must be in (0,1)")
+    return int(np.ceil((n + 1) * (1 - alpha) - 1e-9))
+
+
+def conformal_quantile(scores, alpha):
+    s = np.asarray(scores, dtype=np.float64).ravel()
+    n = s.size
+    k = rank_k(n, alpha)
+    if k > n:
+        return np.inf
+    return float(np.partition(s, k - 1)[k - 1])
+
+
+def time_bins(times, width=1.0, n_bins=5):
+    """Mondrian time bins [0,1),...,[4,5]; the last bin includes tau = 5."""
+    b = np.floor(np.asarray(times) / width + 1e-9).astype(int)
+    return np.minimum(b, n_bins - 1)
+
+
+def sigma_from_val(y_val, yhat_val):
+    """Per-time mean absolute residual on `val` (scale for mc_sim)."""
+    return np.maximum(np.mean(np.abs(y_val - yhat_val), axis=0), SIGMA_FLOOR)
+
+
+def _cqr_scores(y, qlo, qhi):
+    return np.maximum(qlo - y, y - qhi)
+
+
+def fit_band(method, alpha, y, yhat=None, qlo=None, qhi=None, sigma=None, bins=None):
+    """Calibrate on (n, T) arrays. Returns a parameter dict of numpy arrays/strings."""
+    if method not in METHODS:
+        raise ValueError(method)
+    n, T = y.shape
+    p = {"method": np.str_(method), "alpha": np.float64(alpha), "n_cal": np.int64(n),
+         "k": np.int64(rank_k(n if method.endswith("sim") else n * T, alpha))}
+    if method.startswith("cqr"):
+        sc = _cqr_scores(y, qlo, qhi)
+        p["kind"] = np.str_("cqr")
+        p["sigma"] = np.ones(T)
+    else:
+        sc = np.abs(y - yhat)
+        p["kind"] = np.str_("abs")
+        p["sigma"] = np.ones(T)
+    if method == "mc_sim":
+        if sigma is None:
+            raise ValueError("mc_sim needs sigma (per-time scale from val)")
+        sigma = np.maximum(np.asarray(sigma, dtype=np.float64), SIGMA_FLOOR)
+        sc = sc / sigma
+        p["kind"] = np.str_("scaled")
+        p["sigma"] = sigma
+    if method.endswith("sim"):
+        q = conformal_quantile(sc.max(axis=1), alpha)
+        p["q"] = np.full(T, q)
+    elif method == "mc_pw":
+        if bins is None:
+            raise ValueError("mc_pw needs time bins")
+        bins = np.asarray(bins)
+        p["q"] = np.empty(T)
+        for b in np.unique(bins):
+            p["q"][bins == b] = conformal_quantile(sc[:, bins == b], alpha)
+        p["bins"] = bins
+    else:  # sc_pw, cqr_pw
+        p["q"] = np.full(T, conformal_quantile(sc, alpha))
+    return p
+
+
+def apply_band(p, yhat=None, qlo=None, qhi=None):
+    """Band (lo, hi), each (n, T), from stored parameters and a point prediction
+    (abs/scaled kinds) or quantile heads (cqr kind)."""
+    kind = str(p["kind"])
+    q = np.asarray(p["q"])
+    if kind == "cqr":
+        return qlo - q, qhi + q
+    half = q * np.asarray(p["sigma"]) if kind == "scaled" else q
+    return yhat - half, yhat + half
+
+
+def save_params(path, p):
+    np.savez(path, **p)
+
+
+def load_params(path):
+    z = np.load(path)
+    return {k: z[k] for k in z.files}
+=== pipeline.py
+"""Evaluation of all six conformal methods for one observable (reused by steps 4.1 and 4.3)."""
+from . import conformal as C, heuristics as H, metrics as M
+from .p4data import FNO_Q_LEVELS
+
+
+def natural_coverage_key(method):
+    return "cov_sim" if method.endswith("sim") else "cov_pw"
+
+
+def conformal_eval(alpha, y_cal, yh_cal, q_cal, y_te, yh_te, q_te, sigma, bins):
+    """All arrays are for ONE observable: y, yh (n, T); q (n, T, 5) FNO-Q heads at FNO_Q_LEVELS.
+    Returns {method: dict(cov_pw, cov_sim, width, score, k)}."""
+    ql_c, qh_c = H.quantile_interval(q_cal, FNO_Q_LEVELS, alpha)
+    ql_t, qh_t = H.quantile_interval(q_te, FNO_Q_LEVELS, alpha)
+    out = {}
+    for m in C.METHODS:
+        if m.startswith("cqr"):
+            p = C.fit_band(m, alpha, y_cal, qlo=ql_c, qhi=qh_c)
+            lo, hi = C.apply_band(p, qlo=ql_t, qhi=qh_t)
+        else:
+            p = C.fit_band(m, alpha, y_cal, yh_cal, sigma=sigma, bins=bins)
+            lo, hi = C.apply_band(p, yhat=yh_te)
+        out[m] = dict(cov_pw=M.coverage_pointwise(y_te, lo, hi), cov_sim=M.coverage_simultaneous(y_te, lo, hi),
+                      width=M.mean_width(lo, hi), score=M.interval_score(y_te, lo, hi, alpha), k=int(p["k"]))
+    return out
+=== partition.py
+"""Re-partitions of the calibration + test pool (design item G7).
+
+Seeding: SeedSequence(20261126, spawn_key=(4, family_id, slot, r)).
+slot 0 = the real ccal+test pool; slot 1 = the pilot code test.
+family_id follows the Phase 2 order (tfim, lfim, xxz)  [VERIFY against Phase 2 datagen].
+Trajectory-level partition: step 4.1 showed ccal and test share Hamiltonian cells,
+so a cell-level split would not reproduce the real design.
+"""
+import numpy as np
+
+FAMILY_ID = {"tfim": 0, "lfim": 1, "xxz": 2}
+MASTER_SEED = 20261126
+
+
+def partition_rng(family, r, slot=0):
+    return np.random.default_rng(np.random.SeedSequence(MASTER_SEED, spawn_key=(4, FAMILY_ID[family], int(slot), int(r))))
+
+
+def repartition_trajectory(n_pool, n_cal, rng):
+    """Random split of pool indices into (calibration, test) of sizes n_cal, n_pool - n_cal."""
+    perm = rng.permutation(n_pool)
+    return np.sort(perm[:n_cal]), np.sort(perm[n_cal:])
+=== heuristics.py
+"""Heuristic (uncalibrated) intervals (design item G5). No rescaling is ever applied."""
+from statistics import NormalDist
+
+import numpy as np
+
+
+def z_value(alpha):
+    return NormalDist().inv_cdf(1 - alpha / 2)
+
+
+def gaussian_interval(mean, std, alpha):
+    """mean +/- z * std (MC-dropout primary, GP, ensemble)."""
+    z = z_value(alpha)
+    return mean - z * std, mean + z * std
+
+
+def ensemble_draws(preds, n_members=5, B=20, rng=None):
+    """preds: (S, n, T) saved FNO-P seeds. Draw n_members of S without replacement,
+    B times. Returns (mean, std), each (B, n, T), std with ddof=1 over the members;
+    build the interval with gaussian_interval(mean, std, alpha)."""
+    S = preds.shape[0]
+    means, stds = [], []
+    for _ in range(B):
+        idx = rng.choice(S, size=n_members, replace=False)
+        sub = preds[idx]
+        means.append(sub.mean(axis=0))
+        stds.append(sub.std(axis=0, ddof=1))
+    return np.stack(means), np.stack(stds)
+
+
+def quantile_interval(q, levels, alpha):
+    """q: (n, T, L) quantile heads at `levels`. Returns [q_{alpha/2}, q_{1-alpha/2}]."""
+    levels = np.asarray(levels)
+
+    def pick(lv):
+        i = np.where(np.isclose(levels, lv))[0]
+        if i.size != 1:
+            raise ValueError(f"level {lv} not stored; stored levels {levels.tolist()}")
+        return q[:, :, i[0]]
+
+    return pick(alpha / 2), pick(1 - alpha / 2)
+
+##### P. loaders
+"""Production loader for the Phase 2 datasets.
+
+Train/val/ccal/tcal are open. test and all shift sets are sealed: loading them
+needs unseal=True, so nothing touches them by accident during model development.
+"""
+from dataclasses import dataclass, replace
+import numpy as np
+from simulation import load_config
+from simulation.config import ROOT
+from simulation.datagen import PARAM_KEYS
+
+FAMS = ("tfim", "lfim", "xxz")
+OBS = ("m_z", "m_x", "c_zz", "e")
+SEALED = frozenset({"test", "S2", "S2N18", "S3", "S4a", "S4b"})
+_PER = ["traj_id", "index", "N", "params", "theta", "phi", "obs", "cell_id", "init_kind", "s3_region"]
+
+
+@dataclass
+class TrajSet:
+    family: str
+    set_name: str
+    ids: np.ndarray
+    index: np.ndarray
+    N: np.ndarray
+    params: np.ndarray      # (n, 4): J, hx, hz, delta (NaN where unused)
+    theta: np.ndarray       # (n, PAD)
+    phi: np.ndarray
+    obs: np.ndarray         # (n, T, 4): m_z, m_x, c_zz, e
+    times: np.ndarray       # (T,)
+    cell: np.ndarray
+    kind: np.ndarray
+    s3_region: np.ndarray
+    x_param: np.ndarray     # (n, 2) family parameters, zero padded
+    x_init: np.ndarray      # (n, 6) size-agnostic initial-state features
+
+    def window(self, lo, hi):
+        """Keep lo < tau <= hi (e.g. window(5, 10) is the S1 evaluation window)."""
+        sel = (self.times > lo + 1e-9) & (self.times <= hi + 1e-9)
+        return replace(self, obs=self.obs[:, sel], times=self.times[sel])
+
+
+def init_features(theta, phi, N):
+    """Per state: mean Bloch vector (x, y, z) and mean nearest-neighbour product (xx, yy, zz)."""
+    out = np.zeros((len(N), 6))
+    for i, n in enumerate(N):
+        n = int(n); th, ph = theta[i, :n], phi[i, :n]
+        v = np.stack([np.sin(th) * np.cos(ph), np.sin(th) * np.sin(ph), np.cos(th)], -1)
+        out[i, :3] = v.mean(0); out[i, 3:] = (v[:-1] * v[1:]).mean(0)
+    return out
+
+
+def param_features(family, params, cfg):
+    cols = [PARAM_KEYS.index(k) for k in cfg["families"][family]["params"]]
+    p = np.nan_to_num(params[:, cols]); out = np.zeros((len(p), 2)); out[:, :p.shape[1]] = p
+    return out
+
+
+def load_set(family, set_name, *, unseal=False, cfg=None, root=None):
+    if set_name in SEALED and not unseal:
+        raise PermissionError(f"{set_name} is sealed; pass unseal=True only for final evaluation")
+"""Reader for the Phase 3 prediction store (data/predictions). Phase 4 onwards reads predictions only through this module."""
+import numpy as np
+from pathlib import Path
+from simulation.config import ROOT
+FAMILIES = ("tfim", "lfim", "xxz"); VARIANTS = ("fno_p", "fno_d", "fno_q", "don", "gp"); FNO = ("fno_p", "fno_d", "fno_q")
+SETS = ("train", "val", "ccal", "tcal", "test", "S2", "S2N18", "S3", "S4a", "S4b", "pilot"); OBS = ("m_z", "m_x", "c_zz", "e")
+def _root(root): return Path(root) if root else ROOT
+def pred_path(family, variant, seed, set_name, root=None): return _root(root) / f"data/predictions/{family}/{variant}/seed{seed}_{set_name}.npz"
+def load_labels(family, set_name, root=None):
+    z = np.load(_root(root) / f"data/predictions/{family}/labels_{set_name}.npz"); return {k: z[k] for k in z.files}
+def _cat(win, ext): return np.concatenate([win.astype(np.float64), ext[:, win.shape[1]:].astype(np.float64)], 1)
+def point_prediction(variant, d):
+    """(n, T, 4) point prediction. FNO variants: tau<=5 from the window pass, tau>5 from the extended pass (Amendment 4d)."""
+    if variant == "fno_p": return _cat(d["pred_win"], d["pred"])
+    if variant == "fno_d": return _cat(d["mean_win"], d["mean"])
+    if variant == "fno_q": return _cat(d["q_win"][:, :, 2], d["q"][:, :, 2])
+    if variant == "don": return d["pred"].astype(np.float64)
+    return d["mean"].astype(np.float64)
+def quantiles(variant, d):
+    """FNO-D: (n,T,4,4) at levels 0.025,0.05,0.95,0.975. FNO-Q: (n,T,5,4) at 0.025,0.05,0.5,0.95,0.975. Others: None."""
+    return _cat(d["q_win"], d["q"]) if variant in ("fno_d", "fno_q") else None
+def validate(d, labels, variant, seed, set_name):
+    T = 101 if set_name == "train" else 201; n = len(labels["ids"])
+    assert np.array_equal(d["ids"].astype(str), labels["ids"].astype(str)), "ids differ from the label file"
+    assert len(d["tau"]) == T and np.allclose(d["tau"], np.linspace(0, 10, 201)[:T], atol=1e-6), "tau grid differs"
+    assert int(d["n_nonfinite"]) == 0, "file records non-finite values"
+    for k in ("commit", "config_sha256", "ckpt_sha256", "code_tag", "family", "variant", "seed", "set"): assert k in d, f"provenance field {k} missing"
+    assert str(d["variant"]) == variant and int(d["seed"]) == seed and str(d["set"]) == set_name, "file stamp differs from its path"
+    shp = {"fno_p": {"pred": (n, T, 4), "pred_win": (n, 101, 4)}, "don": {"pred": (n, T, 4)}, "gp": {"mean": (n, T, 4)},
+           "fno_d": {"mean": (n, T, 4), "std": (n, T, 4), "q": (n, T, 4, 4), "mean_win": (n, 101, 4), "std_win": (n, 101, 4), "q_win": (n, 101, 4, 4)},
+           "fno_q": {"q": (n, T, 5, 4), "q_win": (n, 101, 5, 4)}}[variant]
+    if variant == "gp" and seed == 0 and set_name != "train": shp["std"] = (n, T, 4)
+    for k, s in shp.items():
+        assert k in d, f"array {k} missing"; assert d[k].shape == s, f"{k} has shape {d[k].shape}, expected {s}"; assert np.isfinite(d[k]).all(), f"{k} not finite"
+    return d
+def load_pred(family, variant, seed, set_name, root=None, check=True, labels=None):
+    z = np.load(pred_path(family, variant, seed, set_name, root)); d = {k: z[k] for k in z.files}
+    if check: validate(d, labels if labels is not None else load_labels(family, set_name, root), variant, seed, set_name)
+    d["point"] = point_prediction(variant, d); return d
+
+##### Q. how Phase 4 stored parameters and intervals
+conformal_don_sc_pw
+conformal_don_sc_sim
+conformal_ens_mean_sc_pw
+conformal_ens_mean_sc_sim
+conformal_fno_p_mc_pw
+conformal_fno_p_mc_sim
+conformal_fno_p_mp_pw
+conformal_fno_p_sc_pw
+conformal_fno_p_sc_sim
+conformal_fno_q_cqr_pw
+conformal_fno_q_cqr_sim
+conformal_partitions.npz
+heuristic_ensemble
+heuristic_gp
+heuristic_mcdrop_gauss
+heuristic_mcdrop_quant
+heuristic_quantile_head
+== conformal_fno_p_sc_sim_a100
+   q (201, 10, 4, 101) float64
+   kind () <U3
+   alpha () float64
+   method () <U6
+   predictor () <U5
+   sigma (0,) float64
+== conformal_fno_p_mc_sim_a100
+   q (201, 10, 4, 101) float64
+   kind () <U6
+   alpha () float64
+   method () <U6
+   predictor () <U5
+   sigma (10, 4, 101) float64
+== conformal_fno_q_cqr_pw_a100
+   q (201, 10, 4, 101) float64
+   kind () <U3
+   alpha () float64
+   method () <U6
+   predictor () <U5
+   sigma (0,) float64
+== heuristic_ensemble_a100
+   lo (20, 720, 101, 4) float32
+   hi (20, 720, 101, 4) float32
+   alpha () float64
+   method () <U8
+   family () <U4
+"""Step 4.3: conformal intervals (Amendment 5, sections 3 and 5).
+
+Pool = ccal (240) + test (720) per family. Partition 0 is the canonical split (ccal calibrates, test evaluates);
+partitions 1..200 are random trajectory-level re-partitions (240 calibration / 720 test).
+Methods per observable and alpha: sc_pw, mc_pw, sc_sim, mc_sim, cqr_pw, cqr_sim (FNO-P / FNO-Q, 10 seeds);
+exploratory (never in a verdict): mp_pw (Mondrian by phase bin), sc_pw/sc_sim around DeepONet and around the
+10-seed ensemble mean. Calibration parameters are saved (not bands) under data/predictions/intervals/<family>/;
+apply_band rebuilds any band from them. Run from the repo root:
+  PYTHONPATH=src python phases/phase4_uncertainty/step43_conformal.py
+"""
+import os
+
+os.environ.setdefault("OMP_NUM_THREADS", "1")
+os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
+import hashlib
+import time
+from multiprocessing import Pool
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+from uncertainty import conformal as C, heuristics as H, metrics as M
+from uncertainty.p4data import FAMILIES, FNO_Q_LEVELS, load_p4
+from uncertainty.partition import partition_rng, repartition_trajectory
+
+OBS = ("m_z", "m_x", "c_zz", "e")
+ALPHAS = (0.1, 0.05)
+SEEDS = tuple(range(10))
+R, N_CAL, N_TEST, T = 200, 240, 720, 101
+PRIMARY = ("sc_pw", "mc_pw", "sc_sim", "mc_sim", "cqr_pw", "cqr_sim")
+EXPLORE = ("sc_pw", "sc_sim")
+TRIVIAL = {("tfim", "e"), ("lfim", "e"), ("xxz", "e"), ("xxz", "m_z")}
+ROOT_I, TAB, LOGD = Path("data/predictions/intervals"), Path("results/phase4/tables"), Path("results/phase4/logs")
+COLS = ["family", "predictor", "observable", "method", "alpha", "seed", "partition", "cov_pw", "cov_sim",
+        "width_norm", "score", "n_covered", "k"]
+JOBS = [("fno_p", m) for m in PRIMARY] + [("fno_p", "mp_pw")] + [("don", m) for m in EXPLORE] + [("ens_mean", m) for m in EXPLORE]
+
+
+def atag(a):
+    return f"a{int(round(a * 1000)):03d}"
+
+
+def label(pr, m):
+    return "fno_q" if m.startswith("cqr") else pr
+
+
+def phase_bin(fam, params):
+    """Amendment 5 section 5: distance to criticality (TFIM |hx-1|, XXZ |delta-1|), LFIM by hx. params = J, hx, hz, delta."""
+    hx, de = params[:, 1], params[:, 3]
+    if fam == "tfim":
+        d, edges = np.abs(hx - 1.0), [0.1, 0.25]
+    elif fam == "xxz":
+        d, edges = np.abs(de - 1.0), [0.1, 0.25]
+    else:
+        d, edges = hx, [0.35, 0.5]
+    if not np.isfinite(d).all():
+        raise AssertionError(f"{fam}: phase-bin variable not finite")
+    return np.digitize(d, edges)
+
+
+def eval_band(y, lo, hi, a, rms):
+    ins = (y >= lo) & (y <= hi)
+    tr = ins.all(axis=1)
+    score = np.mean((hi - lo) + (2 / a) * (np.maximum(lo - y, 0) + np.maximum(y - hi, 0)))
+    return float(ins.mean()), float(tr.mean()), (float(np.mean(hi - lo)) / rms if rms > 1e-8 else np.nan), float(score), int(tr.sum())
+
+
+def fit_apply(m, a, yc, hc, qc, ht, qt, sigma, bins):
+    if m.startswith("cqr"):
+        ql_c, qh_c = H.quantile_interval(qc, FNO_Q_LEVELS, a)
+        ql_t, qh_t = H.quantile_interval(qt, FNO_Q_LEVELS, a)
+        p = C.fit_band(m, a, yc, qlo=ql_c, qhi=qh_c)
+        lo, hi = C.apply_band(p, qlo=ql_t, qhi=qh_t)
+    else:
+        p = C.fit_band(m, a, yc, hc, sigma=sigma, bins=bins)
+        lo, hi = C.apply_band(p, yhat=ht)
+    return p["q"], int(p["k"]), lo, hi
+
+
+def fit_apply_mp(a, yc, hc, binc, ht, bint):
+    sc = np.abs(yc - hc)
+    q = np.array([C.conformal_quantile(sc[binc == b], a) if (binc == b).any() else np.inf for b in range(3)])
+    half = q[bint][:, None]
+    return q, int(C.rank_k(int((binc == 0).sum()) * T, a)), ht - half, ht + half
+
+
+def load_family(fam):
+    def stack(variant, key):
+        out = []
+
+##### R. Phase 4 guard test
+"""Guard test (G10): Phase 4 touches only ccal/test/val/pilot(ccal,val,test), tau <= 5, through p4data."""
+import ast
+from pathlib import Path
+
+import numpy as np
+import pytest
+
+from uncertainty import p4data
+
+ROOT = Path(__file__).resolve().parents[3]
+SCAN = [ROOT / "src" / "uncertainty", ROOT / "phases" / "phase4_uncertainty"]
+FORBIDDEN = set(p4data.FORBIDDEN_SETS)
+
+
+def _py_files():
+    for base in SCAN:
+        for p in base.rglob("*.py"):
+            if "tests" in p.parts or p.name == "p4data.py":
+                continue
+            yield p
+
+
+@pytest.mark.parametrize("s", p4data.FORBIDDEN_SETS)
+def test_forbidden_sets_raise_before_any_io(s):
+    with pytest.raises(PermissionError):
+        p4data.load_labels5("tfim", s)
+    with pytest.raises(PermissionError):
+        p4data.load_p4("tfim", "fno_p", 0, s)
+
+
+@pytest.mark.parametrize("sub", [None, "tcal", "train", "S3", "test_x"])
+def test_pilot_needs_an_allowed_subset(sub):
+    with pytest.raises(PermissionError):
+        p4data.load_labels5("tfim", "pilot", sub)
+    with pytest.raises(PermissionError):
+        p4data.load_p4("tfim", "fno_p", 0, "pilot", sub)
+
+
+def test_subset_only_for_pilot():
+    with pytest.raises(PermissionError):
+        p4data.load_labels5("tfim", "ccal", "ccal")
+
+
+def test_no_forbidden_set_literal_in_phase4_code():
+    bad = []
+    for p in _py_files():
+        for node in ast.walk(ast.parse(p.read_text())):
+            if isinstance(node, ast.Constant) and isinstance(node.value, str) and node.value in FORBIDDEN:
+                bad.append(f"{p.relative_to(ROOT)}:{node.lineno} {node.value!r}")
+    assert not bad, bad
+
+
+def test_only_p4data_imports_data_code():
+    bad = []
+    for p in _py_files():
+        for node in ast.walk(ast.parse(p.read_text())):
+            names = []
+            if isinstance(node, ast.Import):
+                names = [a.name for a in node.names]
+            elif isinstance(node, ast.ImportFrom) and node.module:
+                names = [node.module]
+            for n in names:
+                if n.split(".")[0] in ("qdata", "simulation"):
+                    bad.append(f"{p.relative_to(ROOT)}:{node.lineno} imports {n}")
+    assert not bad, bad
+
+
+_HAVE = (ROOT / "data" / "predictions" / "tfim" / "fno_p" / "seed0_ccal.npz").exists()
+
+
+
+##### S. cell attribute and S3 cells, permissions
+Traceback (most recent call last):
+  File "<stdin>", line 9, in <module>
+  File "/home/raviraja/miniconda3/envs/qdyn_conformal/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 3302, in min
+    return _wrapreduction(a, np.minimum, 'min', axis, None, out,
+  File "/home/raviraja/miniconda3/envs/qdyn_conformal/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 86, in _wrapreduction
+    return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+numpy._core._exceptions._UFuncNoLoopError: ufunc 'minimum' did not contain a loop with signature matching types (dtype('<U4'), dtype('<U4')) -> None
+drwxr-xr-x raviraja src/uncertainty
+drwxr-xr-x raviraja data/predictions/intervals
+dr-xr-xr-x raviraja data/predictions

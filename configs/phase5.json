@@ -1,0 +1,77 @@
+{
+ "phase": 5,
+ "frozen_by": "00_admin/preregistration/15_amendment_6.md",
+ "inherits": "configs/phase4.json",
+ "master_seed": 20261126,
+ "families": ["tfim", "lfim", "xxz"],
+ "family_id": {"tfim": 0, "lfim": 1, "xxz": 2},
+ "observables": ["m_z", "m_x", "c_zz", "e"],
+ "horizon_observable": {"tfim": "m_z", "lfim": "m_z", "xxz": "c_zz"},
+ "trivial_pairs": [["tfim", "e"], ["lfim", "e"], ["xxz", "m_z"], ["xxz", "e"]],
+ "degenerate_rule": {"unestimable_rms_below": 1e-08, "action": "flag_and_exclude_from_verdicts"},
+ "alphas": [0.1, 0.05],
+ "model_seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+ "calibration_set": "ccal",
+ "s1_set": "test",
+ "shift_sets": ["S2", "S2N18", "S3", "S4a", "S4b"],
+ "windows": {
+  "id": {"first_index": 0, "last_index": 100, "n_time": 101, "tau_max": 5.0},
+  "s1": {"first_index": 101, "last_index": 200, "n_time": 100, "tau_lo_exclusive": 5.0, "tau_hi": 10.0},
+  "compound": {"first_index": 101, "last_index": 200, "status": "descriptive_only"},
+  "full": {"n_time": 201, "tau_max": 10.0}
+ },
+ "size_groups": {"S2": [14, 16], "S2N18": [18], "largest_size_shift": 16, "extra": 18},
+ "largest_time_shift": {"primary": "S1_whole_window", "secondary": "last_time_bin_9_10"},
+ "partitions": {
+  "file": "data/predictions/intervals/{family}/conformal_partitions.npz",
+  "n": 201, "canonical_row": 0, "pool_order": ["ccal", "test"], "pool_sizes": [240, 720],
+  "s1_rule": "test_part_of_partition_with_pool_index_ge_240"
+ },
+ "band_extension": {"rule": "repeat_last_element", "applies_to": ["q", "sigma"],
+                    "sensitivity_exploratory": "log_linear_sigma_fit_on_2.5_to_5"},
+ "conformal_methods": ["sc_pw", "mc_pw", "sc_sim", "mc_sim", "cqr_pw", "cqr_sim"],
+ "exploratory_stored": ["don", "ens_mean", "mp_pw"],
+ "stored_file_pattern": "data/predictions/intervals/{family}/conformal_{predictor}_{method}_{atag}.npz",
+ "heuristics": {"rule": "same as configs/phase4.json, rebuilt from saved predictions, no rescaling", "rescaling": false},
+ "ensemble_rng": {"spawn_key": [5, "family_id", 1, "set_index"],
+                  "set_index": {"S1": 0, "S2": 1, "S2N18": 2, "S3": 3, "S4a": 4, "S4b": 5}},
+ "weights": {
+  "classifier": "regularised_logistic", "C": 1.0, "C_sensitivity": [0.1, 1.0, 10.0], "standardise": true,
+  "per_partition": true, "clip_logit": 30.0,
+  "features": {"S3": {"tfim": ["hx"], "lfim": ["hx", "abs_hz"], "xxz": ["delta", "abs_hz"]},
+               "S2": ["N"], "S1": "none_weights_one", "S4a": "not_weighted", "S4b": "not_weighted"},
+  "methods": ["sc_sim", "sc_pw"],
+  "report": ["ess", "share_infinite", "coverage_infinite_as_covered", "coverage_finite_only"],
+  "max_infinite_share_for_restored": 0.05
+ },
+ "aci": {"base": "sc_pw", "gamma_primary": 0.05, "gamma_sensitivity": [0.01, 0.1],
+         "modes": ["cross_sectional", "per_trajectory"], "label_free": false,
+         "report": ["width", "share_infinite", "time_average_miss", "bound"]},
+ "bins": {
+  "time_id": {"width": 1.0, "n_bins": 5}, "time_s1": {"width": 1.0, "first_bin": 5, "n_bins": 5},
+  "size": {"id": [8, 10, 12], "shift": [14, 16, 18]},
+  "phase": {"tfim": {"d": "abs(hx-1)", "edges": [0.1, 0.25]}, "xxz": {"d": "abs(delta-1)", "edges": [0.1, 0.25]},
+            "lfim": {"d": "hx", "edges": [0.35, 0.5]}},
+  "min_trajectories_per_bin": 20
+ },
+ "rules": {
+  "binomial_band_z": 1.96, "undercover_pp": 5.0, "restored_means": "inside_binomial_band_and_infinite_share_le_0.05",
+  "falsified_if": "sc_sim_inside_band_on_every_shift_set_nontrivial_observable_both_alpha",
+  "h3_efficiency": "sc_sim_width_norm_seed_ranges_do_not_overlap_with_ID",
+  "r5_contrasts": [
+   {"id": "C1", "kind": "phase_near_minus_far", "families": ["tfim", "xxz"], "method": "sc_sim", "coverage": "simultaneous", "direction": "negative"},
+   {"id": "C2", "kind": "time_late_minus_early", "families": ["tfim", "lfim", "xxz"], "method": "sc_pw", "coverage": "pointwise", "direction": "negative"}
+  ],
+  "r5_holm_family_size": 5
+ },
+ "comparisons": {
+  "K1_shift": {"axes": ["S1", "S2", "S3", "S4"], "S2_groups": [14, 16], "S4_sets": ["S4a", "S4b"],
+               "stat": "abs_cov_err(sc_pw) - abs_cov_err(ensemble), pointwise, horizon obs, alpha 0.1, mean over families"},
+  "K3": {"axis": "S3", "stat": "abs_cov_err(weighted sc_sim) - abs_cov_err(sc_sim), simultaneous, infinite counted covered"},
+  "bootstrap": {"unit": "hamiltonian_cell", "resamples": 2000, "seed": 20261126, "split": "canonical"},
+  "holm": "applied over K1..K5 in phase 7.2"
+ },
+ "checks": {"regression_tolerance": 1e-12, "placebo_draws": 200},
+ "outputs": {"tables": "results/phase5/tables", "logs": "results/phase5/logs", "figures": "results/phase5/figures",
+             "intervals": "data/predictions/intervals/shift", "locks": "locks/phase5.sha256"}
+}

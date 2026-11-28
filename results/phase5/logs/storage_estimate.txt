@@ -1,0 +1,2 @@
+Phase 4 heuristic files: 0.71 GB for 3 x 720 x 101 points
+scaled to Phase 5 (S1 window + S2, S2N18, S3, S4a, S4b at 201 points): about 5.82 GB
