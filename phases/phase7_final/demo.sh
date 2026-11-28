@@ -9,7 +9,7 @@ cd "$(dirname "$0")/../.."; export PYTHONPATH=src
 T0=$(date +%s); fail=0; WITH_DATA=0; [ "${1:-}" = "--with-data" ] && WITH_DATA=1
 if [ -n "$(git status --porcelain paper results/phase7 2>/dev/null)" ]; then echo "paper/ or results/phase7 has uncommitted changes; demo refuses to overwrite them."; exit 2; fi
 run() { n=$1; shift; if "$@" > "/tmp/demo_$n.log" 2>&1; then echo "  ok   $n"; else echo "  FAIL $n"; tail -6 "/tmp/demo_$n.log"; fail=1; fi; }
-echo "== 1. lock verification"; bash phases/phase7_final/verify_locks.sh | tail -4 || fail=1
+echo "== 1. lock verification"; lk=$(bash phases/phase7_final/verify_locks.sh); [ $? -eq 0 ] || fail=1; echo "$lk" | grep -v "^SUPERSEDED" | tail -12
 echo "== 2. statistics layer"; for s in step72_holm step72_verdicts step72_verdicts_add step72_claims; do run $s python phases/phase7_final/$s.py; done
 echo "== 3. display items"; for s in step73_tables step73_fig2 step73_fig4; do run $s python phases/phase7_final/$s.py; done
 echo "== 4. comparison with the committed files"
