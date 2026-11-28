@@ -1,0 +1,77 @@
+POINTWISE coverage (cov_pw), alpha=0.1, horizon observable, nominal 0.90
+family                             lfim   tfim    xxz
+set   group method                                   
+S1    all   cqr_pw                0.256  0.290  0.495
+            ensemble              0.302  0.358  0.412
+            gp                    0.897  0.989  0.993
+            mc_pw                 0.443  0.370  0.609
+            mcdrop_gauss          0.131  0.247  0.187
+            mcdrop_quant          0.120  0.231  0.171
+            quantile_head         0.043  0.088  0.074
+            quantile_head_sorted  0.043  0.088  0.074
+            sc_pw                 0.333  0.334  0.538
+S2    N14   cqr_pw                0.719  0.558  0.697
+            ensemble              0.849  0.819  0.808
+            gp                    0.915  0.965  0.928
+            mc_pw                 0.706  0.588  0.706
+            mcdrop_gauss          0.399  0.448  0.400
+            mcdrop_quant          0.366  0.410  0.366
+            quantile_head         0.151  0.168  0.076
+            quantile_head_sorted  0.151  0.168  0.076
+            sc_pw                 0.743  0.598  0.706
+      N16   cqr_pw                0.594  0.333  0.505
+            ensemble              0.822  0.817  0.857
+            gp                    0.919  0.990  0.929
+            mc_pw                 0.577  0.349  0.520
+            mcdrop_gauss          0.287  0.311  0.301
+            mcdrop_quant          0.257  0.284  0.274
+            quantile_head         0.093  0.105  0.039
+            quantile_head_sorted  0.093  0.106  0.040
+            sc_pw                 0.608  0.351  0.521
+      all   cqr_pw                0.669  0.468  0.620
+            ensemble              0.838  0.818  0.827
+            gp                    0.917  0.975  0.928
+            mc_pw                 0.655  0.493  0.632
+            mcdrop_gauss          0.354  0.393  0.361
+            mcdrop_quant          0.323  0.360  0.329
+            quantile_head         0.128  0.143  0.061
+            quantile_head_sorted  0.128  0.143  0.062
+            sc_pw                 0.689  0.499  0.632
+S2N18 all   cqr_pw                0.446  0.205  0.375
+            ensemble              0.770  0.776  0.879
+            gp                    0.879  1.000  0.909
+            mc_pw                 0.435  0.228  0.405
+            mcdrop_gauss          0.203  0.249  0.275
+            mcdrop_quant          0.184  0.228  0.251
+            quantile_head         0.069  0.066  0.024
+            quantile_head_sorted  0.070  0.067  0.026
+            sc_pw                 0.460  0.228  0.405
+
+Share of re-partitions inside the binomial band, simultaneous conformal methods
+family                lfim  tfim  xxz
+set   group method                   
+S1    all   cqr_sim  0.000   0.0  0.0
+            mc_sim   0.000   0.0  0.0
+            sc_sim   0.000   0.0  0.0
+S2    N14   cqr_sim  0.000   0.0  0.0
+            mc_sim   0.000   0.0  0.0
+            sc_sim   0.014   0.0  0.0
+      N16   cqr_sim  0.000   0.0  0.0
+            mc_sim   0.000   0.0  0.0
+            sc_sim   0.000   0.0  0.0
+      all   cqr_sim  0.000   0.0  0.0
+            mc_sim   0.000   0.0  0.0
+            sc_sim   0.000   0.0  0.0
+S2N18 all   cqr_sim  0.000   0.0  0.0
+            mc_sim   0.000   0.0  0.0
+            sc_sim   0.000   0.0  0.0
+
+worst-seed SC-sim and seed SD
+            seed_sd               worst_seed_cov_sim              
+family         lfim   tfim    xxz               lfim   tfim    xxz
+set   group                                                       
+S1    all     0.009  0.005  0.036              0.228  0.173  0.389
+S2    N14     0.035  0.070  0.063              0.701  0.341  0.406
+      N16     0.072  0.051  0.048              0.440  0.001  0.031
+      all     0.043  0.059  0.053              0.616  0.207  0.280
+S2N18 all     0.066  0.005  0.015              0.200  0.000  0.000

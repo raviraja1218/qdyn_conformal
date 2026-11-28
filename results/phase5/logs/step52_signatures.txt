@@ -1,0 +1,48 @@
+shift_audit.aci._radius(sorted_scores, alpha_t)
+     k-th smallest calibration score, k = ceil((n + 1)(1 - alpha_t)); inf if k > n, 0 if k < 1.
+shift_audit.aci.aci_bound(alpha1, gamma, T)
+     Bound on |time-averaged miss rate - alpha|: (max(alpha1, 1 - alpha1) + gamma) / (gamma T).
+shift_audit.aci.aci_run(y, yhat, cal_scores, alpha, gamma, mode)
+     y, yhat: (n, T) on consecutive steps. cal_scores: calibration absolute residuals (any shape).
+shift_audit.weighted._fit_logistic(X, t, C)
+shift_audit.weighted.density_ratio_weights(x_cal, x_new, C=1.0, clip=30.0)
+     w(x) = p_new(x) / p_cal(x) from a regularised logistic classifier (new = 1, calibration = 0) on
+shift_audit.weighted.effective_sample_size(w)
+shift_audit.weighted.param_features(family, params)
+     Covariates of the parameter shift (S3). params = J, hx, hz, delta per trajectory.
+shift_audit.weighted.size_features(N)
+     Covariate of the size shift (S2).
+shift_audit.weighted.weighted_quantile(scores, w_cal, w_new, alpha, tol=1e-09)
+     Weighted split-conformal radius for each new point (Tibshirani et al.).
+shift_audit.weighted.weighted_quantile_pooled(scores, w_cal, w_new, alpha)
+     scores (n, T) pooled over (trajectory, time) pairs; each pair carries its trajectory's weight.
+shift_audit.conditional.cell_bootstrap(cells, num, den, stat, n_boot=2000, seed=20261126)
+     Cluster bootstrap over Hamiltonian cells.
+shift_audit.conditional.coverage_by_group(values, groups, n_groups)
+     values (n,) per-trajectory coverage (0/1 or fraction); returns (mean per group, count per group).
+shift_audit.conditional.coverage_by_time_bin(inside, tbins, n_bins)
+     inside (n, T) bool; tbins (T,) bin index per time point; mean over trajectories and times per bin.
+shift_audit.conditional.holm(pvals)
+     Holm step-down adjusted p-values, in the input order.
+shift_audit.conditional.phase_bin(family, params)
+     Amendment 5 section 5 bins: TFIM |hx-1|, XXZ |delta-1| (edges 0.1, 0.25), LFIM by hx (edges 0.35, 0.5).
+shift_audit.apply.atag(alpha)
+shift_audit.apply.band_from_store(Z, part, seed, obs, T, yhat=None, qlo=None, qhi=None)
+     (lo, hi), each (n, T). yhat for abs/scaled kinds, qlo/qhi (interval heads) for cqr.
+shift_audit.apply.extend_last(v, T)
+     Repeat the last element along the last axis out to length T.
+shift_audit.apply.load_store(family, method, alpha, predictor=None, root=PosixPath('data/predictions/intervals'))
+shift_audit.apply.param_path(family, method, alpha, predictor=None, root=PosixPath('data/predictions/intervals'))
+shift_audit.apply.predictor_of(method)
+shift_audit.apply.slice_params(Z, part, seed, obs, T)
+     Parameter dict of one (partition, seed, observable), extended to T time points.
+shift_audit.p5data._check(family, variant, set_name, subset)
+shift_audit.p5data._rows(full, set_name, subset)
+shift_audit.p5data._splice(win, ext)
+shift_audit.p5data._tmax(set_name)
+shift_audit.p5data.load_covariates(family, set_name, subset=None)
+     Covariates only (no observables, no labels): used for density-ratio weights.
+shift_audit.p5data.load_labels_p5(family, set_name, subset=None)
+     Labels; calibration sets and pilot cut to tau <= 5, evaluation sets to tau <= 10.
+shift_audit.p5data.load_p5(family, variant, seed, set_name, subset=None)
+     Validated predictions with labels cut as in load_labels_p5 (seed = index 0..9).
