@@ -1,0 +1,10 @@
+[tfim] built 10 interval sets; rebuild identical: True; non-finite or lo>hi (raw heads exempt): none
+[lfim] built 10 interval sets; rebuild identical: True; non-finite or lo>hi (raw heads exempt): none
+[xxz] built 10 interval sets; rebuild identical: True; non-finite or lo>hi (raw heads exempt): none
+tables regenerate identically from the saved files: True
+cells: 144 (expected 144); NaN in coverage/score columns: 0
+first look, horizon observable, alpha 0.1, mean pointwise / simultaneous coverage over runs:
+  tfim m_z: ensemble 0.895/0.080; gp 0.925/0.574; mcdrop_gauss 0.809/0.339; mcdrop_quant 0.783/0.313; quantile_head 0.627/0.007; quantile_head_sorted 0.627/0.007
+  lfim m_z: ensemble 0.868/0.157; gp 0.876/0.636; mcdrop_gauss 0.692/0.304; mcdrop_quant 0.667/0.265; quantile_head 0.467/0.005; quantile_head_sorted 0.467/0.005
+  xxz c_zz: ensemble 0.818/0.009; gp 0.893/0.236; mcdrop_gauss 0.657/0.222; mcdrop_quant 0.630/0.178; quantile_head 0.381/0.002; quantile_head_sorted 0.382/0.002
+STEP 4.2 CHECKS PASS
