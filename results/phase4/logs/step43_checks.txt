@@ -1,0 +1,29 @@
+[tfim] 147936 rows, 13.3 min; apply_band(saved params) vs in-memory max |diff| = 0.00e+00
+[lfim] 147936 rows, 13.2 min; apply_band(saved params) vs in-memory max |diff| = 0.00e+00
+[xxz] 147936 rows, 13.2 min; apply_band(saved params) vs in-memory max |diff| = 0.00e+00
+rows: 443808 (expected 443808); NaN in coverage/score: 0
+validity check on 480 (family, observable, method, alpha, seed) cells: 480 pass; max mean deviation 0.48 pp; sd ratio range 0.98 to 1.34
+first look, horizon observable, alpha 0.1, mean over seeds. canonical cov_sim / re-partition mean cov_sim | cov_pw:
+  tfim m_z sc_pw: canonical 0.475 / repart 0.495 | pointwise 0.892 / 0.898; width_norm 0.10
+  tfim m_z mc_pw: canonical 0.471 / repart 0.492 | pointwise 0.894 / 0.898; width_norm 0.10
+  tfim m_z sc_sim: canonical 0.890 / repart 0.898 | pointwise 0.989 / 0.990; width_norm 0.26
+  tfim m_z mc_sim: canonical 0.887 / repart 0.898 | pointwise 0.989 / 0.990; width_norm 0.24
+  tfim m_z cqr_pw: canonical 0.486 / repart 0.498 | pointwise 0.895 / 0.898; width_norm 0.08
+  tfim m_z cqr_sim: canonical 0.897 / repart 0.897 | pointwise 0.990 / 0.990; width_norm 0.22
+  lfim m_z sc_pw: canonical 0.571 / repart 0.570 | pointwise 0.903 / 0.900; width_norm 0.25
+  lfim m_z mc_pw: canonical 0.552 / repart 0.557 | pointwise 0.902 / 0.900; width_norm 0.24
+  lfim m_z sc_sim: canonical 0.906 / repart 0.900 | pointwise 0.986 / 0.984; width_norm 0.58
+  lfim m_z mc_sim: canonical 0.923 / repart 0.900 | pointwise 0.988 / 0.984; width_norm 0.50
+  lfim m_z cqr_pw: canonical 0.580 / repart 0.582 | pointwise 0.901 / 0.901; width_norm 0.22
+  lfim m_z cqr_sim: canonical 0.903 / repart 0.901 | pointwise 0.985 / 0.983; width_norm 0.51
+  xxz c_zz sc_pw: canonical 0.432 / repart 0.402 | pointwise 0.915 / 0.900; width_norm 0.29
+  xxz c_zz mc_pw: canonical 0.428 / repart 0.402 | pointwise 0.914 / 0.900; width_norm 0.29
+  xxz c_zz sc_sim: canonical 0.913 / repart 0.900 | pointwise 0.995 / 0.994; width_norm 0.70
+  xxz c_zz mc_sim: canonical 0.918 / repart 0.901 | pointwise 0.995 / 0.994; width_norm 0.69
+  xxz c_zz cqr_pw: canonical 0.442 / repart 0.411 | pointwise 0.917 / 0.900; width_norm 0.26
+  xxz c_zz cqr_sim: canonical 0.924 / repart 0.900 | pointwise 0.996 / 0.994; width_norm 0.65
+sha256 conformal_canonical.csv: ff845c7243103436
+sha256 conformal_repartition_runs.csv.gz: 6cc9b566123410ea
+sha256 conformal_repartition_summary.csv: fa02f2bbb4c0f7a0
+total 13.5 min
+STEP 4.3 CHECKS PASS
