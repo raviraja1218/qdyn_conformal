@@ -1,0 +1,24 @@
+[aci pooled] tfim done
+[aci pooled] lfim done
+[aci pooled] xxz done
+CHECK pooled ccal radius vs stored q[tau=5]: max 0.0 | static coverage vs summary canonical cov_pw: max 0.0
+                    cov_aci  cov_static  share_inf  radius_fin  static_r     gap  bound    ok
+family gamma mode                                                                            
+lfim   0.01  cross   0.8031      0.3356     0.0080      0.1340    0.0221  0.0985   0.91  True
+             traj    0.8478      0.3356     0.1789      0.0599    0.0221  0.1000   0.91  True
+       0.05  cross   0.8804      0.3356     0.3110      0.1471    0.0221  0.0201   0.19  True
+             traj    0.8957      0.3356     0.4065      0.0340    0.0221  0.1000   0.19  True
+       0.10  cross   0.8901      0.3356     0.5900      0.1139    0.0221  0.0111   0.10  True
+             traj    0.8982      0.3356     0.4921      0.0277    0.0221  0.0600   0.10  True
+tfim   0.01  cross   0.7993      0.3310     0.4990      0.0364    0.0104  0.1021   0.91  True
+             traj    0.8350      0.3310     0.3580      0.0205    0.0104  0.1000   0.91  True
+       0.05  cross   0.8795      0.3310     0.6890      0.0351    0.0104  0.0226   0.19  True
+             traj    0.8904      0.3310     0.5132      0.0151    0.0104  0.0900   0.19  True
+       0.10  cross   0.8885      0.3310     0.7320      0.0315    0.0104  0.0128   0.10  True
+             traj    0.8952      0.3310     0.5691      0.0127    0.0104  0.0500   0.10  True
+xxz    0.01  cross   0.8063      0.5601     0.0000      0.0683    0.0344  0.0954   0.91  True
+             traj    0.8446      0.5601     0.0812      0.0518    0.0344  0.1000   0.91  True
+       0.05  cross   0.8816      0.5601     0.0000      0.0827    0.0344  0.0188   0.19  True
+             traj    0.8949      0.5601     0.2183      0.0431    0.0344  0.1000   0.19  True
+       0.10  cross   0.8908      0.5601     0.0050      0.0845    0.0344  0.0094   0.10  True
+             traj    0.8985      0.5601     0.3037      0.0382    0.0344  0.0500   0.10  True

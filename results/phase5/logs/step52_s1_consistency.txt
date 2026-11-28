@@ -1,0 +1,4 @@
+alpha=0.1, SC-pw, S1 (tau 5-10), horizon observable; mean over 10 seeds
+tfim: n_cal=240 k=217 | radius ccal-tau5 0.01525 vs stored q[tau=5] 0.01037 (max |diff| 6.67e-03) | cov(ccal radius) 0.403  cov(stored q, canonical rows) 0.331 | summary cov_pw canonical 0.331  re-partition mean 0.334
+lfim: n_cal=240 k=217 | radius ccal-tau5 0.03831 vs stored q[tau=5] 0.02206 (max |diff| 1.90e-02) | cov(ccal radius) 0.465  cov(stored q, canonical rows) 0.336 | summary cov_pw canonical 0.336  re-partition mean 0.333
+xxz: n_cal=240 k=217 | radius ccal-tau5 0.04372 vs stored q[tau=5] 0.03443 (max |diff| 1.28e-02) | cov(ccal radius) 0.662  cov(stored q, canonical rows) 0.560 | summary cov_pw canonical 0.658  re-partition mean 0.538
