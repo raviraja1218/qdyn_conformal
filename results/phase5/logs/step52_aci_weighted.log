@@ -1,0 +1,60 @@
+/home/raviraja/projects/qdyn_conformal/phases/phase5_shift/step5_aci_weighted.py:59: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  static_radius=float(r0), bound=bnd, gap=float(gap), bound_ok=bool(gap <= bnd + 1e-12)))
+[aci] tfim done
+[aci] lfim done
+[aci] xxz done
+/home/raviraja/projects/qdyn_conformal/phases/phase5_shift/step5_aci_weighted.py:124: RuntimeWarning: Mean of empty slice
+  cov_sim_finite_only=np.nanmean(v[:, 3]), cp_lo=lo, cp_hi=hi, ess=ess, ess_frac=ess / len(wc)))
+                          cov_aci  cov_static  share_inf    gap  bound  bound_ok
+family alpha gamma mode                                                         
+lfim   0.1   0.01  cross    0.810       0.465      0.005  0.092   0.91      True
+                   traj     0.870       0.465      0.089  0.100   0.91      True
+             0.05  cross    0.882       0.465      0.090  0.018   0.19      True
+                   traj     0.908       0.465      0.284  0.100   0.19      True
+             0.10  cross    0.891       0.465      0.329  0.010   0.10      True
+                   traj     0.905       0.465      0.373  0.070   0.10      True
+tfim   0.1   0.01  cross    0.802       0.403      0.539  0.098   0.91      True
+                   traj     0.843       0.403      0.345  0.100   0.91      True
+             0.05  cross    0.880       0.403      0.683  0.022   0.19      True
+                   traj     0.895       0.403      0.447  0.100   0.19      True
+             0.10  cross    0.889       0.403      0.717  0.012   0.10      True
+                   traj     0.898       0.403      0.503  0.060   0.10      True
+xxz    0.1   0.01  cross    0.821       0.662      0.000  0.091   0.91      True
+                   traj     0.867       0.662      0.052  0.100   0.91      True
+             0.05  cross    0.884       0.662      0.003  0.018   0.19      True
+                   traj     0.902       0.662      0.131  0.100   0.19      True
+             0.10  cross    0.892       0.662      0.007  0.009   0.10      True
+                   traj     0.902       0.662      0.207  0.060   0.10      True
+[weighted] tfim done
+[weighted] lfim done
+[weighted] xxz done
+family                   lfim   tfim    xxz
+set   group weighting                      
+S2    N14   unweighted  0.766  0.429  0.520
+            weighted    1.000  1.000  1.000
+      N16   unweighted  0.568  0.060  0.120
+            weighted    1.000  1.000  1.000
+      all   unweighted  0.687  0.281  0.360
+            weighted    1.000  1.000  1.000
+S2N18 all   unweighted  0.331  0.001  0.017
+            weighted    1.000  1.000  1.000
+share infinite bands (C=1, weighted):
+family       lfim  tfim  xxz
+set   group                 
+S2    N14     1.0   1.0  1.0
+      N16     1.0   1.0  1.0
+      all     1.0   1.0  1.0
+S2N18 all     1.0   1.0  1.0
+family   set group   C  n_cal  n_new    ess  ess_frac  w_new_mean  w_new_max  share_clipped
+  tfim    S2   all 1.0    240    500 80.629     0.336    1593.353   3960.115            0.4
+  tfim    S2   N14 1.0    240    300 80.433     0.335      30.895     30.895            1.0
+  tfim    S2   N16 1.0    240    200 85.716     0.357      54.785     54.785            1.0
+  tfim S2N18   all 1.0    240    100 97.294     0.405      82.494     82.494            1.0
+  lfim    S2   all 1.0    240    500 80.629     0.336    1593.353   3960.115            0.4
+  lfim    S2   N14 1.0    240    300 80.433     0.335      30.895     30.895            1.0
+  lfim    S2   N16 1.0    240    200 85.716     0.357      54.785     54.785            1.0
+  lfim S2N18   all 1.0    240    100 97.294     0.405      82.494     82.494            1.0
+   xxz    S2   all 1.0    240    500 80.629     0.336    1593.353   3960.115            0.4
+   xxz    S2   N14 1.0    240    300 80.433     0.335      30.895     30.895            1.0
+   xxz    S2   N16 1.0    240    200 85.716     0.357      54.785     54.785            1.0
+   xxz S2N18   all 1.0    240    100 97.294     0.405      82.494     82.494            1.0

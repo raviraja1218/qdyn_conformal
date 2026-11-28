@@ -1,0 +1,65 @@
+def aci_run(y, yhat, cal_scores, alpha, gamma, mode):
+    """y, yhat: (n, T) on consecutive steps. cal_scores: calibration absolute residuals (any shape).
+    mode 'cross': one alpha_t for all trajectories, err_t = share missing at step t.
+    mode 'traj': one alpha_t per trajectory, err_t = its own miss.
+    Returns dict: alpha_path (A, T), radius (A, T), covered (n, T) with A = 1 or n."""
+    if mode not in ("cross", "traj"):
+        raise ValueError(mode)
+    s = np.sort(np.asarray(cal_scores, dtype=np.float64).ravel())
+    n, T = y.shape
+    res = np.abs(y - yhat)
+    a = np.full(1 if mode == "cross" else n, float(alpha))
+    alpha_path = np.empty((a.size, T))
+    radius = np.empty((a.size, T))
+    covered = np.empty((n, T), dtype=bool)
+    for t in range(T):
+        r = _radius(s, a)
+        cov = res[:, t] <= r
+        alpha_path[:, t] = a
+        radius[:, t] = r
+        covered[:, t] = cov
+        err = (1.0 - cov.mean()) if mode == "cross" else (~cov).astype(np.float64)
+        a = a + gamma * (alpha - err)
+    return {"alpha_path": alpha_path, "radius": radius, "covered": covered, "mode": mode, "gamma": gamma}
+
+------------------------------------------------------------
+def density_ratio_weights(x_cal, x_new, C=1.0, clip=30.0):
+    """w(x) = p_new(x) / p_cal(x) from a regularised logistic classifier (new = 1, calibration = 0) on
+    standardised features. Returns (w_cal, w_new)."""
+    x_cal = np.asarray(x_cal, dtype=np.float64)
+    x_new = np.asarray(x_new, dtype=np.float64)
+    n0, n1 = len(x_cal), len(x_new)
+    pooled = np.vstack([x_cal, x_new])
+    mu = pooled.mean(axis=0)
+    sd = pooled.std(axis=0)
+    sd = np.where(sd > 1e-12, sd, 1.0)
+    X = (pooled - mu) / sd
+    t = np.r_[np.zeros(n0), np.ones(n1)]
+    w = _fit_logistic(X, t, C)
+    z = np.clip(np.hstack([X, np.ones((n0 + n1, 1))]) @ w, -clip, clip)
+    wt = np.exp(z) * (n0 / n1)
+    return wt[:n0], wt[n0:]
+
+------------------------------------------------------------
+def weighted_quantile(scores, w_cal, w_new, alpha, tol=1e-9):
+    """Weighted split-conformal radius for each new point (Tibshirani et al.).
+    scores (n,), w_cal (n,), w_new (m,) -> (m,); inf where the weighted mass cannot reach 1 - alpha.
+    With all weights equal to one this is the k-th smallest score, k = ceil((n + 1)(1 - alpha))."""
+    s = np.asarray(scores, dtype=np.float64).ravel()
+    w = np.asarray(w_cal, dtype=np.float64).ravel()
+    order = np.argsort(s, kind="stable")
+    s, w = s[order], w[order]
+    cw = np.cumsum(w)
+    target = (1.0 - alpha) * (cw[-1] + np.atleast_1d(np.asarray(w_new, dtype=np.float64))) - tol
+    idx = np.searchsorted(cw, target, side="left")
+    out = np.full(idx.shape, np.inf)
+    ok = idx < s.size
+    out[ok] = s[idx[ok]]
+    return out
+
+------------------------------------------------------------
+def size_features(N):
+    """Covariate of the size shift (S2)."""
+    return np.asarray(N, dtype=np.float64).reshape(-1, 1)
+
+------------------------------------------------------------

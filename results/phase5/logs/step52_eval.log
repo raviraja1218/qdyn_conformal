@@ -1,0 +1,21 @@
+[lfim] S1 conformal done 251s
+[tfim] S1 conformal done 252s
+[lfim] S1 heuristics done 258s
+[xxz] S1 conformal done 259s
+[tfim] S1 heuristics done 260s
+[xxz] S1 heuristics done 263s
+[lfim] S2 conformal done 545s
+[lfim] S2 heuristics done 549s
+[tfim] S2 conformal done 550s
+[tfim] S2 heuristics done 553s
+[xxz] S2 conformal done 555s
+[xxz] S2 heuristics done 558s
+[lfim] S2N18 conformal done 576s
+[lfim] S2N18 heuristics done 577s
+[tfim] S2N18 conformal done 579s
+[tfim] S2N18 heuristics done 580s
+[xxz] S2N18 conformal done 584s
+[xxz] S2N18 heuristics done 584s
+lfim: finished in 578s
+tfim: finished in 580s
+xxz: finished in 585s
