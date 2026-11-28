@@ -12,5 +12,7 @@ python $REPO/phases/phase6_horizons/step61b_oracle.py > $W/log_61b.txt 2>&1
 python $REPO/phases/phase6_horizons/step62_signals.py > $W/log_62.txt 2>&1
 python $REPO/phases/phase6_horizons/step63_crc.py > $W/log_63.txt 2>&1
 python $REPO/phases/phase6_horizons/step63_trivial.py > $W/log_63t.txt 2>&1
+python $REPO/phases/phase6_horizons/step64a_auroc.py > $W/log_64a.txt 2>&1
+python $REPO/phases/phase6_horizons/step64b_k5_outcomes.py > $W/log_64b.txt 2>&1
 cd $REPO
 python phases/phase6_horizons/compare_tables.py $REPO/results/phase6/tables $W/results/phase6/tables

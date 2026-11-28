@@ -1,0 +1,71 @@
+status {'tfim': 'exploratory', 'lfim': 'validated', 'xxz': 'validated'}
+exceedance store written
+done tfim
+done lfim
+done xxz
+
+max |binned - exact| AUROC point difference: 0.00047
+
+=== AUROC (seed mean) ===
+view              test_id     S1     S2  S2N18     S3    S4a    S4b
+family signal                                                      
+lfim   drift        0.733  0.596  0.604  0.508  0.667  0.543  0.585
+       halfwidth    0.786  0.500  0.678  0.522  0.735  0.475  0.687
+       spread       0.939  0.675  0.845  0.678  0.867  0.587  0.714
+tfim   drift        0.716  0.534  0.644  0.728  0.813  0.836  0.603
+       halfwidth    0.676  0.500  0.505  0.485  0.665  0.476  0.544
+       spread       0.989  0.591  0.879  0.626  0.913  0.586  0.853
+xxz    drift        0.666  0.524  0.598  0.546  0.690  0.606  0.561
+       halfwidth    0.594  0.500  0.507  0.507  0.597  0.463  0.456
+       spread       0.875  0.529  0.736  0.630  0.821  0.623  0.573
+
+=== informative (95% CI excludes 0.5) ===
+view              test_id  S1  S2  S2N18  S3  S4a  S4b
+family signal                                         
+lfim   drift            1   1   1      0   1    1    1
+       halfwidth        1   0   1      0   1    1    1
+       spread           1   1   1      1   1    1    1
+tfim   drift            1   1   1      1   1    1    1
+       halfwidth        1   0   0      0   1    1    1
+       spread           1   1   1      1   1    1    1
+xxz    drift            1   1   1      1   1    1    1
+       halfwidth        1   0   0      0   1    1    1
+       spread           1   1   1      1   1    1    1
+
+=== K4 = AUROC(drift) - AUROC(spread) ===
+           scope      status    view      k4   ci_lo   ci_hi  p_raw  valid_frac
+            tfim exploratory test_id -0.2731 -0.3603 -0.1430 0.0010         1.0
+            lfim   validated test_id -0.2055 -0.2500 -0.1643 0.0010         1.0
+             xxz   validated test_id -0.2095 -0.2236 -0.1952 0.0010         1.0
+pooled_validated   validated test_id -0.2075 -0.2311 -0.1859 0.0010         1.0
+     pooled_all3       mixed test_id -0.2294 -0.2629 -0.1829 0.0010         1.0
+            tfim exploratory      S1 -0.0570 -0.0776 -0.0350 0.0010         1.0
+            lfim   validated      S1 -0.0796 -0.1003 -0.0574 0.0010         1.0
+             xxz   validated      S1 -0.0047 -0.0246  0.0130 0.5947         1.0
+pooled_validated   validated      S1 -0.0421 -0.0564 -0.0281 0.0010         1.0
+     pooled_all3       mixed      S1 -0.0471 -0.0586 -0.0350 0.0010         1.0
+            tfim exploratory      S2 -0.2347 -0.2814 -0.1722 0.0010         1.0
+            lfim   validated      S2 -0.2409 -0.2698 -0.2086 0.0010         1.0
+             xxz   validated      S2 -0.1379 -0.1526 -0.1235 0.0010         1.0
+pooled_validated   validated      S2 -0.1894 -0.2062 -0.1726 0.0010         1.0
+     pooled_all3       mixed      S2 -0.2045 -0.2229 -0.1803 0.0010         1.0
+            tfim exploratory   S2N18  0.1029  0.0287  0.1710 0.0110         1.0
+            lfim   validated   S2N18 -0.1700 -0.2531 -0.0883 0.0010         1.0
+             xxz   validated   S2N18 -0.0843 -0.1133 -0.0568 0.0010         1.0
+pooled_validated   validated   S2N18 -0.1272 -0.1712 -0.0837 0.0010         1.0
+     pooled_all3       mixed   S2N18 -0.0505 -0.0889 -0.0145 0.0070         1.0
+            tfim exploratory      S3 -0.1001 -0.1299 -0.0766 0.0010         1.0
+            lfim   validated      S3 -0.2001 -0.2225 -0.1776 0.0010         1.0
+             xxz   validated      S3 -0.1311 -0.1485 -0.1151 0.0010         1.0
+pooled_validated   validated      S3 -0.1656 -0.1794 -0.1515 0.0010         1.0
+     pooled_all3       mixed      S3 -0.1438 -0.1580 -0.1319 0.0010         1.0
+            tfim exploratory     S4a  0.2500  0.2205  0.2830 0.0010         1.0
+            lfim   validated     S4a -0.0440 -0.0567 -0.0323 0.0010         1.0
+             xxz   validated     S4a -0.0169 -0.0415  0.0062 0.1789         1.0
+pooled_validated   validated     S4a -0.0304 -0.0445 -0.0168 0.0010         1.0
+     pooled_all3       mixed     S4a  0.0631  0.0494  0.0776 0.0010         1.0
+            tfim exploratory     S4b -0.2500 -0.2764 -0.2146 0.0010         1.0
+            lfim   validated     S4b -0.1298 -0.1504 -0.1101 0.0010         1.0
+             xxz   validated     S4b -0.0114 -0.0279  0.0056 0.2079         1.0
+pooled_validated   validated     S4b -0.0706 -0.0836 -0.0571 0.0010         1.0
+     pooled_all3       mixed     S4b -0.1304 -0.1426 -0.1156 0.0010         1.0
