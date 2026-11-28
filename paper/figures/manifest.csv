@@ -3,4 +3,4 @@ Fig. 1,paper/figures/fig1_pipeline.pdf/.png,schematic; paper/figures/fig1_pipeli
 Fig. 2,paper/figures/fig2_coverage_width.pdf/.png,results/phase4/tables/coverage_by_method.csv,6.79,True,ee0a4a5ddcd5c866
 Fig. 3,paper/figures/fig3_shift_coverage.pdf/.png,results/phase5/tables/fig3_shift_coverage_data.csv (copied unchanged),7.09,True,1afa8a86379d8ca9
 Fig. 4,paper/figures/fig4_risk_horizon_auroc.pdf/.png,"results/phase6/tables/{realized_risk_shift,crc_summary,auroc}.csv",6.78,True,4f38527c634e74fe
-Fig. 5,paper/figures/fig5_conditional_heatmap.pdf/.png,results/phase5/tables/fig5_data.csv (copied unchanged),6.56,True,c0067a21cf32d490
+Fig. 5,paper/figures/fig5_conditional_heatmap.pdf/.png,results/phase5/tables/fig5_data.csv (data copied unchanged; image redrawn by step73_fig5.py to fix a label overlap),6.43,True,1242a1f1634c9840
