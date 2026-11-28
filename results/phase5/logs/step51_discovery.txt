@@ -1,0 +1,522 @@
+##### A. hypothesis, weighted, adaptive, phase-bin wording in preregistration
+00_admin/preregistration/01_research_questions_hypotheses.md:27:**H1:** Neural operators will achieve useful phase-invariant state prediction accuracy on the in-distribution test population. Performance differences between FNO, DeepONet, and Gaussian Process baselines will be measured rather than as
+00_admin/preregistration/01_research_questions_hypotheses.md:29:**H2:** Under the pre-registered trajectory-group exchangeability assumptions and adequate calibration sample size, split conformal prediction will provide a finite-sample marginal coverage procedure for complete in-distribution traject
+00_admin/preregistration/01_research_questions_hypotheses.md:31:**H3:** At least one of S1–S4 will produce measurable degradation in prediction accuracy, coverage, or uncertainty efficiency relative to the in-distribution test population. The magnitude and direction of degradation remain empirical
+00_admin/preregistration/01_research_questions_hypotheses.md:33:**H4:** The pre-registered label-free trust signals will contain information about reference-label-defined prediction failures. The calibration-set sensitivity objective is at least 90%, subject to the minimum sample-size and positive-g
+00_admin/preregistration/01_research_questions_hypotheses.md:35:**H5:** The trust rule will identify a persistent untrusted region before or near the retrospective oracle failure horizon on at least some evaluated trajectories. If this is not observed, the negative result will be reported.
+00_admin/preregistration/03_data_splits_and_distribution_shifts.md:128:3. Mondrian or group-conditional conformal prediction.
+00_admin/preregistration/03_data_splits_and_distribution_shifts.md:129:4. Weighted conformal prediction as a shift-aware experimental method.
+00_admin/preregistration/03_data_splits_and_distribution_shifts.md:130:5. Adaptive conformal prediction as an online or sequential experimental method.
+00_admin/preregistration/03_data_splits_and_distribution_shifts.md:143:Weighted conformal requires defensible weighting assumptions and an appropriate density-ratio model where applicable.
+00_admin/preregistration/03_data_splits_and_distribution_shifts.md:145:Adaptive conformal results must be reported with their exact sequential assumptions. They must not be described as automatically distribution-free under arbitrary distribution shift.
+00_admin/preregistration/04_metrics_thresholds_reproducibility.md:48:For n independent conformal calibration groups, use the conservative split-conformal order statistic k=ceil((n+1)*(1-alpha)). If k>n, the conformal radius is unbounded/infinite at that nominal level; do not substitute the largest f
+00_admin/preregistration/05_amendment_1.md:50:  trajectory). Mondrian bins by time and phase.
+00_admin/preregistration/05_amendment_1.md:52:  seed 20261126) with Holm correction over this pre-specified family:
+00_admin/preregistration/05_amendment_1.md:53:  K1 split conformal vs ensemble coverage error, per shift axis (ID, S1-S4);
+00_admin/preregistration/05_amendment_1.md:54:  K2 split conformal vs CQR interval width on ID;
+00_admin/preregistration/05_amendment_1.md:55:  K3 weighted vs unweighted conformal coverage under S3;
+00_admin/preregistration/05_amendment_1.md:56:  K4 AUROC of ensemble spread vs energy-density drift (H4);
+00_admin/preregistration/05_amendment_1.md:57:  K5 realized-risk gap under shift, ensemble spread vs energy drift (H3).
+00_admin/preregistration/05_amendment_1.md:70:- Conditional coverage (H5): Mondrian bins by time, size, phase and distance to the
+00_admin/preregistration/05_amendment_1.md:71:  critical region: |h_x/J - 1| for the transverse-field chain and |Delta - 1| for the
+00_admin/preregistration/05_amendment_1.md:73:  ID range and test undercoverage near criticality even when marginal coverage holds.
+00_admin/preregistration/05_amendment_1.md:80:  (b) time-varying interval half-width (Mondrian by time bin), (c) drift of predicted
+00_admin/preregistration/05_amendment_1.md:86:- Conformal risk control: choose the largest lambda with
+00_admin/preregistration/05_amendment_1.md:103:- H1: conformal coverage lies inside the 95% binomial interval of 1 - alpha in all three
+00_admin/preregistration/05_amendment_1.md:105:  3 percentage points. Falsified if conformal misses nominal on iid data, or every
+00_admin/preregistration/05_amendment_1.md:107:- H2: unadjusted split conformal undercovers by more than 5 points at the largest time
+00_admin/preregistration/05_amendment_1.md:108:  and size shifts; ensembles undercover more than conformal; weighted conformal
+00_admin/preregistration/05_amendment_1.md:110:- H3: risk is controlled in distribution for all signals; under shift the violation gap
+00_admin/preregistration/05_amendment_1.md:112:- H4 (exploratory): energy drift beats ensemble spread in AUROC.
+00_admin/preregistration/05_amendment_1.md:113:- H5: conditional coverage shows undercoverage concentrated near criticality and at late
+00_admin/preregistration/06_amendment_1b.md:9:Document 01 has hypotheses H1-H5. The project report has a different set of five
+00_admin/preregistration/06_amendment_1b.md:10:hypotheses, which Amendment 1 sections 4, 6 and 7 also called H1-H5. To remove the
+00_admin/preregistration/06_amendment_1b.md:12:- Document 01 keeps the labels H1-H5.
+00_admin/preregistration/06_amendment_1b.md:19:  R5 conditional coverage near criticality and at late times
+00_admin/preregistration/06_amendment_1b.md:20:- In Amendment 1, comparison K4 tests R4 and K5 tests R3. Where Amendment 1 section 7
+00_admin/preregistration/06_amendment_1b.md:21:  says document 01's numbering governs, this means the labels H1-H5 are document 01's
+00_admin/preregistration/06_amendment_1b.md:25:- H1 restated. On the ID test set, the FNO reaches mean relative error under 5% on
+00_admin/preregistration/06_amendment_1b.md:29:- H2 retained as written. It is tested together with R1.
+00_admin/preregistration/06_amendment_1b.md:30:- H3 retained as written. It holds if any of S1, S2, S3, S4a or S4b shows measurable
+00_admin/preregistration/06_amendment_1b.md:33:- H4 superseded. The 90% sensitivity objective and persistence rule become a secondary
+00_admin/preregistration/06_amendment_1b.md:37:- H5 retained and restated. It is measured by the certified-to-oracle horizon ratio and
+00_admin/preregistration/08_amendment_3.md:15:## A1. Definition of "mean relative error" (Amendment 1, Phase 3 accuracy bar; Amendment 1b, H1)
+00_admin/preregistration/14_amendment_5.md:12:Phase 4 resolves **R1** (conformal vs heuristic interval coverage on ID data), tested together with document 01's **H2**, as fixed in Amendment 1b section 2. Document 01's H1 (FNO accuracy under 5%) is not resolved here; its verdict is written in Phase 7
+00_admin/preregistration/14_amendment_5.md:32:SC-pw, MC-pw (Mondrian, five time bins of width 1, [0,1) ... [4,5]), SC-sim (score = max over time of |y - y_hat|), MC-sim (score = max over time of |y - y_hat| / sigma(t), sigma(t) = per-time mean absolute residual of the same seed on `val`, floor 1e-8)
+00_admin/preregistration/14_amendment_5.md:33:**Exploratory, never in a verdict:** MP-pw, Mondrian by phase bin (Amendment 1 section 5): distance to criticality d = |hx - 1| (TFIM), |delta - 1| (XXZ) with bins [0, 0.1), [0.1, 0.25), [0.25, inf); LFIM by hx with bins [0.2, 0.35), [0.35, 0.5), [0.5, 0
+00_admin/preregistration/14_amendment_5.md:43:## 7. Decision rule for R1 / H2
+00_admin/preregistration/14_amendment_5.md:44:The preregistered wording (Amendment 1 section 7) is kept: (a) conformal coverage lies inside the 95% binomial interval of 1 - alpha in all three families; (b) at least one ensemble or dropout interval misses nominal by more than 3 percentage points. Fal
+00_admin/preregistration/14_amendment_5.md:45:Because one calibration draw of 240 has a coverage SD of 1.9 pp (1.4 pp at alpha 0.05) and the 720-trajectory binomial half-width is 2.19 pp (1.59 pp), a valid method falls outside the band on a single split about one time in three (document 01, H2: no c
+00_admin/preregistration/14_amendment_5.md:50:## 8. Comparison family (K1, K2: ID parts)
+00_admin/preregistration/14_amendment_5.md:52:- **K1 (ID part):** |pointwise coverage of SC-pw - (1 - alpha)| minus |pointwise coverage of the ensemble - (1 - alpha)|.
+00_admin/preregistration/14_amendment_5.md:53:- **K2:** mean width of SC-pw minus mean width of CQR-pw, each divided by the RMS of y on `test`.
+00_admin/preregistration/14_amendment_5.md:54:Raw bootstrap p-values and 95% intervals are stored in `results/phase4/tables/k1_k2_id.csv`. Holm correction is applied once over the full family K1 to K5 in Phase 7.2, when the shift-axis parts of K1 and K3 to K5 exist. No other comparison is tested; co
+
+##### B. Amendment 5 (Phase 4 design) headings and K1/K2 pooling
+1:# Preregistration Amendment 5 (Phase 4: uncertainty on exchangeable data)
+7:## 0. What had and had not been seen
+11:## 1. Hypothesis labels
+14:## 2. Data and sets (guard)
+18:## 3. Calibration and test design
+20:- **Re-partitions:** pool = `ccal` + `test` (960 per family); 200 random partitions into 240 calibration and 720 test trajectories, seeded by `SeedSequence(20261126, spawn_key=(4, family_id, 0, r))`, r = 0..199, family_id tfim 0, lfim 1, xxz 2. The partition is by trajectory: the exchangeability 
+23:## 4. Targets and coverage definitions
+26:- **Pointwise coverage:** fraction of (trajectory, time) cells inside; cluster bootstrap over trajectories for its interval.
+30:## 5. Conformal methods
+32:SC-pw, MC-pw (Mondrian, five time bins of width 1, [0,1) ... [4,5]), SC-sim (score = max over time of |y - y_hat|), MC-sim (score = max over time of |y - y_hat| / sigma(t), sigma(t) = per-time mean absolute residual of the same seed on `val`, floor 1e-8), CQR-pw, CQR-sim (heads at levels 0.05/0.9
+36:## 6. Heuristic intervals (no rescaling, no repair)
+43:## 7. Decision rule for R1 / H2
+50:## 8. Comparison family (K1, K2: ID parts)
+51:Cluster bootstrap over Hamiltonian cells of `test` (2000 resamples, seed 20261126), canonical split only (not the re-partitions). One statistic per comparison, pooled over families by averaging the per-family statistic on the horizon observable at alpha 0.1; alpha 0.05 and per-family values are d
+52:- **K1 (ID part):** |pointwise coverage of SC-pw - (1 - alpha)| minus |pointwise coverage of the ensemble - (1 - alpha)|.
+53:- **K2:** mean width of SC-pw minus mean width of CQR-pw, each divided by the RMS of y on `test`.
+54:Raw bootstrap p-values and 95% intervals are stored in `results/phase4/tables/k1_k2_id.csv`. Holm correction is applied once over the full family K1 to K5 in Phase 7.2, when the shift-axis parts of K1 and K3 to K5 exist. No other comparison is tested; conformal versus the other heuristics, and FN
+56:## 9. Reporting rules
+57:Coverage with Clopper-Pearson (simultaneous) or cluster bootstrap (pointwise); mean width, and width divided by RMS of y on `test`; Winkler interval score; coverage against tau (time bins) and by initial-state kind (informational); every seed and every observable shown, trivial pairs flagged, no 
+60:## 10. Not done in Phase 4
+
+##### C. src/uncertainty definitions
+total 32
+-r--r--r-- 1 raviraja raviraja 3597 Nov 28  2026 conformal.py
+-r--r--r-- 1 raviraja raviraja 1380 Nov 28  2026 heuristics.py
+-r--r--r-- 1 raviraja raviraja   83 Nov 28  2026 __init__.py
+-r--r--r-- 1 raviraja raviraja 1807 Nov 28  2026 metrics.py
+-r--r--r-- 1 raviraja raviraja 4933 Nov 28 04:37 p4data.py
+-r--r--r-- 1 raviraja raviraja  922 Nov 28  2026 partition.py
+-r--r--r-- 1 raviraja raviraja 1226 Nov 28  2026 pipeline.py
+src/uncertainty/conformal.py:17:def rank_k(n, alpha):
+src/uncertainty/conformal.py:23:def conformal_quantile(scores, alpha):
+src/uncertainty/conformal.py:32:def time_bins(times, width=1.0, n_bins=5):
+src/uncertainty/conformal.py:38:def sigma_from_val(y_val, yhat_val):
+src/uncertainty/conformal.py:43:def _cqr_scores(y, qlo, qhi):
+src/uncertainty/conformal.py:47:def fit_band(method, alpha, y, yhat=None, qlo=None, qhi=None, sigma=None, bins=None):
+src/uncertainty/conformal.py:85:def apply_band(p, yhat=None, qlo=None, qhi=None):
+src/uncertainty/conformal.py:96:def save_params(path, p):
+src/uncertainty/conformal.py:100:def load_params(path):
+src/uncertainty/heuristics.py:7:def z_value(alpha):
+src/uncertainty/heuristics.py:11:def gaussian_interval(mean, std, alpha):
+src/uncertainty/heuristics.py:17:def ensemble_draws(preds, n_members=5, B=20, rng=None):
+src/uncertainty/heuristics.py:31:def quantile_interval(q, levels, alpha):
+src/uncertainty/metrics.py:6:def inside(y, lo, hi):
+src/uncertainty/metrics.py:10:def coverage_pointwise(y, lo, hi):
+src/uncertainty/metrics.py:15:def covered_trajectories(y, lo, hi):
+src/uncertainty/metrics.py:20:def coverage_simultaneous(y, lo, hi):
+src/uncertainty/metrics.py:24:def mean_width(lo, hi):
+src/uncertainty/metrics.py:28:def interval_score(y, lo, hi, alpha):
+src/uncertainty/metrics.py:33:def clopper_pearson(k, n, conf=0.95):
+src/uncertainty/metrics.py:40:def binomial_band(nominal, n, z=1.96):
+src/uncertainty/metrics.py:46:def crossed_fraction(lo, hi):
+src/uncertainty/metrics.py:51:def mean_width_valid(lo, hi):
+src/uncertainty/metrics.py:57:def rearrange(lo, hi):
+src/uncertainty/p4data.py:23:def _check(family, variant, set_name, subset):
+src/uncertainty/p4data.py:37:def _rows(full, set_name, subset):
+src/uncertainty/p4data.py:46:def load_labels5(family, set_name, subset=None):
+src/uncertainty/p4data.py:62:def load_p4(family, variant, seed, set_name, subset=None):
+src/uncertainty/p4data.py:101:def load_interface_points(family, seed, set_name="S3"):
+src/uncertainty/partition.py:15:def partition_rng(family, r, slot=0):
+src/uncertainty/partition.py:19:def repartition_trajectory(n_pool, n_cal, rng):
+src/uncertainty/pipeline.py:6:def natural_coverage_key(method):
+src/uncertainty/pipeline.py:10:def conformal_eval(alpha, y_cal, yh_cal, q_cal, y_te, yh_te, q_te, sigma, bins):
+
+##### D. apply_band and loader signatures
+src/uncertainty/conformal.py:85:def apply_band(p, yhat=None, qlo=None, qhi=None):
+src/uncertainty/conformal.py-86-    """Band (lo, hi), each (n, T), from stored parameters and a point prediction
+src/uncertainty/conformal.py-87-    (abs/scaled kinds) or quantile heads (cqr kind)."""
+src/uncertainty/conformal.py-88-    kind = str(p["kind"])
+src/uncertainty/conformal.py-89-    q = np.asarray(p["q"])
+src/uncertainty/conformal.py-90-    if kind == "cqr":
+src/uncertainty/conformal.py-91-        return qlo - q, qhi + q
+src/uncertainty/conformal.py-92-    half = q * np.asarray(p["sigma"]) if kind == "scaled" else q
+src/uncertainty/conformal.py-93-    return yhat - half, yhat + half
+src/uncertainty/conformal.py-94-
+src/uncertainty/conformal.py-95-
+src/uncertainty/conformal.py-96-def save_params(path, p):
+src/uncertainty/conformal.py-97-    np.savez(path, **p)
+src/qdata/pred_loader.py:7:def _root(root): return Path(root) if root else ROOT
+src/qdata/pred_loader.py:8:def pred_path(family, variant, seed, set_name, root=None): return _root(root) / f"data/predictions/{family}/{variant}/seed{seed}_{set_name}.npz"
+src/qdata/pred_loader.py:9:def load_labels(family, set_name, root=None):
+src/qdata/pred_loader.py:11:def _cat(win, ext): return np.concatenate([win.astype(np.float64), ext[:, win.shape[1]:].astype(np.float64)], 1)
+src/qdata/pred_loader.py:12:def point_prediction(variant, d):
+src/qdata/pred_loader.py:19:def quantiles(variant, d):
+src/qdata/pred_loader.py:22:def validate(d, labels, variant, seed, set_name):
+src/qdata/pred_loader.py:36:def load_pred(family, variant, seed, set_name, root=None, check=True, labels=None):
+src/qdata/loader.py:19:class TrajSet:
+src/qdata/loader.py:42:def init_features(theta, phi, N):
+src/qdata/loader.py:52:def param_features(family, params, cfg):
+src/qdata/loader.py:58:def load_set(family, set_name, *, unseal=False, cfg=None, root=None):
+src/qeval/metrics.py:9:def pooled_relerr(yhat, y):
+src/qeval/metrics.py:16:def rmse(yhat, y):
+src/qeval/metrics.py:20:def persistence(y):
+src/qeval/metrics.py:25:def clopper_pearson(k, n, conf=0.95):
+src/qeval/metrics.py:32:def conformal_k(n, alpha):
+src/qeval/metrics.py:36:def conformal_quantile(scores, alpha):
+src/qeval/metrics.py:42:def crc_select(loss, alpha, B=1.0):
+src/qeval/metrics.py:50:def horizon_signal(sigma):
+src/qeval/metrics.py:55:def certified_horizon(cm, times, lam):
+src/qeval/metrics.py:61:def failure_time(err, times, eps):
+src/qeval/metrics.py:67:def horizon_loss(cm, times, t_fail, grid):
+step41_exchangeability.py
+step41_pilot_test.py
+step42_heuristics.py
+step43_conformal.py
+step44_statistics.py
+step45_figures.py
+step45_interface_check.py
+step45_report.py
+table_hashes.py
+tests
+
+##### E. phase4 config and data-access module
+{
+ "phase": 4,
+ "frozen_by": "00_admin/preregistration/14_amendment_5.md",
+ "master_seed": 20261126,
+ "families": [
+  "tfim",
+  "lfim",
+  "xxz"
+ ],
+ "family_id": {
+  "tfim": 0,
+  "lfim": 1,
+  "xxz": 2
+ },
+ "observables": [
+  "m_z",
+  "m_x",
+  "c_zz",
+  "e"
+ ],
+ "horizon_observable": {
+  "tfim": "m_z",
+  "lfim": "m_z",
+  "xxz": "c_zz"
+ },
+ "trivial_pairs": [
+  [
+   "tfim",
+   "e"
+  ],
+  [
+   "lfim",
+   "e"
+  ],
+  [
+   "xxz",
+   "m_z"
+  ],
+  [
+   "xxz",
+   "e"
+  ]
+ ],
+ "alphas": [
+  0.1,
+  0.05
+ ],
+ "rank_k_at_n240": {
+  "0.1": 217,
+  "0.05": 229
+ },
+ "window": {
+  "n_time": 101,
+  "tau_max": 5.0,
+  "step": 0.05
+ },
+ "allowed_sets": [
+  "ccal",
+  "test",
+  "val",
+  "pilot"
+ ],
+ "allowed_pilot_subsets": [
+  "ccal",
+  "val",
+  "test"
+ ],
+ "calibration_set": "ccal",
+ "evaluation_set": "test",
+ "scale_set": "val",
+ "model_seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "point_predictor": "fno_p",
+ "cqr_predictor": "fno_q",
+ "exploratory_predictors": [
+  "ensemble_mean_of_10_fno_p",
+  "don"
+ ],
+ "repartition": {
+  "n_partitions": 200,
+  "unit": "trajectory",
+  "pool": [
+   "ccal",
+   "test"
+  ],
+  "n_cal": 240,
+  "n_test": 720,
+  "spawn_key": [
+   4,
+   "family_id",
+   0,
+   "r"
+  ],
+  "pilot_slot": 1
+ },
+ "conformal_methods": [
+  "sc_pw",
+  "mc_pw",
+  "sc_sim",
+  "mc_sim",
+  "cqr_pw",
+  "cqr_sim"
+ ],
+ "mondrian_time_bins": {
+  "width": 1.0,
+  "n_bins": 5
+ },
+ "sigma_floor": 1e-08,
+ "cqr_levels": {
+  "0.1": [
+   0.05,
+   0.95
+  ],
+  "0.05": [
+   0.025,
+   0.975
+  ]
+ },
+ "exploratory_methods": {
+  "mp_pw": {
+   "bins": {
+    "tfim": {
+     "d": "abs(hx-1)",
+     "edges": [
+      0.0,
+      0.1,
+      0.25,
+      1000000000.0
+     ]
+    },
+    "xxz": {
+     "d": "abs(delta-1)",
+     "edges": [
+      0.0,
+      0.1,
+      0.25,
+      1000000000.0
+     ]
+    },
+    "lfim": {
+     "d": "hx",
+     "edges": [
+      0.2,
+      0.35,
+      0.5,
+      0.65
+     ]
+    }
+   }
+  }
+ },
+ "heuristics": {
+  "ensemble": {
+   "n_members": 5,
+   "n_draws": 20,
+   "std_ddof": 1,
+   "replace": false
+  },
+  "mc_dropout": {
+   "passes": 30,
+   "gaussian": true,
+   "quantile_levels": [
+    0.025,
+    0.05,
+    0.95,
+    0.975
+   ]
+  },
+  "quantile_head": {
+   "levels": [
+    0.025,
+    0.05,
+    0.5,
+    0.95,
+    0.975
+   ],
+   "crossed": "keep_raw_report_fraction",
+   "sensitivity": "sorted"
+  },
+  "gp": {
+   "seed": 0,
+   "gaussian": true
+  },
+  "rescaling": false
+ },
+ "decision_rule": {
+  "band": "binomial_95_n720",
+  "mean_over": [
+   "partitions",
+   "seeds"
+  ],
+  "primary_method": "sc_sim",
+  "coverage_type_for_a": "simultaneous",
+  "heuristic_miss_pp": 3.0,
+  "also_report": [
+   "share_partitions_in_band",
+   "canonical_split_clopper_pearson",
+   "beta_k_n_plus_1_minus_k"
+  ]
+ },
+ "comparisons": {
+  "K1_id": "abs_cov_err(sc_pw) - abs_cov_err(ensemble), pointwise, horizon obs, alpha 0.1, mean over families",
+  "K2": "width(sc_pw) - width(cqr_pw), normalized by RMS(y on test), horizon obs, alpha 0.1, mean over families",
+  "bootstrap": {
+   "unit": "hamiltonian_cell",
+   "resamples": 2000,
+   "seed": 20261126,
+   "split": "canonical"
+  },
+  "holm": "applied over K1..K5 in phase 7.2"
+ },
+ "pilot_code_test_tolerance_pp": 5.0,
+ "outputs": {
+  "tables": "results/phase4/tables",
+  "logs": "results/phase4/logs",
+  "figures": "results/phase4/figures",
+  "intervals": "data/predictions/intervals",
+  "locks": "locks/phase4.sha256"
+ }
+}
+grep: phases/phase4_uncertainty/p4data.py: No such file or directory
+src/uncertainty/p4data.py:4:subsets `ccal`, `val`, `test` (never the pilot tcal, train or shift subsets).
+src/uncertainty/p4data.py:14:FORBIDDEN_SETS = ("train", "tcal", "S2", "S2N18", "S3", "S4a", "S4b")
+src/uncertainty/p4data.py:98:INTERFACE_SETS = ("S3",)
+src/uncertainty/p4data.py:101:def load_interface_points(family, seed, set_name="S3"):
+src/uncertainty/p4data.py:102:    """Phase 5 readiness only (step 4.5): FNO-P window-pass POINT predictions of one shift set, no labels, tau <= 5.
+src/uncertainty/p4data.py:105:    enter a Phase 4 table. Any other shift set raises PermissionError.
+
+##### F. interval and parameter file layout
+lfim
+tfim
+xxz
+conformal_don_sc_pw_a050.npz
+conformal_don_sc_pw_a100.npz
+conformal_don_sc_sim_a050.npz
+conformal_don_sc_sim_a100.npz
+conformal_ens_mean_sc_pw_a050.npz
+conformal_ens_mean_sc_pw_a100.npz
+conformal_ens_mean_sc_sim_a050.npz
+conformal_ens_mean_sc_sim_a100.npz
+conformal_fno_p_mc_pw_a050.npz
+conformal_fno_p_mc_pw_a100.npz
+conformal_fno_p_mc_sim_a050.npz
+conformal_fno_p_mc_sim_a100.npz
+conformal_fno_p_mp_pw_a050.npz
+conformal_fno_p_mp_pw_a100.npz
+conformal_fno_p_sc_pw_a050.npz
+conformal_fno_p_sc_pw_a100.npz
+conformal_fno_p_sc_sim_a050.npz
+conformal_fno_p_sc_sim_a100.npz
+conformal_fno_q_cqr_pw_a050.npz
+conformal_fno_q_cqr_pw_a100.npz
+data/predictions/intervals/tfim/conformal_fno_p_sc_sim_a100.npz
+data/predictions/intervals/tfim/heuristic_ensemble_a050.npz
+data/predictions/intervals/tfim/conformal_fno_p_mc_sim_a050.npz
+data/predictions/intervals/tfim/conformal_don_sc_pw_a100.npz
+data/predictions/intervals/tfim/conformal_fno_q_cqr_pw_a050.npz
+stat of intervals dir:
+drwxr-xr-x data/predictions/intervals
+drwxr-xr-x data/predictions/intervals/tfim
+
+##### G. Phase 4 tables: headers
+== k1_k2_id
+comparison,scope,family,observable,alpha,n_cells,estimate,ci_lo,ci_hi,p_boot,role
+K1,family,tfim,m_z,0.1,40,0.0026065721475095893,-0.007249328812555808,0.02299015145917129,0.5547226386806596,family value
+K2,family,tfim,m_z,0.1,40,0.021655261516571045,0.020263623749903346,0.023132589072490793,0.0009995002498750624,family value
+== coverage_by_method
+source,family,observable,trivial,method,alpha,n_runs,cov_pw,cov_pw_min,cov_pw_max,cov_pw_ci_lo,cov_pw_ci_hi,cov_sim,cov_sim_min,cov_sim_max,cp_lo,cp_hi,width_norm,score,crossed,repart_cov_pw,repart_cov_sim
+conformal,tfim,m_z,False,sc_pw,0.1,10,0.8924972505879522,0.8856573167541326,0.9017876795520731,0.8815683109300253,0.9028403473361044,0.47541666666666665,0.44583333333333336,0.49166666666666664,0.43799622142823613,0.5122093825500098,0.10096832364797592,0.03520055359331956,,0.8976510244774477,0.4945361111111112
+conformal,tfim,m_x,False,sc_pw,0.1,10,0.8980830588572422,0.8892051711830139,0.9036991203055237,0.8895581345587167,0.9058269737354065,0.20777777777777776,0.16666666666666666,0.2361111111111111,0.17921952556160553,0.23985906583021113,0.008145352825522423,0.0022536551209638,,0.8995027021452145,0.21530138888888883
+== r1_h2_outcome
+part,family,observable,alpha,value,band_lo,band_hi,inside,share_partitions_inside,canonical_cov_sim,canonical_cp_lo,canonical_cp_hi,method,n_missed,n_cells,role
+a,lfim,c_zz,0.05,0.9503493055555555,0.9340802359034787,0.9659197640965212,True,0.6911904761904762,0.9645833333333332,0.9475346508401679,0.9762779573713037,,,,
+a,lfim,c_zz,0.1,0.9008201388888889,0.8780865338205021,0.921913466179498,True,0.6847619047619048,0.9247222222222222,0.9032718598836731,0.9431584827899985,,,,
+== repartition_distribution
+family,observable,trivial,method,alpha,n,mean,sd,q05,q25,q50,q75,q95,share_inside_binomial_band,beta_mean,beta_sd,beta_q05,beta_q25,beta_q50,beta_q75,beta_q95
+lfim,c_zz,False,cqr_sim,0.05,2000,0.9504409722222221,0.015455762099601414,0.9236111111111112,0.9416666666666668,0.9513888888888888,0.9611111111111112,0.9722222222222222,0.701,0.950207468879668,0.013982461707167588,0.9252750922426236,0.9415486225573496,0.9514494572462611,0.9602143118695169,0.9708993581152603
+lfim,c_zz,False,cqr_sim,0.1,2000,0.9006013888888887,0.021245075273569388,0.8625,0.8875,0.9027777777777778,0.9152777777777776,0.9333333333333332,0.6955,0.9004149377593361,0.019249114782607428,0.8669650425394878,0.8880695632311085,0.9015224242130861,0.9139635511376377,0.9300843588913476
+conformal_canonical.csv
+conformal_repartition_runs.csv.gz
+conformal_repartition_summary.csv
+conformal_validity_check.csv
+coverage_by_init_kind.csv
+coverage_by_method.csv
+coverage_by_phase_bin.csv
+coverage_vs_tau.csv
+exchangeability_check.csv
+heuristic_coverage.csv
+heuristic_coverage_runs.csv
+heuristic_interval_manifest.csv
+interval_score.csv
+k1_k2_id.csv
+pilot_heuristics_smoke.csv
+pilot_repartition.csv
+r1_h2_outcome.csv
+repartition_distribution.csv
+supp_table_coverage_width.csv
+width_comparison.csv
+
+##### H. Phase 2 cells and distance-to-critical bins
+audit_cells.csv
+audit_checks.csv
+audit_degenerate_observables.csv
+audit_report.md
+audit_shift_margins.csv
+audit_summary_stats.csv
+audit_tfim_mz_symmetry.csv
+data_format.md
+manifest.csv
+manifest_summary.md
+pilot_validity_report.csv
+pilot_validity_report.md
+rehearsal_accuracy.csv
+rehearsal_conformal.csv
+rehearsal_horizon.csv
+rehearsal_validity.csv
+timing_projection_frozen.md
+timing_projection_main.md
+timing_projection_n18.md
+timing_table_frozen.csv
+timing_table_main.csv
+timing_table_n18.csv
+validation_report.csv
+validation_summary.md
+family,n_cells,min_per_cell,median_per_cell,max_per_cell
+tfim,40,9,19.0,28
+lfim,100,1,7.0,15
+xxz,100,3,7.0,14
+19:| distance-to-critical bins [0,.05,.1,.2,.5] each >= 20 trajectories | 6 / 6 |
+21:| fraction within 0.1 of the critical value >= 15% | 10 / 10 |
+22:| hx bins (4 equal) each >= 20 trajectories | 3 / 3 |
+Traceback (most recent call last):
+  File "<stdin>", line 6, in <module>
+AttributeError: 'TrajSet' object has no attribute 'cell_id'
+
+##### I. shift set sizes and label files
+['created', 'n_prediction_files', 'n_label_files', 'total_bytes', 'files', 'labels']
+checkpoints
+horizons
+intervals
+lfim
+manifest.json
+tfim
+xxz

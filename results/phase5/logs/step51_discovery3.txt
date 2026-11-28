@@ -1,0 +1,25 @@
+<stdin>:15: RuntimeWarning: All-NaN slice encountered
+<stdin>:16: RuntimeWarning: All-NaN slice encountered
+== conformal_partitions.npz
+   cal (201, 240) int64
+   test (201, 720) int64
+== label files
+  keys: ['ids', 'obs', 'times', 'N', 'kind', 'cell', 's3_region', 'params']
+  tfim ccal  n= 240 T=101 cells= 40 cells_not_in_test=0 sample=['hx35', 'hx31'] hx[0.501,1.250] hz[nan,nan] delta[nan,nan]
+  tfim test  n= 720 T=201 cells= 40 cells_not_in_test=0 sample=['hx25', 'hx26'] hx[0.505,1.246] hz[nan,nan] delta[nan,nan]
+  tfim S2    n= 500 T=201 cells= 40 cells_not_in_test=0 sample=['hx23', 'hx23'] hx[0.501,1.249] hz[nan,nan] delta[nan,nan]
+  tfim S3    n= 700 T=201 cells= 14 cells_not_in_test=14 sample=['hx42', 'hx50'] hx[1.250,1.500] hz[nan,nan] delta[nan,nan]
+  tfim S4a   n= 650 T=201 cells= 40 cells_not_in_test=0 sample=['hx32', 'hx21'] hx[0.500,1.245] hz[nan,nan] delta[nan,nan]
+  tfim S4b   n= 650 T=201 cells= 40 cells_not_in_test=0 sample=['hx1', 'hx19'] hx[0.502,1.249] hz[nan,nan] delta[nan,nan]
+  lfim ccal  n= 240 T=101 cells= 93 cells_not_in_test=0 sample=['hx1|hz6', 'hx6|hz1'] hx[0.201,0.647] hz[-0.399,0.398] delta[nan,nan]
+  lfim test  n= 720 T=201 cells=100 cells_not_in_test=0 sample=['hx7|hz8', 'hx6|hz7'] hx[0.200,0.649] hz[-0.400,0.398] delta[nan,nan]
+  lfim S2    n= 500 T=201 cells= 99 cells_not_in_test=0 sample=['hx8|hz1', 'hx9|hz1'] hx[0.200,0.649] hz[-0.399,0.393] delta[nan,nan]
+  lfim S3    n= 700 T=201 cells= 80 cells_not_in_test=80 sample=['hx11|hz7', 'hx9|hz10'] hx[0.200,0.800] hz[-0.500,0.500] delta[nan,nan]
+  lfim S4a   n= 650 T=201 cells=100 cells_not_in_test=0 sample=['hx0|hz8', 'hx2|hz2'] hx[0.200,0.650] hz[-0.399,0.399] delta[nan,nan]
+  lfim S4b   n= 650 T=201 cells=100 cells_not_in_test=0 sample=['hx5|hz1', 'hx5|hz3'] hx[0.200,0.649] hz[-0.399,0.396] delta[nan,nan]
+  xxz ccal  n= 240 T=101 cells= 91 cells_not_in_test=0 sample=['delta2|hz2', 'delta4|hz3'] hx[nan,nan] hz[-0.396,0.393] delta[0.502,1.246]
+  xxz test  n= 720 T=201 cells=100 cells_not_in_test=0 sample=['delta6|hz2', 'delta6|hz2'] hx[nan,nan] hz[-0.397,0.400] delta[0.500,1.250]
+  xxz S2    n= 500 T=201 cells=100 cells_not_in_test=0 sample=['delta3|hz2', 'delta5|hz5'] hx[nan,nan] hz[-0.398,0.398] delta[0.501,1.249]
+  xxz S3    n= 700 T=201 cells= 80 cells_not_in_test=80 sample=['delta10|hz8', 'delta5|hz11'] hx[nan,nan] hz[-0.499,0.499] delta[0.502,1.500]
+  xxz S4a   n= 650 T=201 cells=100 cells_not_in_test=0 sample=['delta6|hz9', 'delta7|hz3'] hx[nan,nan] hz[-0.400,0.396] delta[0.500,1.250]
+  xxz S4b   n= 650 T=201 cells=100 cells_not_in_test=0 sample=['delta7|hz5', 'delta5|hz2'] hx[nan,nan] hz[-0.399,0.399] delta[0.501,1.249]

@@ -1,0 +1,12 @@
+=== Phase 5 entry check 2026-11-28T05:04:01Z ===
+--- git status (must be empty) ---
+?? results/phase5/logs/entry_check.txt
+--- tag ---
+phase4-locked
+--- checksums (silent = OK) ---
+ALL LOCKS OK
+--- data link and disk ---
+data link OK
+/dev/sdd       1007G  158G  799G  17% /
+--- env ---
+3.10.22 2.2.6 1.15.2 2.10.0+cu130

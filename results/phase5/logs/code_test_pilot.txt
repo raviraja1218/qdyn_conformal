@@ -1,0 +1,31 @@
+PASS  tfim: pilot shapes cal (20, 101) test (20, 101)
+PASS  tfim: store-format band equals apply_band
+PASS  tfim: weighted radii shape (20,), no NaN, ESS 18.6
+PASS  tfim: unit weights reproduce the rank rule
+PASS  tfim: ACI cross covered (20, 101), miss rate 0.092
+PASS  tfim: ACI cross gamma 0 equals the fixed SC-pw radius
+PASS  tfim: ACI traj covered (20, 101), miss rate 0.061
+PASS  tfim: ACI traj gamma 0 equals the fixed SC-pw radius
+PASS  tfim: phase bins in 0..2, counts [6, 13, 1]
+PASS  tfim: cell bootstrap on 15 pilot cells, estimate 0.100
+PASS  lfim: pilot shapes cal (20, 101) test (20, 101)
+PASS  lfim: store-format band equals apply_band
+PASS  lfim: weighted radii shape (20,), no NaN, ESS 18.7
+PASS  lfim: unit weights reproduce the rank rule
+PASS  lfim: ACI cross covered (20, 101), miss rate 0.120
+PASS  lfim: ACI cross gamma 0 equals the fixed SC-pw radius
+PASS  lfim: ACI traj covered (20, 101), miss rate 0.082
+PASS  lfim: ACI traj gamma 0 equals the fixed SC-pw radius
+PASS  lfim: phase bins in 0..2, counts [6, 7, 7]
+PASS  lfim: cell bootstrap on 14 pilot cells, estimate -0.150
+PASS  xxz: pilot shapes cal (20, 101) test (20, 101)
+PASS  xxz: store-format band equals apply_band
+PASS  xxz: weighted radii shape (20,), no NaN, ESS 19.1
+PASS  xxz: unit weights reproduce the rank rule
+PASS  xxz: ACI cross covered (20, 101), miss rate 0.106
+PASS  xxz: ACI cross gamma 0 equals the fixed SC-pw radius
+PASS  xxz: ACI traj covered (20, 101), miss rate 0.070
+PASS  xxz: ACI traj gamma 0 equals the fixed SC-pw radius
+PASS  xxz: phase bins in 0..2, counts [7, 5, 8]
+PASS  xxz: cell bootstrap on 19 pilot cells, estimate 0.000
+PILOT CODE TEST PASS
