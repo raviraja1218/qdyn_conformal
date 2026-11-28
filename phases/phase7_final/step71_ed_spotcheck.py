@@ -1,11 +1,12 @@
-import glob, time, sys
+import glob, os, time, sys
+QUICK = os.environ.get("ED_QUICK") == "1"
 import numpy as np, pandas as pd
 from simulation import load_config
 from simulation.datagen import generate_set
 cfg = load_config(); TOL = cfg["tolerances"]["sim_agreement"]
 rows = []
 for fam in ("tfim", "lfim", "xxz"):
-    for s in ("test", "S3", "S2N18"):
+    for s in (("test", "S3") if QUICK else ("test", "S3", "S2N18")):
         fs = sorted(glob.glob(f"data/raw_trajectories/{fam}/{s}/batch_*.npz"))
         if not fs:
             rows.append(dict(family=fam, set=s, index=-1, N=-1, max_abs_diff_raw=np.nan, max_abs_diff_labels=np.nan, status="NO_RAW_FILES")); continue
@@ -26,6 +27,6 @@ for fam in ("tfim", "lfim", "xxz"):
             rows.append(dict(family=fam, set=s, index=int(idx[p]), N=int(N[p]), max_abs_diff_raw=d, max_abs_diff_labels=dl,
                              status="PASS" if d <= TOL else "FAIL", seconds=round(time.time() - t0, 1)))
             print(rows[-1], flush=True)
-R = pd.DataFrame(rows); R.to_csv("results/phase7/tables/ed_spotcheck.csv", index=False)
+R = pd.DataFrame(rows); R.to_csv("/tmp/ed_spotcheck_quick.csv" if QUICK else "results/phase7/tables/ed_spotcheck.csv", index=False)
 print(f"\ntolerance (sim_agreement) = {TOL}; trajectories checked = {len(R)}; status counts:"); print(R.status.value_counts().to_string())
 sys.exit(0 if (R.status == "PASS").all() else 1)
