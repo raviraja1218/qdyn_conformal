@@ -1,0 +1,42 @@
+=== A. git state and tags ===
+?? results/phase7/logs/entry_check.txt
+d094afe 6.5 phase 6 report: lock result
+224cc01 6.5 phase 6 locked (conformal risk control and trust horizons; all tables reproduced identically)
+1b22ed2 6.5a figures, supplement, report generator, final re-run script
+phase1-locked phase2-locked phase3-locked phase4-locked phase5-locked phase6-locked step1.2-locked step1.3-locked step1.4-amend1-locked step1.4-amend1b-locked step1.4-locked step2.1-locked step2.1b-locked step2.2-locked step2.2b-locked step2.2c-locked step2.3-design-frozen step2.3-locked step2.4-locked step3.1-design-frozen step3.1b-design-frozen step3.2-locked step3.3-models-frozen step3.4-design-frozen step3.4-fno-window step3.4-labels-added step3.4-locked step4.1-design-frozen step4.2-locked step4.3-locked step4.4-locked step4.5a-done step5.1-design-frozen step5.2-locked step5.3-locked step5.4-locked step5.5a-done step6.1a-design-frozen step6.1b-locked step6.2-locked step6.3-locked step6.4-locked step6.5a-done 
+
+=== B. every lock ===
+locks/phase1.sha256 (13 files): OK
+locks/phase2.sha256 (98 files): OK
+locks/phase3_amend4d.sha256 (6 files): OK
+locks/phase3_design.sha256 (4 files): OK
+locks/phase3.sha256 (2076 files): OK
+locks/phase4_design.sha256 (3 files): OK
+locks/phase4.sha256 (158 files): OK
+locks/phase5_design.sha256 (13 files): OK
+locks/phase5.sha256 (363 files): OK
+locks/phase6_1b.sha256 (30 files): OK
+locks/phase6_3.sha256 (47 files): OK
+locks/phase6_4.sha256 (38 files): OK
+locks/phase6_design.sha256 (8 files): OK
+locks/phase6.sha256 (151 files): OK
+locks/step1.4_amendment1b.sha256 (1 files): OK
+locks/step1.4_amendment1.sha256 (1 files): OK
+locks/step1.4_preregistration.sha256 (4 files): OK
+locks/superseded_phase3_amend4b.sha256 (3 files): phases/phase3_models/predict_all.py: FAILED
+sha256sum: WARNING: 1 computed checksum did NOT match
+locks/superseded_phase3_amend4c.sha256 (4 files): phases/phase3_models/predict_all.py: FAILED
+sha256sum: WARNING: 1 computed checksum did NOT match
+locks/superseded_phase3_design_amend4.sha256 (3 files): 00_admin/decision_memo/03_phase3_model_design.md: FAILED
+configs/phase3.json: FAILED
+sha256sum: WARNING: 2 computed checksums did NOT match
+
+=== C. test suites ===
+.......................................                                  [100%]
+183 passed in 52.13s
+
+=== D. disk and repo size ===
+/dev/sdd       1007G  165G  792G  18% /
+435M	.
+0	data
+313M	results
