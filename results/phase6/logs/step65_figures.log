@@ -1,0 +1,22 @@
+family signal  median_step_at_splice  median_step_neighbours    ratio
+  tfim spread                0.00254                 0.00022 11.77595
+  tfim  drift                0.00274                 0.00050  5.43622
+  lfim spread                0.00411                 0.00022 18.90157
+  lfim  drift                0.00363                 0.00056  6.47966
+   xxz spread                0.00419                 0.00057  7.33805
+   xxz  drift                0.00510                 0.00083  6.13222
+
+old-convention risk gap (old - new), mean by alpha/signal (validated):
+                       mean     min
+alpha signal                       
+0.05  drift         -0.2298 -0.6817
+      fixed_horizon -0.0090 -0.0256
+      halfwidth     -0.1677 -0.7412
+      spread        -0.2469 -0.7412
+0.10  drift         -0.2036 -0.6609
+      fixed_horizon -0.0045 -0.0121
+      halfwidth     -0.1197 -0.5455
+      spread        -0.2191 -0.7411
+
+files:
+['.gitkeep', 'fig4_risk_horizon_auroc.pdf', 'fig4_risk_horizon_auroc.png', 'fig4_risk_horizon_auroc_data.csv', 'fig4b_trajectories.pdf', 'fig4b_trajectories.png', 'fig4b_trajectories_data.csv', 'figS3_risk_horizon_auroc_alpha005.pdf', 'figS3_risk_horizon_auroc_alpha005.png', 'figS3_risk_horizon_auroc_alpha005_data.csv']
