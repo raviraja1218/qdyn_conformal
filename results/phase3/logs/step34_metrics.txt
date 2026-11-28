@@ -1,0 +1,52 @@
+tfim metrics done
+lfim metrics done
+xxz metrics done
+
+PERSISTENCE CROSS-CHECK vs step 3.1 floors (max abs diff per family): [0.0, 0.0, 0.0]
+
+ACCURACY BAR DECISION (FNO-P, test, tau<=5)
+family observable  fno_p_mean  fno_p_sd  fno_p_worst  ci95_lo  ci95_hi  persistence  trivial  below_5pct
+  tfim        m_z      0.2921    0.0038       0.2985   0.2686   0.3186       1.0041    False       False
+  tfim        m_x      0.3938    0.0094       0.4147   0.3184   0.4870       1.6160    False       False
+  tfim       c_zz      0.7178    0.0109       0.7368   0.6999   0.7379       2.9688    False       False
+  tfim          e      0.0158    0.0035       0.0224   0.0148   0.0169       0.0000     True        True
+  lfim        m_z      0.4738    0.0069       0.4823   0.4339   0.5141       0.9232    False       False
+  lfim        m_x      0.4750    0.0041       0.4824   0.4486   0.5014       1.4853    False       False
+  lfim       c_zz      0.1041    0.0019       0.1078   0.0957   0.1124       0.3299    False       False
+  lfim          e      0.0225    0.0034       0.0308   0.0184   0.0273       0.0000     True        True
+   xxz        m_z      0.0248    0.0077       0.0405   0.0233   0.0263       0.0000     True        True
+   xxz        m_x      0.7478    0.0369       0.7995   0.6557   0.8438       1.2699    False       False
+   xxz       c_zz      0.3139    0.0039       0.3241   0.2959   0.3317       1.2209    False       False
+   xxz          e      0.0250    0.0038       0.0301   0.0221   0.0290       0.0000     True        True
+
+MEAN ERROR tau<=5 on test, all variants (non-trivial pairs)
+variant               don   fno_d   fno_p   fno_q      gp
+family observable                                        
+lfim   c_zz        0.0200  0.1039  0.1041  0.1405  0.0468
+       m_x         0.0568  0.4735  0.4750  0.5031  0.2152
+       m_z         0.0749  0.4729  0.4738  0.4981  0.2890
+tfim   c_zz        0.0592  0.7198  0.7178  0.7394  0.2263
+       m_x         0.0063  0.3777  0.3938  0.4002  0.0009
+       m_z         0.0301  0.2884  0.2921  0.2951  0.1228
+xxz    c_zz        0.0719  0.3115  0.3139  0.3169  0.1661
+       m_x         0.0112  0.7530  0.7478  0.7430  0.0124
+
+S1 (test, tau in (5,10]) FNO-P vs DeepONet vs GP
+variant              don  fno_d  fno_p  fno_q     gp
+family observable                                   
+lfim   c_zz        0.075  0.063  0.063  0.121  0.809
+       e           0.014  0.027  0.023  0.115  0.000
+       m_x         0.390  0.400  0.410  0.456  0.921
+       m_z         0.527  0.610  0.619  0.662  0.778
+tfim   c_zz        0.991  0.919  0.931  0.934  0.980
+       e           0.008  0.023  0.016  0.023  0.000
+       m_x         0.782  0.384  0.383  0.394  0.698
+       m_z         0.315  0.324  0.327  0.333  0.776
+xxz    c_zz        0.313  0.237  0.242  0.244  0.801
+       e           0.012  0.038  0.028  0.022  0.001
+       m_x         1.498  1.578  1.592  1.621  0.781
+       m_z         0.012  0.033  0.026  0.017  0.000
+
+rows in accuracy_by_set: 840 (expect 840) | NaN cells: 20 all trivial/degenerate: True
+pilot sanity, FNO-P tau<=5 mean over observables: {('lfim', 'test'): 0.264, ('lfim', 'train'): 0.279, ('lfim', 'val'): 0.278, ('tfim', 'test'): 0.42, ('tfim', 'train'): 0.33, ('tfim', 'val'): 0.307, ('xxz', 'test'): 0.182, ('xxz', 'train'): 0.277, ('xxz', 'val'): 0.215}
+STEP 3.4 METRICS DONE
