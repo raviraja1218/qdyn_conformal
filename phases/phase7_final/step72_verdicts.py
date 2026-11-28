@@ -10,7 +10,7 @@ def hs(ids):
 P4, P5, P6 = "reports/phase4_completion_report.md", "reports/phase5_completion_report.md", "reports/phase6_completion_report.md"
 acc = pd.read_csv("results/phase3/tables/accuracy_bar_decision.csv"); bad = acc[~acc.below_5pct.astype(bool)]
 assert len(bad) == 4 and len(acc) == 12, (len(bad), len(acc))
-pairs = ", ".join(f"{r.family.upper()} {r.observable} {100*r.fno_p_mean:.1f}%" for r in bad.itertuples())
+pairs = ", ".join(f"{r.family.upper()} {r.observable} {100*r.fno_p_mean:.2f}%" for r in bad.itertuples())
 r5 = pd.read_csv("results/phase5/tables/r5_conditional_outcome.csv")
 neg = ", ".join(f"{c} {f.upper()}" for c, f, s in zip(r5.contrast, r5.family, r5.survives_negative) if s)
 opp = ", ".join(f"{c} {f.upper()}" for c, f, s in zip(r5.contrast, r5.family, r5.survives_opposite) if s)

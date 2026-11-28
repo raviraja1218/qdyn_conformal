@@ -1,0 +1,7 @@
+box,text
+1  Spin chains,"TFIM, LFIM, XXZ open chains N = 8, 10, 12 (shift: N = 14-18) product states"
+2  Exact dynamics,"exact diagonal- isation, Krylov time evolution m_z, m_x, c_zz, e tau in [0, 10]"
+3  Surrogates,"FNO (10 seeds), FNO-D, FNO-Q, DeepONet, GP trained on tau <= 5"
+4  Uncertainty,"split, Mondrian and CQR conformal; ensemble, MC drop- out, quantile, GP ccal and tcal sets"
+5  Shift audit,S1 longer time S2 system size S3 parameters S4 initial states K1 to K3
+6  Trust horizon,"conformal risk control of a stop- ping rule; signals: spread, drift, half-width; K4, K5"
