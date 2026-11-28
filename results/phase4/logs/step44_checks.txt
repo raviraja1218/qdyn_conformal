@@ -25,5 +25,5 @@ sha256 coverage_by_method.csv: a6568928f8dab5e6
 sha256 k1_k2_id.csv: fd425dd9a89493c5
 sha256 r1_h2_outcome.csv: 0cb7d3362a31adb4
 sha256 repartition_distribution.csv: 57f2e82fd33f36c2
-total 0.2 min
+total 0.3 min
 STEP 4.4 CHECKS PASS
