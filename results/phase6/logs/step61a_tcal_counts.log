@@ -1,0 +1,9 @@
+                       n_traj  n_groups  fail_min  fail_med  fail_max  fail_groups_min  seeds_meeting_rule
+family obs  role                                                                                          
+lfim   e    secondary     240        90        71      83.0       104               48                  10
+       m_z  primary       240        90        20      26.0        30               16                  10
+tfim   e    secondary     240        40        38      54.0        62               23                  10
+       m_z  primary       240        40         0       2.5         5                0                   9
+xxz    c_zz primary       240        92        69      84.5        87               55                  10
+       e    secondary     240        92        91     101.5       125               58                  10
+       m_z  sanity        240        92         0       0.0         2                0                   4

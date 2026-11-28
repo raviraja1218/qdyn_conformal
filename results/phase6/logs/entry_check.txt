@@ -1,0 +1,17 @@
+=== A. entry check ===
+?? results/phase5/tables/shift_runs_lfim_step52.npz
+?? results/phase5/tables/shift_runs_lfim_step53.npz
+?? results/phase5/tables/shift_runs_tfim_step52.npz
+?? results/phase5/tables/shift_runs_tfim_step53.npz
+?? results/phase5/tables/shift_runs_xxz_step52.npz
+?? results/phase5/tables/shift_runs_xxz_step53.npz
+?? results/phase5/tables/traj_flags_lfim.npz
+?? results/phase5/tables/traj_flags_tfim.npz
+?? results/phase5/tables/traj_flags_xxz.npz
+?? results/phase6/logs/entry_check.txt
+phase5-locked
+sha256sum -c: ALL OK (Phases 1 to 5)
+/dev/sdd       1007G  164G  792G  18% /
+........................................................................ [ 94%]
+........                                                                 [100%]
+152 passed in 42.42s
