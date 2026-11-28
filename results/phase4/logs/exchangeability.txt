@@ -1,0 +1,26 @@
+tfim  id_overlap  0    PASS
+tfim  ccal_label_points  101    PASS
+tfim  cells_ccal/test/shared  40/40/40    INFO: cells shared -> trajectory-level partition
+tfim  cells_ccal_trajectories_in_shared_cells  240    INFO
+tfim  init_kind_chi2  0.0736    ok
+tfim  N_chi2  1.0    ok
+tfim  param_J_ks  1.0  0.0  ok
+tfim  param_hx_ks  0.3429  0.0694  ok
+lfim  id_overlap  0    PASS
+lfim  ccal_label_points  101    PASS
+lfim  cells_ccal/test/shared  93/100/93    INFO: cells shared -> trajectory-level partition
+lfim  cells_ccal_trajectories_in_shared_cells  240    INFO
+lfim  init_kind_chi2  0.2251    ok
+lfim  N_chi2  1.0    ok
+lfim  param_J_ks  1.0  0.0  ok
+lfim  param_hx_ks  0.3923  0.0667  ok
+lfim  param_hz_ks  0.6881  0.0528  ok
+xxz  id_overlap  0    PASS
+xxz  ccal_label_points  101    PASS
+xxz  cells_ccal/test/shared  91/100/91    INFO: cells shared -> trajectory-level partition
+xxz  cells_ccal_trajectories_in_shared_cells  240    INFO
+xxz  init_kind_chi2  0.0731    ok
+xxz  N_chi2  1.0    ok
+xxz  param_J_ks  1.0  0.0  ok
+xxz  param_hz_ks  0.9437  0.0389  ok
+xxz  param_delta_ks  0.3429  0.0694  ok

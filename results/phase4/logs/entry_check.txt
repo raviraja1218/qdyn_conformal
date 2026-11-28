@@ -1,0 +1,12 @@
+?? results/phase4/logs/entry_check.txt
+phase3-locked
+LOCKS_OK
+metadata
+predictions
+raw_trajectories
+shift_sets
+splits
+/dev/sdd       1007G  157G  800G  17% /
+........................................................................ [ 92%]
+......                                                                   [100%]
+78 passed in 40.29s
