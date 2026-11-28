@@ -1,0 +1,21 @@
+[lfim] S3 conformal done 442s
+[xxz] S3 conformal done 445s
+[tfim] S3 conformal done 446s
+[lfim] S3 heuristics done 450s
+[xxz] S3 heuristics done 462s
+[tfim] S3 heuristics done 463s
+[lfim] S4a conformal done 855s
+[lfim] S4a heuristics done 861s
+[xxz] S4a conformal done 882s
+[tfim] S4a conformal done 884s
+[xxz] S4a heuristics done 895s
+[tfim] S4a heuristics done 898s
+[lfim] S4b conformal done 1266s
+[lfim] S4b heuristics done 1273s
+[tfim] S4b conformal done 1299s
+[xxz] S4b conformal done 1301s
+[tfim] S4b heuristics done 1304s
+[xxz] S4b heuristics done 1305s
+lfim: finished in 1273s
+tfim: finished in 1304s
+xxz: finished in 1306s

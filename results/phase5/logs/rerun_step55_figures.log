@@ -1,0 +1,15 @@
+Fig. 3 points: 99 | alpha 0.05 points: 99 | all shift points asserted equal to locked tables
+figures: ['.gitkeep', 'fig3_shift_coverage.pdf', 'fig3_shift_coverage.png', 'fig3_shift_coverage_alpha005.pdf', 'fig3_shift_coverage_alpha005.png', 'fig5_conditional_heatmap.pdf', 'fig5_conditional_heatmap.png', 'figS1_coverage_vs_tau.pdf', 'figS1_coverage_vs_tau.png', 'figS2_coverage_by_N.pdf', 'figS2_coverage_by_N.png']
+family                    tfim   lfim    xxz
+axis          condition                     
+time          ID         0.890  0.906  0.913
+              S1         0.181  0.244  0.444
+size          ID         0.890  0.906  0.913
+              N=14       0.439  0.759  0.500
+              N=16       0.068  0.558  0.108
+              N=18       0.003  0.326  0.015
+parameter     ID         0.890  0.906  0.913
+              S3         0.370  0.584  0.539
+initial state ID         0.890  0.906  0.913
+              S4a        0.000  0.022  0.030
+              S4b        0.087  0.198  0.043
