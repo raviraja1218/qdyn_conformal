@@ -596,3 +596,7 @@ The preregistered 200-draw run gave a false-positive rate of 1.5% for XXZ simult
 - S3 and S4 follow the frozen definitions (Amendment 6), not the project-report wording.
 - The ensemble stream in Phase 5 is its own frozen stream; its ID numbers differ from Phase 4 by at most 2.0e-3 (`logs/step54_deviations.md`, item 2).
 
+
+## 9. Lock result
+
+Locked on top of commit ca0e94b; lock commit 644e1db, tag `phase5-locked`. `locks/phase5.sha256` holds 363 files (shift interval files, `configs/phase5.json`, `src/shift_audit`, `phases/phase5_shift`, `results/phase5`). `sha256sum -c` is clean on Phases 1 to 4, the Phase 5 design lock and the Phase 5 lock; files are read-only and a write attempt is refused. The last row of the gate checklist in section 4 is therefore PASS. The re-run reproduced all 37 csv/md tables and all 3,756 arrays exactly; the four derived tables (`coverage_by_N`, `width_time_size`, `shift_coverage_param_init`, `weights_diagnostics`) regenerate byte-identically. The report itself sits outside the lock.
