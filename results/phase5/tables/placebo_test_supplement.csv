@@ -1,0 +1,7 @@
+family,statistic,n_draws,false_positive_rate,band_lo,band_hi,inside_band,status
+tfim,simultaneous (SC-sim),1000,0.06,0.036491632222951584,0.06350836777704842,True,post hoc diagnostic
+tfim,pointwise (SC-pw),1000,0.064,0.036491632222951584,0.06350836777704842,False,post hoc diagnostic
+lfim,simultaneous (SC-sim),1000,0.053,0.036491632222951584,0.06350836777704842,True,post hoc diagnostic
+lfim,pointwise (SC-pw),1000,0.052,0.036491632222951584,0.06350836777704842,True,post hoc diagnostic
+xxz,simultaneous (SC-sim),1000,0.064,0.036491632222951584,0.06350836777704842,False,post hoc diagnostic
+xxz,pointwise (SC-pw),1000,0.052,0.036491632222951584,0.06350836777704842,True,post hoc diagnostic
