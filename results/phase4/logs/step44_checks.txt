@@ -1,0 +1,29 @@
+[tfim] rebuilt 104 (source, method, alpha, observable) arrays from saved files
+[lfim] rebuilt 104 (source, method, alpha, observable) arrays from saved files
+[xxz] rebuilt 104 (source, method, alpha, observable) arrays from saved files
+max |difference| between rebuilt coverage and the 4.2/4.3 tables: 2.35e-09
+K1/K2 cluster bootstrap: 2000 resamples, p = two-sided percentile bootstrap (floor 0.0005); Holm applied in Phase 7.2
+  K1 pooled alpha 0.1: estimate -0.0314, 95% CI [-0.0376, -0.0209], raw p 0.0010
+  K2 pooled alpha 0.1: estimate +0.0295, 95% CI [+0.0288, +0.0303], raw p 0.0010
+R1/H2 outcome: (a) conformal inside binomial band in all three families: True; (b) a heuristic (ensemble / MC-dropout) misses by > 3 pp: True
+  category: supported
+  (a) tfim: c_zz a=0.05 0.9501 in [0.9341,0.9659] share 0.67; c_zz a=0.1 0.9003 in [0.8781,0.9219] share 0.65; m_x a=0.05 0.9509 in [0.9341,0.9659] share 0.67; m_x a=0.1 0.9008 in [0.8781,0.9219] share 0.65; m_z a=0.05 0.9482 in [0.9341,0.9659] share 0.68; m_z a=0.1 0.8975 in [0.8781,0.9219] share 0.68
+  (a) lfim: c_zz a=0.05 0.9503 in [0.9341,0.9659] share 0.69; c_zz a=0.1 0.9008 in [0.8781,0.9219] share 0.68; m_x a=0.05 0.9497 in [0.9341,0.9659] share 0.71; m_x a=0.1 0.8998 in [0.8781,0.9219] share 0.68; m_z a=0.05 0.9502 in [0.9341,0.9659] share 0.68; m_z a=0.1 0.9002 in [0.8781,0.9219] share 0.67
+  (a) xxz: c_zz a=0.05 0.9498 in [0.9341,0.9659] share 0.67; c_zz a=0.1 0.9003 in [0.8781,0.9219] share 0.65; m_x a=0.05 0.9494 in [0.9341,0.9659] share 0.66; m_x a=0.1 0.8981 in [0.8781,0.9219] share 0.63
+  (b) ensemble: 12/16 non-trivial cells > 3 pp from nominal (counts toward (b))
+  (b) mcdrop_gauss: 13/16 non-trivial cells > 3 pp from nominal (counts toward (b))
+  (b) mcdrop_quant: 12/16 non-trivial cells > 3 pp from nominal (counts toward (b))
+  (b) quantile_head: 14/16 non-trivial cells > 3 pp from nominal (descriptive)
+  (b) quantile_head_sorted: 14/16 non-trivial cells > 3 pp from nominal (descriptive)
+  (b) gp: 5/16 non-trivial cells > 3 pp from nominal (descriptive)
+coverage_by_method cells: 312 (expected 312); NaN in coverage columns: 0
+horizon observable, alpha 0.1 (cov_pw / cov_sim / width_norm), canonical split, seed or run mean:
+  tfim m_z: sc_pw 0.892/0.475/0.10; mc_pw 0.894/0.471/0.10; sc_sim 0.989/0.890/0.26; mc_sim 0.989/0.887/0.24; cqr_pw 0.895/0.486/0.08; cqr_sim 0.990/0.897/0.22; mp_pw 0.884/0.439/0.10; ensemble 0.895/0.080/0.06; mcdrop_gauss 0.809/0.339/0.07; mcdrop_quant 0.783/0.313/0.07; quantile_head 0.627/0.007/0.03; quantile_head_sorted 0.627/0.007/0.03; gp 0.925/0.574/0.42
+  lfim m_z: sc_pw 0.903/0.571/0.25; mc_pw 0.902/0.552/0.24; sc_sim 0.986/0.906/0.58; mc_sim 0.988/0.923/0.50; cqr_pw 0.901/0.580/0.22; cqr_sim 0.985/0.903/0.51; mp_pw 0.893/0.538/0.24; ensemble 0.868/0.157/0.13; mcdrop_gauss 0.692/0.304/0.09; mcdrop_quant 0.667/0.265/0.09; quantile_head 0.467/0.005/0.03; quantile_head_sorted 0.467/0.005/0.03; gp 0.876/0.636/0.80
+  xxz c_zz: sc_pw 0.915/0.432/0.29; mc_pw 0.914/0.428/0.29; sc_sim 0.995/0.913/0.70; mc_sim 0.995/0.918/0.69; cqr_pw 0.917/0.442/0.26; cqr_sim 0.996/0.924/0.65; mp_pw 0.915/0.433/0.30; ensemble 0.818/0.009/0.14; mcdrop_gauss 0.657/0.222/0.10; mcdrop_quant 0.630/0.178/0.09; quantile_head 0.381/0.002/0.03; quantile_head_sorted 0.382/0.002/0.03; gp 0.893/0.236/0.50
+sha256 coverage_by_method.csv: a6568928f8dab5e6
+sha256 k1_k2_id.csv: fd425dd9a89493c5
+sha256 r1_h2_outcome.csv: 0cb7d3362a31adb4
+sha256 repartition_distribution.csv: 57f2e82fd33f36c2
+total 0.2 min
+STEP 4.4 CHECKS PASS
