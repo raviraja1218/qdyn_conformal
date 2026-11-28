@@ -17,8 +17,9 @@ chk("display items = 7 (limit 8)", len(figs) + 2 == 7)
 leg = open("paper/figures/legends.md").read(); parts = re.split(r"\*\*Figure \d\.\*\* ", leg)[1:]
 chk("5 legends, each <= 350 words", len(parts) == 5 and all(len(p.split()) <= 350 for p in parts), str([len(p.split()) for p in parts]))
 h = lambda p: hashlib.sha256(Path(p).read_bytes()).hexdigest()
-for stem in ("fig3_shift_coverage", "fig5_conditional_heatmap"):
+for stem in ("fig3_shift_coverage",):
     chk(f"{stem} identical to Phase 5 original", all(h(f"paper/figures/{stem}.{e}") == h(f"results/phase5/figures/{stem}.{e}") for e in ("pdf", "png")))
+chk("fig5 redrawn files exist (layout fix; data identity checked below)", all(Path(f"paper/figures/fig5_conditional_heatmap.{e}").exists() for e in ("pdf", "png")))
 for stem in ("fig3_shift_coverage", "fig5_conditional_heatmap"):
     d = "fig3_shift_coverage_data.csv" if "fig3" in stem else "fig5_data.csv"
     chk(f"{stem} data identical to Phase 5 table", h(f"paper/figures/{figs[stem]}") == h(f"results/phase5/tables/{d}"))
