@@ -1,0 +1,10 @@
+# Decision memo 08: loss convention, alpha reporting, trivial rules (Phase 6, steps 6.2 and 6.3)
+
+Date: 2026-11-28. Written after the step 6.3 results (crc_summary.csv, crc_trivial_counts.csv) were seen. It changes no preregistered tolerance, comparison or threshold.
+
+1. Loss convention. The preregistered loss (Amendment 1 section 6) counts a failure at any index up to and including the stopping index (first t with s >= lambda). `qeval.metrics.horizon_loss` counts failures only up to the certified horizon (the index before the stop), so it is one grid step less conservative. The preregistered form is used for every CRC result. The old form is reported only as a sensitivity column (`risk_old_convention`). The unit test `test_prereg_differs_only_when_failure_at_stop_index` fixes where they differ.
+2. Alpha reporting. Amendment 7 fixed alpha = 0.10 as primary and 0.05 as secondary. At alpha = 0.10, 3 of 10 LFIM seeds and all 10 TFIM seeds select the trivial rule "never stop" (lambda = inf), because their tcal failure rate is already below alpha. At alpha = 0.05 no LFIM or XXZ seed is trivial; TFIM is trivial at both. Both alphas are therefore reported with equal prominence in tables and figures. No hypothesis result is stated for alpha = 0.10 alone.
+3. TFIM. All four signals give identical results because the selected rule never stops. TFIM stays exploratory (Amendment 7 section 4) and is not used as evidence for or against signal differences.
+4. Signal (b). The preregistered Mondrian-by-time-bin half-width takes at most 5 distinct values per seed (one per time bin). Its stopping times are therefore a coarse fixed-horizon rule. The fine fixed-horizon signal s(t) = t is an exploratory reference, outside K4, K5 and any Holm family.
+5. "Never stop" certified horizon is the window end; the ratio and the at-or-before fraction use the rules of memo 07.
+6. A realized risk above alpha in a single calibration draw is not a violation: the guarantee is on the expectation over calibration draws. The 200 re-partitions of pooled tcal and test_id cells (crc_repartition.csv) are the exchangeable check.

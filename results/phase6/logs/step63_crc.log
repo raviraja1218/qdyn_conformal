@@ -1,0 +1,64 @@
+done tfim
+done lfim
+done xxz
+
+=== realized risk, seed-mean, alpha=0.1 (target <= 0.1 on test_id) ===
+view                  test_id     S1     S2  S2N18     S3    S4a    S4b
+family signal                                                          
+lfim   drift            0.091  0.726  0.221  0.474  0.277  0.726  0.430
+       fixed_horizon    0.090  0.288  0.314  0.680  0.395  0.980  0.790
+       halfwidth        0.067  0.265  0.277  0.662  0.331  0.975  0.719
+       spread           0.087  0.691  0.212  0.444  0.287  0.678  0.417
+tfim   drift            0.008  0.723  0.272  0.855  0.344  0.984  0.335
+       fixed_horizon    0.008  0.723  0.272  0.855  0.344  0.984  0.335
+       halfwidth        0.008  0.723  0.272  0.855  0.344  0.984  0.335
+       spread           0.008  0.723  0.272  0.855  0.344  0.984  0.335
+xxz    drift            0.098  0.325  0.311  0.551  0.134  0.684  0.754
+       fixed_horizon    0.099  0.099  0.633  0.881  0.391  0.990  0.974
+       halfwidth        0.032  0.032  0.374  0.648  0.168  0.775  0.835
+       spread           0.102  0.511  0.335  0.546  0.139  0.673  0.741
+
+=== certified/oracle ratio, alpha primary ===
+view                  test_id     S1     S2     S3
+family signal                                     
+lfim   drift            1.020  1.671  1.004  1.228
+       fixed_horizon    0.998  1.112  1.584  1.829
+       halfwidth        0.897  1.026  1.414  1.647
+       spread           1.019  1.536  1.142  1.295
+tfim   drift            1.008  1.592  2.238  1.703
+       fixed_horizon    1.008  1.592  2.238  1.703
+       halfwidth        1.008  1.592  2.238  1.703
+       spread           1.008  1.592  2.238  1.703
+xxz    drift            0.828  0.973  0.284  0.293
+       fixed_horizon    0.416  0.397  2.149  1.316
+       halfwidth        0.120  0.114  0.643  0.374
+       spread           0.800  1.150  0.210  0.391
+
+=== re-partitions (ID exchangeable) ===
+family        signal  prereg  alpha  n_partitions  n_runs  unestimable_frac  risk_mean  risk_q05  risk_q95  frac_above_alpha
+  tfim        spread    True   0.10           200    2000               0.0      0.010     0.001     0.027             0.000
+  tfim        spread    True   0.05           200    2000               0.0      0.010     0.001     0.027             0.000
+  tfim     halfwidth    True   0.10           200    2000               0.0      0.010     0.001     0.027             0.000
+  tfim     halfwidth    True   0.05           200    2000               0.0      0.009     0.001     0.027             0.000
+  tfim         drift    True   0.10           200    2000               0.0      0.010     0.001     0.027             0.000
+  tfim         drift    True   0.05           200    2000               0.0      0.010     0.001     0.027             0.000
+  tfim fixed_horizon   False   0.10           200    2000               0.0      0.010     0.001     0.027             0.000
+  tfim fixed_horizon   False   0.05           200    2000               0.0      0.010     0.001     0.027             0.000
+  lfim        spread    True   0.10           200    2000               0.0      0.092     0.062     0.119             0.336
+  lfim        spread    True   0.05           200    2000               0.0      0.048     0.024     0.077             0.432
+  lfim     halfwidth    True   0.10           200    2000               0.0      0.072     0.041     0.117             0.214
+  lfim     halfwidth    True   0.05           200    2000               0.0      0.030     0.012     0.060             0.264
+  lfim         drift    True   0.10           200    2000               0.0      0.093     0.063     0.119             0.334
+  lfim         drift    True   0.05           200    2000               0.0      0.049     0.025     0.077             0.464
+  lfim fixed_horizon   False   0.10           200    2000               0.0      0.091     0.060     0.119             0.322
+  lfim fixed_horizon   False   0.05           200    2000               0.0      0.048     0.022     0.078             0.446
+   xxz        spread    True   0.10           200    2000               0.0      0.098     0.063     0.138             0.426
+   xxz        spread    True   0.05           200    2000               0.0      0.048     0.024     0.077             0.411
+   xxz     halfwidth    True   0.10           200    2000               0.0      0.035     0.001     0.119             0.144
+   xxz     halfwidth    True   0.05           200    2000               0.0      0.005     0.000     0.013             0.004
+   xxz         drift    True   0.10           200    2000               0.0      0.099     0.066     0.137             0.460
+   xxz         drift    True   0.05           200    2000               0.0      0.050     0.025     0.076             0.471
+   xxz fixed_horizon   False   0.10           200    2000               0.0      0.098     0.059     0.142             0.442
+   xxz fixed_horizon   False   0.05           200    2000               0.0      0.047     0.022     0.076             0.406
+
+unestimable seed-views: 0
