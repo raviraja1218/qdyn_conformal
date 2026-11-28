@@ -1,0 +1,4 @@
+[tfim] S3 points (700, 101, 4): apply_band ran for 4 methods x 2 alpha x 4 observables (shape, finite, lo<=hi checked)
+[lfim] S3 points (700, 101, 4): apply_band ran for 4 methods x 2 alpha x 4 observables (shape, finite, lo<=hi checked)
+[xxz] S3 points (700, 101, 4): apply_band ran for 4 methods x 2 alpha x 4 observables (shape, finite, lo<=hi checked)
+INTERFACE CHECK PASS
