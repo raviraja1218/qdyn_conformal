@@ -1,5 +1,5 @@
 [tfim] 147936 rows, 13.3 min; apply_band(saved params) vs in-memory max |diff| = 0.00e+00
-[lfim] 147936 rows, 13.2 min; apply_band(saved params) vs in-memory max |diff| = 0.00e+00
+[lfim] 147936 rows, 13.1 min; apply_band(saved params) vs in-memory max |diff| = 0.00e+00
 [xxz] 147936 rows, 13.2 min; apply_band(saved params) vs in-memory max |diff| = 0.00e+00
 rows: 443808 (expected 443808); NaN in coverage/score: 0
 validity check on 480 (family, observable, method, alpha, seed) cells: 480 pass; max mean deviation 0.48 pp; sd ratio range 0.98 to 1.34
@@ -25,5 +25,5 @@ first look, horizon observable, alpha 0.1, mean over seeds. canonical cov_sim / 
 sha256 conformal_canonical.csv: ff845c7243103436
 sha256 conformal_repartition_runs.csv.gz: 6cc9b566123410ea
 sha256 conformal_repartition_summary.csv: fa02f2bbb4c0f7a0
-total 13.5 min
+total 13.4 min
 STEP 4.3 CHECKS PASS
