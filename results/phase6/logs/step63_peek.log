@@ -1,0 +1,71 @@
+
+=== alpha=0.1: risk ===
+view                  test_id     S1     S2  S2N18     S3    S4a    S4b
+family signal                                                          
+lfim   drift            0.091  0.726  0.221  0.474  0.277  0.726  0.430
+       fixed_horizon    0.090  0.288  0.314  0.680  0.395  0.980  0.790
+       halfwidth        0.067  0.265  0.277  0.662  0.331  0.975  0.719
+       spread           0.087  0.691  0.212  0.444  0.287  0.678  0.417
+xxz    drift            0.098  0.325  0.311  0.551  0.134  0.684  0.754
+       fixed_horizon    0.099  0.099  0.633  0.881  0.391  0.990  0.974
+       halfwidth        0.032  0.032  0.374  0.648  0.168  0.775  0.835
+       spread           0.102  0.511  0.335  0.546  0.139  0.673  0.741
+
+=== alpha=0.05: risk ===
+view                  test_id     S1     S2  S2N18     S3    S4a    S4b
+family signal                                                          
+lfim   drift            0.049  0.514  0.101  0.331  0.053  0.528  0.177
+       fixed_horizon    0.049  0.049  0.241  0.646  0.278  0.970  0.672
+       halfwidth        0.027  0.027  0.200  0.612  0.211  0.958  0.586
+       spread           0.044  0.483  0.075  0.309  0.092  0.492  0.175
+xxz    drift            0.042  0.188  0.289  0.547  0.108  0.681  0.749
+       fixed_horizon    0.051  0.051  0.529  0.823  0.284  0.977  0.935
+       halfwidth        0.004  0.004  0.264  0.543  0.089  0.673  0.741
+       spread           0.050  0.393  0.314  0.544  0.113  0.673  0.741
+
+=== alpha=0.1: at_or_before ===
+view                  test_id     S1     S2     S3    S4a
+family signal                                            
+lfim   drift            0.910  0.284  0.800  0.729  0.609
+       fixed_horizon    0.913  0.714  0.689  0.609  0.020
+       halfwidth        0.934  0.736  0.727  0.672  0.025
+       spread           0.915  0.328  0.808  0.725  0.709
+xxz    drift            0.907  0.749  0.928  0.947  0.968
+       fixed_horizon    0.908  0.908  0.376  0.621  0.011
+       halfwidth        0.973  0.973  0.811  0.905  0.703
+       spread           0.912  0.506  0.923  0.956  1.000
+
+=== alpha=0.1: ratio_unc ===
+view                  test_id     S1     S2     S3     S4a
+family signal                                             
+lfim   drift            1.328  1.881  1.781  1.732   7.506
+       fixed_horizon    1.442  1.264  3.092  3.046  18.243
+       halfwidth        1.296  1.167  2.765  2.746  16.318
+       spread           1.292  1.709  1.855  1.805   5.660
+xxz    drift            1.102  1.040  0.308  0.291   0.917
+       fixed_horizon    0.883  0.430  2.353  1.853   9.051
+       halfwidth        0.251  0.123  0.695  0.535   2.844
+       spread           0.813  1.215  0.197  0.226   0.000
+
+=== alpha=0.1: zero_oracle ===
+view                  test_id     S1     S2     S3    S4a
+family signal                                            
+lfim   drift            0.001  0.001  0.046  0.016  0.492
+       fixed_horizon    0.001  0.001  0.046  0.016  0.492
+       halfwidth        0.001  0.001  0.046  0.016  0.492
+       spread           0.001  0.001  0.046  0.016  0.492
+xxz    drift            0.004  0.004  0.264  0.089  0.673
+       fixed_horizon    0.004  0.004  0.264  0.089  0.673
+       halfwidth        0.004  0.004  0.264  0.089  0.673
+       spread           0.004  0.004  0.264  0.089  0.673
+
+=== lambda (seed mean) on test_id ===
+family        signal  lam_mean  risk_min  risk_max
+  lfim         drift       inf    0.0806    0.1042
+  lfim fixed_horizon       inf    0.0778    0.1042
+  lfim     halfwidth       inf    0.0486    0.1042
+  lfim        spread       inf    0.0639    0.1042
+   xxz         drift    0.0081    0.0806    0.1181
+   xxz fixed_horizon    0.9350    0.0778    0.1222
+   xxz     halfwidth    0.0304    0.0014    0.1222
+   xxz        spread    0.0200    0.0861    0.1111
