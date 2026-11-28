@@ -1,0 +1,22 @@
+accuracy_shift_axes.csv columns: ['family', 'variant', 'set', 'window', 'kind', 'observable', 'n_traj', 'err_mean', 'err_sd', 'err_worst', 'rmse_mean', 'err_seedavg', 'persistence', 'trivial', 'frac_const', 'desc', 'axis', 'tau'] | sets: ['S2_N14', 'S2_N16', 'S2_N18', 'S3', 'S3_margin_b0', 'S3_margin_b1', 'S3_margin_b2', 'S3_margin_b3', 'S3_margin_b4', 'S3_region0', 'S3_region1', 'S4a', 'S4b', 'test', 'testN10', 'testN12', 'testN8'] | windows: ['5-10', '<=5']
+accuracy_by_set.csv columns: ['family', 'variant', 'set', 'window', 'kind', 'observable', 'n_traj', 'err_mean', 'err_sd', 'err_worst', 'rmse_mean', 'err_seedavg', 'persistence', 'trivial', 'frac_const', 'desc', 'eval_set'] | sets: ['S2_N14', 'S2_N16', 'S2_N18', 'S3', 'S4a', 'S4b', 'test'] | windows: ['5-10', '<=5']
+locked rows available: 400 ['S2_N14', 'S2_N16', 'S2_N18', 'S3', 'S3_margin_b0', 'S3_margin_b1', 'S3_margin_b2', 'S3_margin_b3', 'S3_margin_b4', 'S3_region0', 'S3_region1', 'S4a', 'S4b', 'test', 'testN10', 'testN12', 'testN8']
+ACCURACY REGRESSION vs locked accuracy_shift_axes.csv: 94 cells, max rel diff of mean 1.76e-14, of worst seed 2.59e-15 -> ACCURACY REGRESSION PASS
+component  accuracy  coverage  efficiency
+scope                                    
+S1             True      True        True
+S2             True      True        True
+S2N18          True      True        True
+S3             True      True       False
+S4a            True      True        True
+S4b            True      True       False
+H3 holds (any component on any set): True
+
+=== post hoc placebo supplement (1000 draws; does not replace the preregistered 200-draw result) ===
+family             statistic  n_draws  false_positive_rate  band_lo  band_hi  inside_band              status
+  tfim simultaneous (SC-sim)     1000                0.060   0.0365   0.0635         True post hoc diagnostic
+  tfim     pointwise (SC-pw)     1000                0.064   0.0365   0.0635        False post hoc diagnostic
+  lfim simultaneous (SC-sim)     1000                0.053   0.0365   0.0635         True post hoc diagnostic
+  lfim     pointwise (SC-pw)     1000                0.052   0.0365   0.0635         True post hoc diagnostic
+   xxz simultaneous (SC-sim)     1000                0.064   0.0365   0.0635        False post hoc diagnostic
+   xxz     pointwise (SC-pw)     1000                0.052   0.0365   0.0635         True post hoc diagnostic

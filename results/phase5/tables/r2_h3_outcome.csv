@@ -1,0 +1,36 @@
+hypothesis,component,scope,quantity,holds
+R2,a,tfim,SC-sim cov S1 0.181 (CP 0.154-0.212); N16 0.068 (CP 0.031-0.102); threshold < 0.850,True
+R2,a,lfim,SC-sim cov S1 0.244 (CP 0.217-0.282); N16 0.558 (CP 0.498-0.640); threshold < 0.850,True
+R2,a,xxz,SC-sim cov S1 0.444 (CP 0.428-0.502); N16 0.108 (CP 0.078-0.173); threshold < 0.850,True
+R2,b,S1,"K1 -0.0515 (CI -0.0602 to -0.0426, raw p 0.0010)",True
+R2,b,S2,"K1 +0.2155 (CI +0.2045 to +0.2268, raw p 0.0010)",False
+R2,b,S3,"K1 +0.1302 (CI +0.0971 to +0.1621, raw p 0.0010)",False
+R2,b,S4,"K1 +0.4444 (CI +0.4336 to +0.4551, raw p 0.0010)",False
+R2,c1_S3_restored,tfim,"weighted SC-sim cov 0.999, infinite share 0.977, inside band False",False
+R2,c2_S2_not_restored,tfim,weighted S2 infinite share 1.000,True
+R2,c3_S1_not_restored,tfim,weights identically 1; SC-sim S1 outside its band,True
+R2,c1_S3_restored,lfim,"weighted SC-sim cov 0.856, infinite share 0.146, inside band False",False
+R2,c2_S2_not_restored,lfim,weighted S2 infinite share 1.000,True
+R2,c3_S1_not_restored,lfim,weights identically 1; SC-sim S1 outside its band,True
+R2,c1_S3_restored,xxz,"weighted SC-sim cov 0.709, infinite share 0.213, inside band False",False
+R2,c2_S2_not_restored,xxz,weighted S2 infinite share 1.000,True
+R2,c3_S1_not_restored,xxz,weights identically 1; SC-sim S1 outside its band,True
+R2,falsification,"all shift sets, non-trivial observables, both alpha",92 of 92 SC-sim cells outside the binomial band,False
+H3,coverage,S1,"outside band in families: {'tfim': True, 'lfim': True, 'xxz': True}",True
+H3,efficiency,S1,"shift min-seed width/RMS above ID max-seed in families: {'tfim': False, 'lfim': True, 'xxz': False}",True
+H3,coverage,S2,"outside band in families: {'tfim': True, 'lfim': True, 'xxz': True}",True
+H3,efficiency,S2,"shift min-seed width/RMS above ID max-seed in families: {'tfim': False, 'lfim': False, 'xxz': True}",True
+H3,coverage,S2N18,"outside band in families: {'tfim': True, 'lfim': True, 'xxz': True}",True
+H3,efficiency,S2N18,"shift min-seed width/RMS above ID max-seed in families: {'tfim': False, 'lfim': True, 'xxz': True}",True
+H3,coverage,S3,"outside band in families: {'tfim': True, 'lfim': True, 'xxz': True}",True
+H3,efficiency,S3,"shift min-seed width/RMS above ID max-seed in families: {'tfim': False, 'lfim': False, 'xxz': False}",False
+H3,coverage,S4a,"outside band in families: {'tfim': True, 'lfim': True, 'xxz': True}",True
+H3,efficiency,S4a,"shift min-seed width/RMS above ID max-seed in families: {'tfim': True, 'lfim': True, 'xxz': True}",True
+H3,coverage,S4b,"outside band in families: {'tfim': True, 'lfim': True, 'xxz': True}",True
+H3,efficiency,S4b,"shift min-seed width/RMS above ID max-seed in families: {'tfim': False, 'lfim': False, 'xxz': False}",False
+H3,accuracy,S1,shift min-seed RelErr above ID max-seed: tfim True (0.323 vs 0.040); lfim True (0.609 vs 0.118); xxz True (0.236 vs 0.092),True
+H3,accuracy,S2,shift min-seed RelErr above ID max-seed: tfim True (0.089 vs 0.040); lfim True (0.150 vs 0.118); xxz True (0.200 vs 0.092),True
+H3,accuracy,S2N18,shift min-seed RelErr above ID max-seed: tfim True (0.165 vs 0.040); lfim True (0.259 vs 0.118); xxz True (0.283 vs 0.092),True
+H3,accuracy,S3,shift min-seed RelErr above ID max-seed: tfim True (0.110 vs 0.040); lfim True (0.147 vs 0.118); xxz True (0.150 vs 0.092),True
+H3,accuracy,S4a,shift min-seed RelErr above ID max-seed: tfim True (0.767 vs 0.040); lfim True (0.550 vs 0.118); xxz True (0.991 vs 0.092),True
+H3,accuracy,S4b,shift min-seed RelErr above ID max-seed: tfim True (0.053 vs 0.040); lfim False (0.085 vs 0.118); xxz True (0.170 vs 0.092),True
