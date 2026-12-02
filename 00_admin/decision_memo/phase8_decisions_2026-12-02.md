@@ -24,3 +24,7 @@ a new tag final-frozen-r1, a written note here, and a new lock file locks/final_
 - Optional cosmetics: Fig. 2 name the dashed nominal lines; Fig. 4 move the alpha annotation off the S3 marker.
   Any figure edit is redrawn from its unchanged data table and rechecked with step73_check.py.
 Each r1 change gets its own line in this memo with the reason.
+
+## Correction (2026-12-02, same day)
+The Fig. 5 legend already states that tau 0 to 5 is in distribution and tau 5 to 10 is shift S1 (white line).
+No legend change is needed; it is removed from the final-frozen-r1 batch.
