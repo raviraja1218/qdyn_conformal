@@ -1,0 +1,30 @@
+public clone demo (light), 2026-12-02 10:49:36 UTC
+url: https://github.com/raviraja1218/qdyn_conformal.git  commit: 33c0d48
+env: Python 3.10.22; conda env: qdyn_conformal
+== 1. lock verification
+OK         phase5_design.sha256 (13 entries)
+PARTIAL    phase5.sha256 (216 files under data/ and 9 regenerable intermediates not present; the rest verified)
+OK         phase6_1b.sha256 (30 entries)
+OK         phase6_3.sha256 (47 entries)
+OK         phase6_4.sha256 (38 entries)
+OK         phase6_design.sha256 (8 entries)
+OK         phase6.sha256 (151 entries)
+OK         phase7_amendment8.sha256 (1 entries)
+OK         step1.4_amendment1b.sha256 (1 entries)
+OK         step1.4_amendment1.sha256 (1 entries)
+OK         step1.4_preregistration.sha256 (4 entries)
+locks ok=16 partial=3 superseded=3 fail=0
+== 2. statistics layer
+  ok   step72_holm
+  ok   step72_verdicts
+  ok   step72_verdicts_add
+  ok   step72_claims
+== 3. display items
+  ok   step73_tables
+  ok   step73_fig2
+  ok   step73_fig4
+== 4. comparison with the committed files
+  all regenerated tables and figure data identical to the committed versions
+
+DEMO PASS (13 s)
+wall seconds: 12.63
